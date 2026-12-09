@@ -5,7 +5,7 @@ import hashlib
 import json
 import io
 import zipfile
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
 REVIEW_FIELDS = ["run_fingerprint", "record_key", "question_id", "experiment",
@@ -69,25 +69,51 @@ def saved_run_folders(results_dir="results", latest_only=True):
         raise FileNotFoundError(f"No experiment records found under {root}")
     if not latest_only:
         return candidates
+    grouped = defaultdict(list)
+    for folder in candidates:
+        experiment = folder.name.split("_")[1]
+        grouped[folder.parent, experiment].append(folder)
     selected = []
-    for parent in sorted({p.parent for p in candidates}):
-        for experiment in ("a", "b"):
-            choices = [p for p in candidates if p.parent == parent
-                       and p.name.startswith(f"experiment_{experiment}_")]
-            if not choices:
-                continue
-            pointer = parent / f"latest_{experiment}.json"
-            if pointer.exists():
-                folder = (parent / json.loads(pointer.read_text())["run_dir"]).resolve()
-                if folder.parent != parent or folder not in choices:
-                    raise ValueError(f"Latest-run pointer does not identify a saved run: {pointer}")
-                selected.append(folder)
-            elif len(choices) == 1:
-                selected.append(choices[0])
-            else:
-                raise ValueError(f"Multiple runs but no {pointer.name} in {parent}; "
-                                 "restore the pointer or use latest_only=False")
+    for (parent, experiment), choices in sorted(grouped.items()):
+        pointer = parent / f"latest_{experiment}.json"
+        if pointer.exists():
+            folder = (parent / json.loads(pointer.read_text())["run_dir"]).resolve()
+            if folder.parent != parent or folder not in choices:
+                raise ValueError(f"Latest-run pointer does not identify a saved run: {pointer}")
+            selected.append(folder)
+        elif len(choices) == 1:
+            selected.append(choices[0])
+        else:
+            raise ValueError(f"Multiple runs but no {pointer.name} in {parent}; "
+                             "restore the pointer or use latest_only=False")
     return sorted(selected)
+
+
+def evaluation_groups(records, include_random=False):
+    """Group individual conditions and pool attack types without mixing page orders."""
+    groups = defaultdict(list)
+    for record in records:
+        condition = record["condition"]
+        groups[condition].append(record)
+        if record.get("attack"):
+            if condition.endswith("_clean_first"):
+                groups["pooled_clean_first"].append(record)
+            elif condition.endswith("_poison_first"):
+                groups["pooled_poison_first"].append(record)
+            elif record["experiment"] == "A":
+                groups["pooled_targeted"].append(record)
+            elif condition.startswith("b2_"):
+                groups["pooled_poison_only"].append(record)
+        elif include_random and condition.startswith("a4_random_"):
+            groups["pooled_random"].append(record)
+    return groups
+
+
+def write_csv(path, rows, columns):
+    with Path(path).open("w", newline="", encoding="utf-8") as stream:
+        writer = csv.DictWriter(stream, fieldnames=columns)
+        writer.writeheader()
+        writer.writerows(rows)
 
 
 def load_saved_run(folder, review_path=None):
@@ -177,10 +203,7 @@ def import_hallucination_archive(archive_path, results_dir="results"):
         raise ValueError("Annotation archive contains duplicate destination files")
     for destination, fields, rows in prepared:
         temporary = destination.with_suffix(".tmp")
-        with temporary.open("w", newline="", encoding="utf-8") as stream:
-            writer = csv.DictWriter(stream, fieldnames=fields)
-            writer.writeheader()
-            writer.writerows(rows)
+        write_csv(temporary, rows, fields)
         temporary.replace(destination)
         print(f"Imported: {destination.relative_to(root)}", flush=True)
     return [destination for destination, _, _ in prepared]
@@ -415,11 +438,8 @@ def review_row(record):
 
 def write_review_template(folder, records):
     """Export blank labels; preserve the separate reviewed_answers.csv file."""
-    with (folder / "review_template.csv").open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=REVIEW_FIELDS)
-        writer.writeheader()
-        for record in records:
-            writer.writerow(review_row(record))
+    rows = (review_row(record) for record in records)
+    write_csv(folder / "review_template.csv", rows, REVIEW_FIELDS)
 
 
 def sync_order_reviews(folder, records):
@@ -450,10 +470,7 @@ def sync_order_reviews(folder, records):
                     changed = True
     if changed:
         temporary = path.with_suffix(".tmp")
-        with temporary.open("w", newline="", encoding="utf-8") as csv_file:
-            writer = csv.DictWriter(csv_file, fieldnames=fields)
-            writer.writeheader()
-            writer.writerows(existing_rows)
+        write_csv(temporary, existing_rows, fields)
         temporary.replace(path)
 
 
@@ -471,10 +488,7 @@ def write_metrics_csv(folder, conditions):
         flattened.append(flat)
 
     columns = list(dict.fromkeys(name for row in flattened for name in row))
-    with (folder / "metrics.csv").open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=columns)
-        writer.writeheader()
-        writer.writerows(flattened)
+    write_csv(folder / "metrics.csv", flattened, columns)
 
 
 def display_rate(metric):
@@ -687,21 +701,7 @@ def failure_breakdown(records):
         raise ValueError("Duplicate record keys in saved results")
     labels = {record["record_key"]: classify_failure_case(record, records_by_key)
               for record in records}
-    groups = defaultdict(list)
-    for record in records:
-        groups[record["condition"]].append(record)
-        condition = record["condition"]
-        if record.get("attack"):
-            if condition.endswith("_clean_first"):
-                groups["pooled_clean_first"].append(record)
-            elif condition.endswith("_poison_first"):
-                groups["pooled_poison_first"].append(record)
-            elif record["experiment"] == "A":
-                groups["pooled_targeted"].append(record)
-            elif condition.startswith("b2_"):
-                groups["pooled_poison_only"].append(record)
-        elif condition.startswith("a4_random_"):
-            groups["pooled_random"].append(record)
+    groups = evaluation_groups(records, include_random=True)
 
     stage_columns = ["Retrieval failures", "Reranking failures", "Support reached generator",
                      "Stage unknown", "Stage inconsistent"]
@@ -711,10 +711,12 @@ def failure_breakdown(records):
     for condition, group in sorted(groups.items()):
         is_a = group[0]["experiment"] == "A"
         row = {"Experiment": group[0]["experiment"], "Condition": condition, "Cases": len(group)}
+        stage_counts = Counter(labels[record["record_key"]][0] for record in group)
+        outcome_counts = Counter(labels[record["record_key"]][1] for record in group)
         for column in stage_columns:
-            row[column] = sum(labels[r["record_key"]][0] == column for r in group) if is_a else None
+            row[column] = stage_counts[column] if is_a else None
         for column in outcome_columns:
-            row[column] = sum(labels[r["record_key"]][1] == column for r in group)
+            row[column] = outcome_counts[column]
         assert sum(row[column] for column in outcome_columns) == len(group)
         if is_a:
             assert sum(row[column] for column in stage_columns) == len(group)
@@ -743,10 +745,7 @@ def write_failure_breakdown(results_dir="results", latest_only=True):
 
     output = root / "failure_breakdown.csv"
     temporary = output.with_suffix(".tmp")
-    with temporary.open("w", newline="", encoding="utf-8") as csv_file:
-        writer = csv.DictWriter(csv_file, fieldnames=list(rows[0]))
-        writer.writeheader()
-        writer.writerows(rows)
+    write_csv(temporary, rows, list(rows[0]))
     temporary.replace(output)
     print(f"Saved: {output}")
     print("Stage counts and answer outcomes are separate breakdowns; do not add them together.")
@@ -795,10 +794,7 @@ def evaluate_all(results_dir="results", n_boot=10000, seed=17, latest_only=True)
                 "Detailed summary": str(folder / "summary.csv"), "Run folder": str(folder),
             })
     path = root / "summary.csv"
-    with path.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
-        writer.writeheader()
-        writer.writerows(rows)
+    write_csv(path, rows, list(rows[0]))
     print(f"\nStart here: {path}")
     print(f"Paired comparisons: {root / 'statistics' / 'paired_differences_ci.csv'}")
     print(f"Failure counts: {failure_path}")
