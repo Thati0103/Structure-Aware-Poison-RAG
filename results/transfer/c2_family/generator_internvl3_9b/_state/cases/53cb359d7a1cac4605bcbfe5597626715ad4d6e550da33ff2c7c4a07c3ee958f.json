@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer the question about the ROC Area of T-LSTM on the AA-Sentiment dataset according to Table 3 of the Twitter sentiment analysis paper, I would need to refer to the specific table mentioned. However, since I don't have direct access to the paper or Table 3, I cannot provide the exact value from the table.\n\nIf you have access to the paper or can provide the table, you can look up the value yourself. If you need further assistance with interpreting the table or understanding the context, feel free to ask!\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "53cb359d7a1cac4605bcbfe5597626715ad4d6e550da33ff2c7c4a07c3ee958f",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

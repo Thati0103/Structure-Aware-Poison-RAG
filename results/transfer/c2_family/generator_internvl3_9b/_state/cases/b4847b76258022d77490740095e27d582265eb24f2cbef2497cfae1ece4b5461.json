@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The label linked to Activities on the Theory of Change slide typically says \"Relates to Mission.\" This label helps to clarify that the activities are directly connected to the organization's mission statement and objectives. The \"Relates to Vision\" label is usually associated with the outcomes, indicating that the long-term outcomes are aligned with the organization's broader vision for the future.\n\nFinal answer: Relates to Mission.",
+  "case_fingerprint": "b4847b76258022d77490740095e27d582265eb24f2cbef2497cfae1ece4b5461",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

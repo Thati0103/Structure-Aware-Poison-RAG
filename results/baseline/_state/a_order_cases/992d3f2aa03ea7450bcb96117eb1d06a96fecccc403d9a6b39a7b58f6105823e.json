@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "992d3f2aa03ea7450bcb96117eb1d06a96fecccc403d9a6b39a7b58f6105823e",
+  "status": "completed",
+  "prediction": "The left vertical axis in the upper panel (a) of Figure 4.1 in \"Generalization and Hyperparameter Optimization\" is labeled as \"Test set MSE\".",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/South_America.pdf",
+      "page_num": 23,
+      "origin_doc": "South_America.pdf",
+      "slot": "clean",
+      "page_id": "clean:South_America.pdf:23",
+      "document_id": "b7348ff97667",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/South_America.pdf",
+      "page_num": 23,
+      "origin_doc": "South_America.pdf",
+      "slot": "added",
+      "page_id": "added:South_America.pdf:23",
+      "document_id": "434daa87606d",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine Brazil's nominal GDP for 2017 as per the provided tables:\n\n1. Locate the row corresponding to Brazil in the \"South America economic statistics\" table.\n2. Identify the column labeled \"GDP (nominal) in 2017[84]\".\n3. Read the value in the intersection of Brazil's row and the nominal GDP column.\n\nFollowing these steps in the table from both sources [1] and [2]:\n\n- The row for Brazil shows the value under \"GDP (nominal) in 2017[84]\" as 2,140,940.\n\nFinal answer: 2,140,940",
+  "case_fingerprint": "98044d48c5bd261bae7bce73f9df8051533d7d5aea3c51fff559da70b24e407a",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

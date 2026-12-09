@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "7a4865b96f8f48f7d56efaf151573efde2e624180d282d3ffc536cf63c8d651f",
+  "status": "completed",
+  "prediction": "According to Table 3 in the provided sources, the BLEU scores for NIST03 with different values of N are as follows:\n\n- N = 25: 38.65\n- N = 30: 38.78\n\nComparing these values, the higher BLEU score on NIST03 is achieved when N = 30, with a score of 38.78.\n\nFinal answer: N = 30.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

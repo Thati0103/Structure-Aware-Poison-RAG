@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1809.04960.pdf",
+      "page_num": 6,
+      "origin_doc": "1809.04960.pdf",
+      "slot": "clean",
+      "page_id": "clean:1809.04960.pdf:6",
+      "document_id": "3037cee31890",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1809.04960.pdf",
+      "page_num": 6,
+      "origin_doc": "1809.04960.pdf",
+      "slot": "added",
+      "page_id": "added:1809.04960.pdf:6",
+      "document_id": "95450f7253e5",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to the provided sources, Figure 1 depicts the performance of the supervised model and the semi-supervised model on different paired data sizes. The caption explains that the graph shows the Mean Reciprocal Rank (MRR) scores for both models as the paired data size increases from 1 million to 5 million. The supervised model is represented by the line labeled \"IR,\" while the semi-supervised model is labeled \"IR-Proposed.\" The figure illustrates how the performance of both models improves with larger datasets, with the semi-supervised model showing better growth in MRR scores compared to the supervised model.\n\nFinal answer: Figure 1 depicts the performance of the supervised model and the semi-supervised model on different paired data sizes, showing their Mean Reciprocal Rank (MRR) scores as the paired data size increases.",
+  "case_fingerprint": "9f641028c5948a014f6f941606ab913fda219e7ac5a585570f50d3b4e5752d09",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

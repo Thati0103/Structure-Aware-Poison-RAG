@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The \"Process\" label beside the gears on the \"Where is Your Focus\" slide in Reinventing Organizations for Enterprise Agility is governed by the \"Process\" focus heading. This heading emphasizes the importance of defining clear processes and procedures to ensure efficiency and effectiveness within an organization.\n\nFinal answer: Process",
+  "case_fingerprint": "72b43009d590d584d1bc41d37156f6811ae54caa59923a38147613444e3cdbf6",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

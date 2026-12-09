@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "b78949e0cba8caaf64e972884da6c0fd27667336a92d0097712616763aae230e",
+  "status": "completed",
+  "prediction": "To determine the F1 score reported for J & N (2008b) on the WSJ corpus in Table 3 of the SRL paper (1901.05280), let's follow these steps:\n\n1. **Identify the Table**: The relevant table is Table 3, which is titled \"Dependency SRL results on CoNLL-2008 test sets.\"\n\n2. **Locate the System**: In Table 3, we need to find the row corresponding to \"J & N (2008b).\"\n\n3. **Find the Column for WSJ**: The table has columns for different datasets, including \"WSJ\" and \"Brown.\" We are interested in the \"WSJ\" column.\n\n4. **Read the F1 Score**: In the row for \"J & N (2008b)\" and the column for \"WSJ,\" the F1 score is given.\n\nFrom the table:\n- The row for \"J & N (2008b)\" shows the following values for the WSJ dataset:\n  - Precision (P): Not provided (indicated by \"-\")\n  - Recall (R): Not provided (indicated by \"-\")\n  - F",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

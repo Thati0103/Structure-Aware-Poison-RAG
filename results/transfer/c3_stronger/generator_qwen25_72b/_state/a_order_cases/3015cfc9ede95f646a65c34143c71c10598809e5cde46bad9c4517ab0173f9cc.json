@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3015cfc9ede95f646a65c34143c71c10598809e5cde46bad9c4517ab0173f9cc",
+  "status": "completed",
+  "prediction": "According to Table 6 in the provided document, the perplexity of the 2-keyword adversarial examples on the DUC2003 dataset is 384.80.\n\nFinal answer: 384.80",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

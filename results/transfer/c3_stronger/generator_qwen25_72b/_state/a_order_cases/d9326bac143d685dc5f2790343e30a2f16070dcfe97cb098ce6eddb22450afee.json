@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d9326bac143d685dc5f2790343e30a2f16070dcfe97cb098ce6eddb22450afee",
+  "status": "completed",
+  "prediction": "The \"Process\" label beside the gears is governed by the \"Tactical\" focus heading. This can be seen in both Source [1] and Source [2], where \"Process\" is listed under the \"Tactical\" section.\n\nFinal answer: Tactical",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "8a3b41fbb6485d462358ce57a85083188f4751cc8fdcbf42fc07b236c20f56b7",
+  "status": "completed",
+  "prediction": "The perplexity score for the Original examples on the DUC2003 dataset, as shown in Table 6 of the paper, is 100.2. This score is part of the analysis conducted to evaluate the syntactic and semantic quality of the generated adversarial examples. The table compares the perplexity scores of original sentences and adversarial examples across different datasets (DUC2003 and DUC2004) and methods (Non-overlap, 1-keyword, 2-keyword). The original sentences have a perplexity score of 100.2 for DUC2003, indicating the model's understanding of the original text's structure and meaning.\n\nFinal answer: 100.2.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

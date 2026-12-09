@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "8b7f8fffd897eb02845ab5313f83bc0ee90a5327efd450381d00e84ae5a9ea53",
+  "status": "completed",
+  "prediction": "The vertical-axis title of Figure 3 in the keyword-spotting paper is \"Accuracy.\" This is evident from the label on the y-axis in both Source [2] and Source [3], which show the graph with the metric of accuracy plotted against the number of real speech examples per word. The figure compares the performance of different models with and without synthetic speech augmentation.\n\nFinal answer: Accuracy.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

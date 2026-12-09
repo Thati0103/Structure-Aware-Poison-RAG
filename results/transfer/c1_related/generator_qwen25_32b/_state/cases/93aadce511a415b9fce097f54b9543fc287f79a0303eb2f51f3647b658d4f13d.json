@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/10.pdf",
+      "page_num": 13,
+      "origin_doc": "10.pdf",
+      "slot": "clean",
+      "page_id": "clean:10.pdf:13",
+      "document_id": "7c0dae85b46e",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/10.pdf",
+      "page_num": 13,
+      "origin_doc": "10.pdf",
+      "slot": "added",
+      "page_id": "added:10.pdf:13",
+      "document_id": "cd091860d0e5",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The Theory of Change slide in both Source [1] and Source [2] shows a diagram where the \"Activities\" column is indeed linked to \"Mission\" by the lower label \"Relates to Mission.\" This connection is visually represented by an arrow pointing from the \"Activities\" column to the label \"Relates to Mission.\"\n\nFinal answer: Yes.",
+  "case_fingerprint": "93aadce511a415b9fce097f54b9543fc287f79a0303eb2f51f3647b658d4f13d",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

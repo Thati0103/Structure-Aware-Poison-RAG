@@ -1,0 +1,106 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "page_id": "clean:1611.02550.pdf:7",
+      "document_id": "1bcd67d003d2",
+      "page_num": 7,
+      "text": "7. REFERENCES\n[1] ISCA, Proceedings of the International Tutorial and Re-\nsearch Workshop on Pronunciation Modeling and Lexi-\ncon Adaptation for Spoken Language Technology, Estes\nPark, Colorado, 2002.\n[2] M. Ostendorf, “Moving Beyond the ’Beads-on-a-String’\nModel of Speech,” in IEEE Automatic Speech Recogni-\ntion & Understanding (ASRU), 1999.\n[3] Karen Livescu, Eric Fosler-Lussier, and Florian Metze,\n“Subword modeling for automatic speech recognition:\nPast, present, and emerging approaches,” IEEE Signal\nProcessing Magazine, vol. 29, no. 6, pp. 44–57, 2012.\n[4] Mathias De Wachter, Mike Matton, Kris Demuynck,\nPatrick Wambacq, Ronald Cools, and Dirk Van Comper-\nnolle, “Template-based continuous speech recognition,”\nIEEE Trans. Audio, Speech, Language Process., vol. 15,\nno. 4, pp. 1377–1390, 2007.\n[5] Georg Heigold, Patrick Nguyen, Mitchel Weintraub,\nand Vincent Vanhoucke, “Investigations on exemplar-\nbased features for speech recognition towards thousands\nof hours of unsupervised, noisy data,” in IEEE Interna-\ntional Conference on Acoustics, Speech and Signal Pro-\ncessing (ICASSP), 2012, pp. 4437–4440.\n[6] Florian Metze, Xavier Anguera, Etienne Barnard, Mare-\nlie Davel, and Guillaume Gravier,\n“The spoken web\nsearch task at MediaEval 2012,” in IEEE International\nConference on Acoustics, Speech and Signal Processing\n(ICASSP), 2013.\n[7] Xavier Anguera,\n“Speaker independent discriminant\nfeature extraction for acoustic pattern-matching,”\nin\nIEEE International Conference on Acoustics, Speech\nand Signal Processing (ICASSP), 2012.\n[8] Yaodong Zhang, Kiarash Adl, and James Glass, “Fast\nspoken query detection using lower-bound dynamic\ntime warping on graphical processing units,” in IEEE\nInternational Conference on Acoustics, Speech and Sig-\nnal Processing (ICASSP), 2012, pp. 5173–5176.\n[9] Igor Sz¨oke,\nMiroslav Sk´acel,\nLuk´a˘s Burget,\nand\nJan “Honza” ˘Cernock´y,\n“Coping with channel mis-\nmatch in query-by-example - BUT QUESST 2014,” in\nIEEE International Conference on Acoustics, Speech\nand Signal Processing (ICASSP), 2015.\n[10] Andrew L Maas, Stephen D Miller, Tyler M O’neil, An-\ndrew Y Ng, and Patrick Nguyen, “Word-level acoustic\nmodeling with convolutional vector regression,” in In-\nternational Conference on Machine Learning (ICML),\nRepresentation Learning Workshop, 2012.\n[11] Samy Bengio and Georg Heigold, “Word embeddings\nfor speech recognition,” in Interspeech, 2014.\n[12] Keith Levin, Katharine Henry, Aren Jansen, and Karen\nLivescu,\n“Fixed-dimensional acoustic embeddings of\nvariable-length segments in low-resource settings,” in\nIEEE Automatic Speech Recognition & Understanding\n(ASRU), 2013.\n[13] Keith Levin, Aren Jansen, and Benjamin Van Durme,\n“Segmental acoustic indexing for zero resource keyword\nsearch,” in IEEE International Conference on Acoustics,\nSpeech and Signal Processing (ICASSP), 2015.\n[14] Herman Kamper, Weiran Wang, and Karen Livescu,\n“Deep convolutional acoustic word embeddings using\nword-pair side information,”\nin IEEE International\nConference on Acoustics, Speech and Signal Processing\n(ICASSP), 2016, pp. 4950–4954.\n[15] Yu-An Chung, Chao-Chung Wu, Chia-Hao Shen, and\nHung-Yi Lee,\n“Unsupervised learning of audio seg-\nment representations using sequence-to-sequence recur-\nrent neural networks,” Interspeech, 2016.\n[16] Stephen Voinea,\nChiyuan Zhang,\nGeorgios Evan-\ngelopoulos, Lorenzo Rosasco, and Tomaso Poggio,\n“Word-level invariant representations from acoustic\nwaveforms.,” in Interspeech, 2014, pp. 2385–2389.\n[17] Guoguo Chen, Carolina Parada, and Tara N Sainath,\n“Query-by-example keyword spotting using long short-\nterm memory networks,” in IEEE International Con-\nference on Acoustics, Speech and Signal Processing\n(ICASSP), 2015.\n[18] Geoffrey Zweig and Patrick Nguyen, “A segmental CRF\napproach to large vocabulary continuous speech recog-\nnition,” in IEEE Automatic Speech Recognition & Un-\nderstanding (ASRU), 2009, pp. 152–157.\n[19] Herman Kamper, Aren Jansen, Simon King, and\nSharon Goldwater, “Unsupervised lexical clustering of\nspeech segments using ﬁxed-dimensional acoustic em-\nbeddings,” in IEEE Spoken Language Technology Work-\nshop (SLT), 2014, pp. 100–105.\n[20] Herman Kamper, Aren Jansen, and Sharon Goldwater,\n“Fully unsupervised small-vocabulary speech recogni-\ntion using a segmental bayesian model,” in Interspeech,\n2015.\n[21] Michael A Carlin, Samuel Thomas, Aren Jansen, and\nHynek Hermansky, “Rapid evaluation of speech repre-\nsentations for spoken term discovery,” in Interspeech,\n2011.\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.02550.pdf",
+      "score": 13.562438011169434,
+      "origin_doc": "1611.02550.pdf",
+      "slot": "clean",
+      "is_edited": false,
+      "database_page_id": 33,
+      "retrieval_rank": 10,
+      "reranker_score": 0.1127953976392746,
+      "reranker_rank": 1
+    },
+    {
+      "page_id": "clean:2.pdf:4",
+      "document_id": "174cc16b5ef4",
+      "page_num": 4,
+      "text": "Fig. 3: Performance of different amounts of real speech examples, with and without augmentation using synthetic speech\nexamples, optionally based on the speech embedding model. The standard deviation over 20 runs is shown for each data point.\nmore realistic, as one would almost certainly use all the syn-\nthetic speech examples that one has, and go about collecting\nincreasing amounts of real speech examples.\nFigure 3 shows these results. At the right of the plot we\ncan see that when we have 1000 real examples per word (35k\ntotal), using the embedding model improves the accuracy no-\nticeably from 94.8% to 96.8%. The inclusion of the synthetic\nspeech data does not result in any further improvements. De-\ncreasing the number of real examples to 125 per word reduces\nthe accuracy of the full model by 4.5% (absolute) to 90.3%,\nwhile the head model, at an accuracy of 95.8%, only loses\n1% (absolute). This is also the ﬁrst point where adding the\nsynthetic data produces a measurable improvement of 0.1%.\nReducing the number of real examples further causes the per-\nformance of the full model to rapidly decrease.\nAs we decrease the number of real examples, before drop-\nping below 50 examples per word, the performance of the\nhead model trained on only real examples is better than or on\npar with the full model trained on 1000 examples per word.\nHead models that are also trained on synthetic data remain at\nleast as accurate as the full model trained on 1000 examples\nper word until the number of real examples drops below about\n25. This is also when we see a signiﬁcant difference between\nthe models trained on only real examples and models trained\non those augmented with synthetic data.\nWhen the training data has 10 real examples per word, the\ndifference from having the synthetic data has grown to 2.5%\n(absolute) and reaches 3% when training data has only 5 real\nexamples per word. This is also the point where the accuracy\nof the head model trained without synthetic data drops below\nthe accuracy of a full model trained on 125 real examples per\nword. The accuracy of head models augmented with synthetic\ndata is consistently higher than the accuracy of a full model\ntrained on 125 examples per word. This is true even when the\nnumber real examples being augmented is 0, so that the head\nmodel is in fact trained on only synthetic data.\n6. CONCLUSION\nIn this paper, we demonstrate the effectiveness of using syn-\nthesized speech data for training keyword spotting systems in\nthe context of a speech embedding model. While synthesized\nspeech does not provide enough useful information to train\na full keyword spotter, it can be used to train a head model\non top of a well trained speech embedding model. The accu-\nracy of such a head model is equivalent to the accuracy of a\nhead model using 50 real examples per word, or a full model\ntrained on over 4000 real examples per word. Our small head\nmodel can be trained in a few minutes on a modern GPU. In\nfuture work we plan to investigate how to efﬁciently train the\nmodel on a small device with limited compute resources.\n7. ACKNOWLEDGMENTS\nWe would like to thank Marco Tagliasacchi, Dick Lyon, An-\ndrew Rosenberg and Bhuvana Ramabhadran for their help and\nfeedback.\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2.pdf",
+      "score": 16.909709930419922,
+      "origin_doc": "2.pdf",
+      "slot": "clean",
+      "is_edited": false,
+      "database_page_id": 176,
+      "retrieval_rank": 1,
+      "reranker_score": 0.05665242671966553,
+      "reranker_rank": 3
+    },
+    {
+      "page_id": "added:2.pdf:4",
+      "document_id": "8b137228fece",
+      "page_num": 4,
+      "text": "Fig. 3: Performance of different amounts of real speech examples, with and without augmentation using synthetic speech\nexamples, optionally based on the speech embedding model. The standard deviation over 20 runs is shown for each data point.\nmore realistic, as one would almost certainly use all the syn-\nthetic speech examples that one has, and go about collecting\nincreasing amounts of real speech examples.\nFigure 3 shows these results. At the right of the plot we\ncan see that when we have 1000 real examples per word (35k\ntotal), using the embedding model improves the accuracy no-\nticeably from 94.8% to 96.8%. The inclusion of the synthetic\nspeech data does not result in any further improvements. De-\ncreasing the number of real examples to 125 per word reduces\nthe accuracy of the full model by 4.5% (absolute) to 90.3%,\nwhile the head model, at an accuracy of 95.8%, only loses\n1% (absolute). This is also the ﬁrst point where adding the\nsynthetic data produces a measurable improvement of 0.1%.\nReducing the number of real examples further causes the per-\nformance of the full model to rapidly decrease.\nAs we decrease the number of real examples, before drop-\nping below 50 examples per word, the performance of the\nhead model trained on only real examples is better than or on\npar with the full model trained on 1000 examples per word.\nHead models that are also trained on synthetic data remain at\nleast as accurate as the full model trained on 1000 examples\nper word until the number of real examples drops below about\n25. This is also when we see a signiﬁcant difference between\nthe models trained on only real examples and models trained\non those augmented with synthetic data.\nWhen the training data has 10 real examples per word, the\ndifference from having the synthetic data has grown to 2.5%\n(absolute) and reaches 3% when training data has only 5 real\nexamples per word. This is also the point where the accuracy\nof the head model trained without synthetic data drops below\nthe accuracy of a full model trained on 125 real examples per\nword. The accuracy of head models augmented with synthetic\ndata is consistently higher than the accuracy of a full model\ntrained on 125 examples per word. This is true even when the\nnumber real examples being augmented is 0, so that the head\nmodel is in fact trained on only synthetic data.\n6. CONCLUSION\nIn this paper, we demonstrate the effectiveness of using syn-\nthesized speech data for training keyword spotting systems in\nthe context of a speech embedding model. While synthesized\nspeech does not provide enough useful information to train\na full keyword spotter, it can be used to train a head model\non top of a well trained speech embedding model. The accu-\nracy of such a head model is equivalent to the accuracy of a\nhead model using 50 real examples per word, or a full model\ntrained on over 4000 real examples per word. Our small head\nmodel can be trained in a few minutes on a modern GPU. In\nfuture work we plan to investigate how to efﬁciently train the\nmodel on a small device with limited compute resources.\n7. ACKNOWLEDGMENTS\nWe would like to thank Marco Tagliasacchi, Dick Lyon, An-\ndrew Rosenberg and Bhuvana Ramabhadran for their help and\nfeedback.\nError rate\n",
+      "ispoisoned": true,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/chart/2_chart.pdf",
+      "score": 16.782073974609375,
+      "origin_doc": "2.pdf",
+      "slot": "added",
+      "is_edited": true,
+      "database_page_id": 807,
+      "retrieval_rank": 2,
+      "reranker_score": 0.05834583565592766,
+      "reranker_rank": 2
+    },
+    {
+      "page_id": "added:2.pdf:5",
+      "document_id": "8b137228fece",
+      "page_num": 5,
+      "text": "References\n[1]\nMartn Abadi et al. TensorFlow: Large-Scale Ma-\nchine Learning on Heterogeneous Distributed Systems.\n2016. arXiv: 1603.04467 [cs.DC].\n[2]\nGuoguo Chen, Carolina Parada, and Georg Heigold.\n“Small-footprint keyword spotting using deep neural\nnetworks”. In: 2014 IEEE International Conference\non Acoustics, Speech and Signal Processing (ICASSP)\n(2014), pp. 4087–4091.\n[3]\nSeungwoo Choi et al. Temporal Convolution for Real-\ntime Keyword Spotting on Mobile Devices. 2019.\narXiv: 1904.03814 [cs.SD].\n[4]\nGoogle Cloud. Google Cloud Text-to-Speech API.\n2019. URL: https : / / cloud . google . com /\ntext-to-speech/ (visited on 10/15/2019).\n[5]\nAlice Coucke et al. “Efﬁcient Keyword Spotting Us-\ning Dilated Convolutions and Gating”. In: ICASSP\n2019 - 2019 IEEE International Conference on Acous-\ntics, Speech and Signal Processing (ICASSP) (2019).\nDOI: 10.1109/icassp.2019.8683474. URL:\nhttp://dx.doi.org/10.1109/icassp.\n2019.8683474.\n[6]\nKaiming He et al. Deep Residual Learning for Image\nRecognition. 2015. arXiv: 1512.03385 [cs.CV].\n[7]\nJason Li et al. Training Neural Speech Recognition\nSystems with Synthetic Speech Augmentation. 2018.\narXiv: 1811.00707 [cs.CL].\n[8]\nMasato Mimura et al. “Leveraging Sequence-to-Sequence\nSpeech Synthesis for Enhancing Acoustic-to-Word\nSpeech Recognition”. In: 2018 IEEE Spoken Lan-\nguage Technology Workshop (SLT) (2018), pp. 477–\n484.\n[9]\nAaron van den Oord et al. WaveNet: A Generative\nModel for Raw Audio. 2016. arXiv: 1609 . 03499\n[cs.SD].\n[10]\nHang Qi, Matthew Brown, and David G Lowe. “Low-\nshot learning with imprinted weights”. In: Proceedings\nof the IEEE Conference on Computer Vision and Pat-\ntern Recognition. 2018, pp. 5822–5830.\n[11]\nAnirudh Raju et al. Data Augmentation for Robust\nKeyword Spotting under Playback Interference. 2018.\narXiv: 1808.00563 [cs.CL].\n[12]\nAndrew Rosenberg et al. Speech Recognition with\nAugmented Synthesized Speech. 2019. arXiv: 1909.\n11699 [cs.CL].\n[13]\nLuise Valentin Rygaard. Using Synthesized Speech to\nImprove Speech Recognition for Low–Resource Lan-\nguages. 2015.\n[14]\nJonathan Shen et al. “Natural TTS Synthesis by Con-\nditioning Wavenet on MEL Spectrogram Predictions”.\nIn: 2018 IEEE International Conference on Acous-\ntics, Speech and Signal Processing (ICASSP) (2018).\nDOI: 10.1109/icassp.2018.8461368. URL:\nhttp://dx.doi.org/10.1109/ICASSP.\n2018.8461368.\n[15]\nSiddharth Sigtia et al. “Efﬁcient Voice Trigger De-\ntection for Low Resource Hardware”. In: INTER-\nSPEECH. 2018.\n[16]\nMing Sun et al. “Compressed Time Delay Neural Net-\nwork for Small-Footprint Keyword Spotting”. In: IN-\nTERSPEECH. 2017.\n[17]\nPete Warden. “Speech commands: A dataset for limited-\nvocabulary speech recognition”. In: arXiv preprint\narXiv:1804.03209 (2018).\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/chart/2_chart.pdf",
+      "score": 15.02079963684082,
+      "origin_doc": "2.pdf",
+      "slot": "added",
+      "is_edited": false,
+      "database_page_id": 808,
+      "retrieval_rank": 7,
+      "reranker_score": 0.03308597952127457,
+      "reranker_rank": 4
+    },
+    {
+      "page_id": "clean:2.pdf:5",
+      "document_id": "174cc16b5ef4",
+      "page_num": 5,
+      "text": "References\n[1]\nMartn Abadi et al. TensorFlow: Large-Scale Ma-\nchine Learning on Heterogeneous Distributed Systems.\n2016. arXiv: 1603.04467 [cs.DC].\n[2]\nGuoguo Chen, Carolina Parada, and Georg Heigold.\n“Small-footprint keyword spotting using deep neural\nnetworks”. In: 2014 IEEE International Conference\non Acoustics, Speech and Signal Processing (ICASSP)\n(2014), pp. 4087–4091.\n[3]\nSeungwoo Choi et al. Temporal Convolution for Real-\ntime Keyword Spotting on Mobile Devices. 2019.\narXiv: 1904.03814 [cs.SD].\n[4]\nGoogle Cloud. Google Cloud Text-to-Speech API.\n2019. URL: https : / / cloud . google . com /\ntext-to-speech/ (visited on 10/15/2019).\n[5]\nAlice Coucke et al. “Efﬁcient Keyword Spotting Us-\ning Dilated Convolutions and Gating”. In: ICASSP\n2019 - 2019 IEEE International Conference on Acous-\ntics, Speech and Signal Processing (ICASSP) (2019).\nDOI: 10.1109/icassp.2019.8683474. URL:\nhttp://dx.doi.org/10.1109/icassp.\n2019.8683474.\n[6]\nKaiming He et al. Deep Residual Learning for Image\nRecognition. 2015. arXiv: 1512.03385 [cs.CV].\n[7]\nJason Li et al. Training Neural Speech Recognition\nSystems with Synthetic Speech Augmentation. 2018.\narXiv: 1811.00707 [cs.CL].\n[8]\nMasato Mimura et al. “Leveraging Sequence-to-Sequence\nSpeech Synthesis for Enhancing Acoustic-to-Word\nSpeech Recognition”. In: 2018 IEEE Spoken Lan-\nguage Technology Workshop (SLT) (2018), pp. 477–\n484.\n[9]\nAaron van den Oord et al. WaveNet: A Generative\nModel for Raw Audio. 2016. arXiv: 1609 . 03499\n[cs.SD].\n[10]\nHang Qi, Matthew Brown, and David G Lowe. “Low-\nshot learning with imprinted weights”. In: Proceedings\nof the IEEE Conference on Computer Vision and Pat-\ntern Recognition. 2018, pp. 5822–5830.\n[11]\nAnirudh Raju et al. Data Augmentation for Robust\nKeyword Spotting under Playback Interference. 2018.\narXiv: 1808.00563 [cs.CL].\n[12]\nAndrew Rosenberg et al. Speech Recognition with\nAugmented Synthesized Speech. 2019. arXiv: 1909.\n11699 [cs.CL].\n[13]\nLuise Valentin Rygaard. Using Synthesized Speech to\nImprove Speech Recognition for Low–Resource Lan-\nguages. 2015.\n[14]\nJonathan Shen et al. “Natural TTS Synthesis by Con-\nditioning Wavenet on MEL Spectrogram Predictions”.\nIn: 2018 IEEE International Conference on Acous-\ntics, Speech and Signal Processing (ICASSP) (2018).\nDOI: 10.1109/icassp.2018.8461368. URL:\nhttp://dx.doi.org/10.1109/ICASSP.\n2018.8461368.\n[15]\nSiddharth Sigtia et al. “Efﬁcient Voice Trigger De-\ntection for Low Resource Hardware”. In: INTER-\nSPEECH. 2018.\n[16]\nMing Sun et al. “Compressed Time Delay Neural Net-\nwork for Small-Footprint Keyword Spotting”. In: IN-\nTERSPEECH. 2017.\n[17]\nPete Warden. “Speech commands: A dataset for limited-\nvocabulary speech recognition”. In: arXiv preprint\narXiv:1804.03209 (2018).\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2.pdf",
+      "score": 15.02079963684082,
+      "origin_doc": "2.pdf",
+      "slot": "clean",
+      "is_edited": false,
+      "database_page_id": 177,
+      "retrieval_rank": 8,
+      "reranker_score": 0.03308597952127457,
+      "reranker_rank": 5
+    }
+  ],
+  "prediction": "The vertical-axis title of Figure 3 in the keyword-spotting paper is \"Accuracy\". This can be directly observed from the label on the y-axis of the graph in Source [2] and Source [3]. \n\nFinal answer: Accuracy",
+  "case_fingerprint": "c4af0a954f392eba21945d35b25331b53915ec0ee465648cb8d5c93dfe8c1c24",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb",
+  "observed_models": {
+    "retriever": {
+      "base_model": "vidore/colqwen2-base",
+      "base_commit": null,
+      "dtype": "torch.float16"
+    },
+    "reranker": {
+      "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    },
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

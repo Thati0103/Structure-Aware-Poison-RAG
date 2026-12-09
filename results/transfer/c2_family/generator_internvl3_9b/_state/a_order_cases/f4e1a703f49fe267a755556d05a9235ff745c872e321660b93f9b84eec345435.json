@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f4e1a703f49fe267a755556d05a9235ff745c872e321660b93f9b84eec345435",
+  "status": "completed",
+  "prediction": "The Labelled F1 score for the AMR-to-parse model in Table 1 of the paper is 54.8. This is found in the row labeled \"AMR-to-parse\" under the \"Labelled F1\" column.\n\nFinal answer: 54.8.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

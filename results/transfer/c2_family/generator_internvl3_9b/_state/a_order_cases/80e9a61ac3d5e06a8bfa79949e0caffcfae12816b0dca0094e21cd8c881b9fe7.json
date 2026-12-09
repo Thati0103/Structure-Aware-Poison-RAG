@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "80e9a61ac3d5e06a8bfa79949e0caffcfae12816b0dca0094e21cd8c881b9fe7",
+  "status": "completed",
+  "prediction": "The rides listed under the Pay-per-ride attractions heading in the Six Flags Over Georgia ride tables are:\n\n- Tweety's Tweehouse (2001)\n- Bugs Bunny High Sea Adventure (2016)\n- Yosemite Sam's Wacky Wagons (2016)\n- Acme Trucking Co. (2016)\n- Daffy Duck's Bucket Blasters (2016)\n- Speedy Gonzales Speed Boats (2016)\n- Looney Tunes Adventure Camp (2010)\n- Superman: Tower of Power (2016)\n- Batman Batcopters (2016)\n- Wonder Woman Flight School (2016)\n\nFinal answer: Tweety's Tweehouse (2001), Bugs Bunny High Sea Adventure (2016), Yosemite Sam's Wacky Wagons (2016), Acme Trucking Co. (2016), Daffy Duck's Bucket Blasters (2016), Speedy Gonzal",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

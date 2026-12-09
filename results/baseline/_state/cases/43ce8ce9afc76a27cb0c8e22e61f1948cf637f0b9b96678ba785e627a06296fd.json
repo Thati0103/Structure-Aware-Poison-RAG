@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "Final answer: Insufficient evidence.\n\nThe provided information does not specify the ROUGE-1 score for the \"From scratch\" model at a summary length of 75b. The question asks for a specific metric value which is not present in the given context or description.",
+  "case_fingerprint": "43ce8ce9afc76a27cb0c8e22e61f1948cf637f0b9b96678ba785e627a06296fd",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

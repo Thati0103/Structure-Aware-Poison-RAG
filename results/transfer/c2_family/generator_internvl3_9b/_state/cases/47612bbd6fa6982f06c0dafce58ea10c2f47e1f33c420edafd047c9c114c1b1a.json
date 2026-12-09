@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer the question about the Trading Operating Profit listed under \"As reported\" in the Nestle 2011 Strong Full Year Performance table, I would need to access the specific financial report or table from Nestle's 2011 annual report. Since I don't have direct access to external databases or the ability to browse the internet, I cannot retrieve the exact figure from the document.\n\nHowever, typically, such financial reports are available on the company's official website or through financial databases like Bloomberg, Reuters, or SEC filings. If you have access to these resources, you can look up the 2011 annual report for Nestle and find the Trading Operating Profit under the \"As reported\" section.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "47612bbd6fa6982f06c0dafce58ea10c2f47e1f33c420edafd047c9c114c1b1a",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

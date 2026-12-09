@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "39d8562e5808ce9456d1b4aa784c424637b5c14438764727f56ad887f8ac9394",
+  "status": "completed",
+  "prediction": "The Trading Operating Profit listed under \"As reported\" in the Nestle 2011 Strong Full Year Performance table is 12.5 bn CHF [1]. \n\nFinal answer: 12.5 bn CHF",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

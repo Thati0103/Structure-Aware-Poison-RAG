@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "dc8ddf1f91e0b3b14c5d12d129db2c512c7249ccaaf56ea5d30d36f8f4bd8133",
+  "status": "completed",
+  "prediction": "The Siamese model produced the word embeddings shown in the top t-SNE panel.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer this question, I need to refer to the specific data presented in Table 1 of the paper \"Factorising AMR generation through syntax\". However, as an AI, I don't have direct access to external documents or tables unless they are provided within the context of our conversation. Since the table is not included here, I cannot extract the Unlabelled F1 score for the Unconditional model from this information.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "0d96b24a2a5978e5bc4177ea49b8c018ff9ddd750eab8642f850b45b0f50f711",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

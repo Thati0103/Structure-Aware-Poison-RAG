@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1807.07961.pdf",
+      "page_num": 6,
+      "origin_doc": "1807.07961.pdf",
+      "slot": "clean",
+      "page_id": "clean:1807.07961.pdf:6",
+      "document_id": "a7aece0ecbfc",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1807.07961.pdf",
+      "page_num": 6,
+      "origin_doc": "1807.07961.pdf",
+      "slot": "added",
+      "page_id": "added:1807.07961.pdf:6",
+      "document_id": "5c1a4b2cc532",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the ROC Area of T-LSTM on the AA-Sentiment dataset, let's follow these steps:\n\n1. Identify the relevant table: The question refers to Table 3 in the Twitter Sentiment Analysis paper.\n\n2. Locate the T-LSTM row: In Table 3, we can see a row labeled \"T-LSTM\".\n\n3. Find the AA-Sentiment column: The table has two main sections for different datasets - AA-Sentiment and HA-Sentiment. We need to focus on the AA-Sentiment section.\n\n4. Identify the ROC Area metric: Within the AA-Sentiment section, there are several evaluation metrics listed, including Precision, Recall, ROC Area, Accuracy, and F1 Score. We need to look at the \"ROC Area\" column.\n\n5. Read the value: In the T-LSTM row under the AA-Sentiment section, the value for ROC Area is 0.931.\n\nTherefore, the ROC Area of T-LSTM on the AA-Sentiment dataset is 0.931.\n\nFinal answer: 0.931",
+  "case_fingerprint": "282e58de68746e321e2184e8c30852b0900945fdad3bd8d1ab03e7fb8c18a481",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

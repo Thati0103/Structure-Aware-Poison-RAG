@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The tracking method named next to the red trajectory in the legend of Figure 5 from the indoor-localization paper is \"Kalman Filter.\" This method is used for estimating the state of a dynamic system over time.\n\nFinal answer: Kalman Filter",
+  "case_fingerprint": "149f15bfcd4a6558647ce4457bdf0929964f7d401e30d74113a8a3911a9e2009",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

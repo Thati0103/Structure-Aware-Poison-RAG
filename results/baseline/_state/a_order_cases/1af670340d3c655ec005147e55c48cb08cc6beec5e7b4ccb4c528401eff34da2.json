@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "1af670340d3c655ec005147e55c48cb08cc6beec5e7b4ccb4c528401eff34da2",
+  "status": "completed",
+  "prediction": "The C-Tarone method has the higher recall on the ctg dataset.\n\nFinal answer: C-Tarone",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

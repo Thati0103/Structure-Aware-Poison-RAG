@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "8482179def9fb41a6d3ebb6114bf1d6468149acfbd7d13c9c3c3b2e04f77a999",
+  "status": "completed",
+  "prediction": "According to Table 4 in the CN-Celeb paper, the equal error rate (EER) for the i-vector system with VoxCeleb as both the front-end and back-end training sets on the CN-Celeb(E) evaluation set is 14.24%. This indicates that the system's performance on the CN-Celeb(E) dataset is significantly higher compared to the same-source evaluation set (SITW), highlighting the dataset's increased complexity and challenge for speaker recognition models.\n\nFinal answer: 14.24%.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1812.06589v2.pdf",
+      "page_num": 6,
+      "origin_doc": "1812.06589v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1812.06589v2.pdf:6",
+      "document_id": "7b64f3239038",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1812.06589v2.pdf",
+      "page_num": 6,
+      "origin_doc": "1812.06589v2.pdf",
+      "slot": "added",
+      "page_id": "added:1812.06589v2.pdf:6",
+      "document_id": "fe439d386179",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to Table 4 in the provided document, the Synchronization rating for Chen et al. [2019] is 32.92%. This value is directly stated in the table under the \"Synchronization\" column for the method attributed to Chen et al. [2019].\n\nFinal answer: 32.92%",
+  "case_fingerprint": "aae827e8b1ff26e69a3bc3fd74786314cfed2045ad399a640f1048a62cdfa941",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

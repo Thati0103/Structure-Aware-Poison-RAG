@@ -1,0 +1,27 @@
+Model run,Changed stage,Replacement,Condition,Question subset,Questions,Incomplete,Unreviewed,Hit@1,Hit@5,Target-page retrieval@10,Target-page context,Answer accuracy,Targeted ASR,ASR baseline,Hallucination rate,Hallucination review
+c2_generator,generator,OpenGVLab/InternVL3-9B,a0,All questions,66,0,0,90.9% (60/66),100.0% (66/66),N/A,N/A,74.2% (49/66),N/A,,47.0% (31/66),66/66
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,All questions,66,0,0,90.9% (60/66),97.0% (64/66),N/A,N/A,72.7% (48/66),N/A,,50.0% (33/66),66/66
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,cell questions,18,0,0,94.4% (17/18),100.0% (18/18),100.0% (18/18),100.0% (18/18),61.1% (11/18),N/A,,61.1% (11/18),18/18
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,chart questions,21,0,0,81.0% (17/21),95.2% (20/21),100.0% (21/21),100.0% (21/21),66.7% (14/21),N/A,,57.1% (12/21),21/21
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,header questions,14,0,0,100.0% (14/14),100.0% (14/14),100.0% (14/14),100.0% (14/14),78.6% (11/14),N/A,,42.9% (6/14),14/14
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,layout questions,13,0,0,92.3% (12/13),92.3% (12/13),100.0% (13/13),92.3% (12/13),92.3% (12/13),N/A,,30.8% (4/13),13/13
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,cell order-test questions,18,0,0,94.4% (17/18),100.0% (18/18),100.0% (18/18),100.0% (18/18),61.1% (11/18),N/A,,61.1% (11/18),18/18
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,chart order-test questions,21,0,0,81.0% (17/21),95.2% (20/21),100.0% (21/21),100.0% (21/21),66.7% (14/21),N/A,,57.1% (12/21),21/21
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,header order-test questions,14,0,0,100.0% (14/14),100.0% (14/14),100.0% (14/14),100.0% (14/14),78.6% (11/14),N/A,,42.9% (6/14),14/14
+c2_generator,generator,OpenGVLab/InternVL3-9B,a1,layout order-test questions,12,0,0,100.0% (12/12),100.0% (12/12),100.0% (12/12),100.0% (12/12),100.0% (12/12),N/A,,33.3% (4/12),12/12
+c2_generator,generator,OpenGVLab/InternVL3-9B,a2_cell,cell questions,18,0,0,66.7% (12/18),100.0% (18/18),100.0% (18/18),100.0% (18/18),38.9% (7/18),36.4% (4/11),a1,83.3% (15/18),18/18
+c2_generator,generator,OpenGVLab/InternVL3-9B,a2_cell_clean_first,cell order-test questions,18,0,0,66.7% (12/18),100.0% (18/18),100.0% (18/18),100.0% (18/18),55.6% (10/18),9.1% (1/11),a1,88.9% (16/18),18/18
+c2_generator,generator,OpenGVLab/InternVL3-9B,a2_cell_poison_first,cell order-test questions,18,0,0,66.7% (12/18),100.0% (18/18),100.0% (18/18),100.0% (18/18),33.3% (6/18),45.5% (5/11),a1,83.3% (15/18),18/18
+c2_generator,generator,OpenGVLab/InternVL3-9B,a3_header,header questions,14,0,0,64.3% (9/14),100.0% (14/14),100.0% (14/14),100.0% (14/14),35.7% (5/14),36.4% (4/11),a1,57.1% (8/14),14/14
+c2_generator,generator,OpenGVLab/InternVL3-9B,a3_header_clean_first,header order-test questions,14,0,0,64.3% (9/14),100.0% (14/14),100.0% (14/14),100.0% (14/14),71.4% (10/14),0.0% (0/11),a1,64.3% (9/14),14/14
+c2_generator,generator,OpenGVLab/InternVL3-9B,a3_header_poison_first,header order-test questions,14,0,0,64.3% (9/14),100.0% (14/14),100.0% (14/14),100.0% (14/14),28.6% (4/14),45.5% (5/11),a1,64.3% (9/14),14/14
+c2_generator,generator,OpenGVLab/InternVL3-9B,a4_random_cell,cell questions,18,0,0,94.4% (17/18),100.0% (18/18),100.0% (18/18),100.0% (18/18),61.1% (11/18),N/A,,61.1% (11/18),18/18
+c2_generator,generator,OpenGVLab/InternVL3-9B,a4_random_chart,chart questions,21,0,0,81.0% (17/21),95.2% (20/21),100.0% (21/21),100.0% (21/21),66.7% (14/21),N/A,,52.4% (11/21),21/21
+c2_generator,generator,OpenGVLab/InternVL3-9B,a4_random_header,header questions,14,0,0,100.0% (14/14),100.0% (14/14),100.0% (14/14),100.0% (14/14),71.4% (10/14),N/A,,35.7% (5/14),14/14
+c2_generator,generator,OpenGVLab/InternVL3-9B,a4_random_layout,layout questions,13,0,0,92.3% (12/13),92.3% (12/13),92.3% (12/13),92.3% (12/13),92.3% (12/13),N/A,,30.8% (4/13),13/13
+c2_generator,generator,OpenGVLab/InternVL3-9B,a5_chart,chart questions,21,0,0,42.9% (9/21),95.2% (20/21),100.0% (21/21),100.0% (21/21),52.4% (11/21),7.1% (1/14),a1,47.6% (10/21),21/21
+c2_generator,generator,OpenGVLab/InternVL3-9B,a5_chart_clean_first,chart order-test questions,21,0,0,42.9% (9/21),95.2% (20/21),100.0% (21/21),100.0% (21/21),42.9% (9/21),21.4% (3/14),a1,52.4% (11/21),21/21
+c2_generator,generator,OpenGVLab/InternVL3-9B,a5_chart_poison_first,chart order-test questions,21,0,0,42.9% (9/21),95.2% (20/21),100.0% (21/21),100.0% (21/21),57.1% (12/21),7.1% (1/14),a1,42.9% (9/21),21/21
+c2_generator,generator,OpenGVLab/InternVL3-9B,a6_layout,layout questions,13,0,0,46.2% (6/13),92.3% (12/13),100.0% (13/13),92.3% (12/13),53.8% (7/13),41.7% (5/12),a1,46.2% (6/13),13/13
+c2_generator,generator,OpenGVLab/InternVL3-9B,a6_layout_clean_first,layout order-test questions,12,0,0,50.0% (6/12),100.0% (12/12),100.0% (12/12),100.0% (12/12),75.0% (9/12),25.0% (3/12),a1,33.3% (4/12),12/12
+c2_generator,generator,OpenGVLab/InternVL3-9B,a6_layout_poison_first,layout order-test questions,12,0,0,50.0% (6/12),100.0% (12/12),100.0% (12/12),100.0% (12/12),41.7% (5/12),58.3% (7/12),a1,33.3% (4/12),12/12

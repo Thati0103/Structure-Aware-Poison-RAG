@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer this question, I would need to refer directly to Table 6 in the paper \"Seq2Sick: Evaluating the Robustness of Sequence-to-Sequence Models with Adversarial Examples.\" Since I cannot access external documents or databases, including the specific table from the paper, I am unable to provide the exact perplexity value for the Original examples on DUC2003.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "b4aec362ee1f7a1ba265ea37ac2a9f8a679a665d8ba3027b0d9dc91d3684281f",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

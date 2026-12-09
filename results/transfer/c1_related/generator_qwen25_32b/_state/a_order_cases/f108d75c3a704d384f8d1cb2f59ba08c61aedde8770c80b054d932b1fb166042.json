@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f108d75c3a704d384f8d1cb2f59ba08c61aedde8770c80b054d932b1fb166042",
+  "status": "completed",
+  "prediction": "To find the perplexity of the Original examples on DUC2003 in Table 6:\n\n1. Locate Table 6 in the provided sources.\n2. Identify the row labeled \"Original.\"\n3. Find the column labeled \"DUC2003.\"\n\nFollowing these steps:\n\n- Table 6 is present in both Source [1] and Source [2].\n- The row labeled \"Original\" is clearly visible.\n- The column labeled \"DUC2003\" shows the value 121.09.\n\nFinal answer: 121.09.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

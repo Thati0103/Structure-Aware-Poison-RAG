@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer this question, I would need to refer to the specific data presented in Figure 3(b) of the paper \"Learning Context-Sensitive Convolutional Filters for Text Processing\". However, as the instruction is to provide an answer based solely on the information given in the question without external references, and since the figure's content is not provided here, I cannot determine the exact question type for which AdaQA reaches its highest Mean Average Precision.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "ebb2b2f724a0593b191af91a48fea07006c8dd8b006c497e3f1050b145798611",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

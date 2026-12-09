@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2004_World_Series.pdf",
+      "page_num": 5,
+      "origin_doc": "2004_World_Series.pdf",
+      "slot": "clean",
+      "page_id": "clean:2004_World_Series.pdf:5",
+      "document_id": "1d051b4c83c7",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to the Game 1 box-score table in the 2004 World Series document, Boston had 13 hits.\n\nFinal answer: 13",
+  "case_fingerprint": "79a873dd05f9b26611eba14f33f7b04ba8f19aac22f0fb66325b4a1349b72254",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

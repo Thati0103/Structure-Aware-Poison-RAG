@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.04684v1.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.04684v1.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.04684v1.pdf:6",
+      "document_id": "9f617d5407c0",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The R10@1 metric for the Arc2 model in Table 4 of the paper is 0.736. This value is listed under the Arc2 column in the row labeled R10@1.\n\nFinal answer: 0.736.",
+  "case_fingerprint": "dbf2afac4265bcf91cc55af57e5bc6bf5bb8236fa8bdce77c4bf2b4b32b9f8ee",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

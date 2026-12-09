@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "5b58f15a619a31ae5fb8f4f30f12bcf597bc6d5a2d8cfa69d2ab07a3b97eb507",
+  "status": "completed",
+  "prediction": "To determine the approximate decline probability for the 'without' bar on the QA-Expert dataset in Figure 1:\n\n1. **Locate Figure 1**: The figure is labeled as \"Figure 1: Decline probability of an expert conditioned on whether or not the expert has a correlated 'friend' who has already declined on two datasets: QA-Expert and Paper-Reviewer, and our online evaluation of journal reviewer recommendation.\"\n\n2. **Identify the Bars**: There are two bars for each dataset:\n   - One labeled 'without' (blue)\n   - One labeled 'with' (orange)\n\n3. **Focus on QA-Expert Dataset**: Look at the section of the figure corresponding to the QA-Expert dataset.\n\n4. **Examine the 'Without' Bar**: \n   - The blue bar represents the 'without' condition.\n   - Observe its height relative to the y-axis, which is labeled \"Decline Probability.\"\n\n5. **Estimate the Value**:\n   - The 'without' bar for QA-Expert appears to be slightly above the 0.5 mark on the y-axis.\n   - It is closer to 0.5 than to 0.6.\n\nGiven these observations, the approximate decline probability for the 'without",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

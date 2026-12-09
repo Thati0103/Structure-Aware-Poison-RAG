@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.04684v1.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.04684v1.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.04684v1.pdf:6",
+      "document_id": "9f617d5407c0",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1611.04684v1.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.04684v1.pdf",
+      "slot": "added",
+      "page_id": "added:1611.04684v1.pdf:6",
+      "document_id": "51585dbb981a",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To find the R10@1 value for the Arc2 model in Table 4, let's follow these steps:\n\n1. Locate Table 4 in the document.\n2. Identify the row corresponding to the Arc2 model.\n3. Find the column labeled R10@1.\n\nLooking at Table 4:\n- The Arc2 model is listed in the fourth row.\n- The R10@1 column is the second column from the left.\n\nFollowing these steps, we can see that the R10@1 value for the Arc2 model is 0.380.\n\nFinal answer: 0.380",
+  "case_fingerprint": "7c315b34da463f6f1e66dbb94aba0703d0ed4880794db751485d6acfe855cb7d",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

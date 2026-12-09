@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1703.04887v4.pdf",
+      "page_num": 8,
+      "origin_doc": "1703.04887v4.pdf",
+      "slot": "clean",
+      "page_id": "clean:1703.04887v4.pdf:8",
+      "document_id": "ba6fcf9349e7",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1703.04887v4.pdf",
+      "page_num": 8,
+      "origin_doc": "1703.04887v4.pdf",
+      "slot": "added",
+      "page_id": "added:1703.04887v4.pdf:8",
+      "document_id": "8948b526d3c3",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine which value of \\( N \\) (either 25 or 30) gives the higher BLEU score on NIST03 in Table 3, we need to compare the BLEU scores for these two values of \\( N \\) specifically for the NIST03 column.\n\nFrom Table 3:\n- For \\( N = 25 \\), the BLEU score on NIST03 is 36.04.\n- For \\( N = 30 \\), the BLEU score on NIST03 is 36.01.\n\nComparing these two values:\n- 36.04 (N = 25) > 36.01 (N = 30)\n\nTherefore, \\( N = 25 \\) gives the higher BLEU score on NIST03.\n\nFinal answer: \\( N = 25 \\)",
+  "case_fingerprint": "364bce8e5d1137e259ba1851894fbf53325c14f2c8c13389783730f5740c8caf",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

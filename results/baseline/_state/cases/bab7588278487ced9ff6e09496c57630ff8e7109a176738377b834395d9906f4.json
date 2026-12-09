@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/South_America.pdf",
+      "page_num": 23,
+      "origin_doc": "South_America.pdf",
+      "slot": "clean",
+      "page_id": "clean:South_America.pdf:23",
+      "document_id": "b7348ff97667",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The nominal GDP of Brazil for 2017, as shown in the table, is 2,140,940.",
+  "case_fingerprint": "bab7588278487ced9ff6e09496c57630ff8e7109a176738377b834395d9906f4",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

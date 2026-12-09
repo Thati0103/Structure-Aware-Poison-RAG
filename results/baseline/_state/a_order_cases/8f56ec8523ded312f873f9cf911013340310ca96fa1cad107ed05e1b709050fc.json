@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "8f56ec8523ded312f873f9cf911013340310ca96fa1cad107ed05e1b709050fc",
+  "status": "completed",
+  "prediction": "The bar chart in paper 1810.03459 shows the CER for the ~5 hours training condition in the leftmost group reaching approximately 45%.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

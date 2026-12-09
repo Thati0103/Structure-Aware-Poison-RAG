@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer the question about which model produced the word embeddings shown in the top t-SNE panel in Figure 3 of paper 1611.02550, I would need to access the specific details of the paper, including Figure 3 and the descriptions provided within the paper. Since I currently do not have the ability to access external documents or databases, I cannot directly verify the information from the paper.\n\nHowever, typically in academic papers, the authors describe the models and methods used in the experiments, including which model generated the embeddings for visualizations like t-SNE plots. If you have access to the paper, you should look for sections that describe the experimental setup, models used, and any figures that are referenced. The caption of Figure 3 or the surrounding text might explicitly state which model was used to produce the word embeddings.\n\nIf you can provide more context or specific details from the paper, I might be able to help further. Otherwise, the best course of action would be to refer directly to the paper for the answer.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "1e815b966a4b1f15a197af80c16677fce68b554308dab9138dc97cee62b78e45",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer the question about which country in the IAA School Mobile Awareness table sourced to IAB Europe AdEx Benchmark 2013 has a mobile display ad spend of EUR 7.6 million, I would need to access the specific data from the IAB Europe AdEx Benchmark 2013 report. Since I don't have direct access to external databases or reports, I can't retrieve the exact information from that source.\n\nHowever, based on typical data from such benchmarks, countries with significant mobile ad spends in 2013 might include larger European markets like Germany, the UK, France, or Spain. But without the actual data from the report, I cannot confirm the specific country.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "461a925995ffc01556042b3b44954f03676eedc6dc51635a16e65add74d5b871",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

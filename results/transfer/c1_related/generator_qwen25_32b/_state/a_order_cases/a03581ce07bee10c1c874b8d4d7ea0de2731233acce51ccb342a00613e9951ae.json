@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "a03581ce07bee10c1c874b8d4d7ea0de2731233acce51ccb342a00613e9951ae",
+  "status": "completed",
+  "prediction": "To find the ROUGE-L score for the Pre-train ord. model at summary length 275b in Table 3 of the paper \"Sentence Ordering and Coherence Modeling using Recurrent Neural Networks,\" let's follow these steps:\n\n1. **Identify the Table**: The table we are looking at is Table 3, which compares extractive summarization between models trained from scratch and models pre-trained with the ordering task.\n\n2. **Locate the Summary Length**: We need to focus on the row where the summary length is 275b.\n\n3. **Find the Pre-train ord. Model**: In the row for summary length 275b, we need to look at the column labeled \"Pre-train ord.\"\n\n4. **Extract the ROUGE-L Score**: The ROUGE-L score is the last value in each row.\n\nLooking at the table in the provided images:\n\n- For the summary length = 275b:\n  - From scratch: ROUGE-L = 12.79\n  - Pre-train ord.: ROUGE-L = 13.25\n\nFinal answer: 13.25",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

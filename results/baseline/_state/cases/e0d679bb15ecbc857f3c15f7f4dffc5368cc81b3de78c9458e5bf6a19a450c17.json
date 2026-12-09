@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/7.pdf",
+      "page_num": 7,
+      "origin_doc": "7.pdf",
+      "slot": "clean",
+      "page_id": "clean:7.pdf:7",
+      "document_id": "a35deba54010",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The GLOBAL REACH slide shows that approximately 36% of 2010 revenues came from North America.\n\nFinal answer: 36%",
+  "case_fingerprint": "e0d679bb15ecbc857f3c15f7f4dffc5368cc81b3de78c9458e5bf6a19a450c17",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

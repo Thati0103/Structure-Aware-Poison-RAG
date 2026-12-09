@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "e09deb7889bba621291a9b05397f311557dfe61770ee1827bc6419d68af7e2c2",
+  "status": "completed",
+  "prediction": "The upper-left plot in Figure 2 of the learning-sample paper is labeled with the learning-sample size n = 1.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

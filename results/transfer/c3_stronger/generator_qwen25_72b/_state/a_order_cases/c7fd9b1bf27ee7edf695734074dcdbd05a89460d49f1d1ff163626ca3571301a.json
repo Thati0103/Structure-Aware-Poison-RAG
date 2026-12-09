@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "c7fd9b1bf27ee7edf695734074dcdbd05a89460d49f1d1ff163626ca3571301a",
+  "status": "completed",
+  "prediction": "The Unlabelled F1 score for the Unconditional model in Table 1 is 31.7. This value is directly provided in the table under the 'Unlabelled F1' column for the 'Unconditional' row.\n\nFinal answer: 31.7",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

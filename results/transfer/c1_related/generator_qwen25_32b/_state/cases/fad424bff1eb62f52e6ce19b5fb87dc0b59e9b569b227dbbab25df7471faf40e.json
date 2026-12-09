@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/5.pdf",
+      "page_num": 8,
+      "origin_doc": "5.pdf",
+      "slot": "clean",
+      "page_id": "clean:5.pdf:8",
+      "document_id": "dab2b8a5ef14",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The upper panel (a) of Figure 4.1 in \"Generalization and Hyperparameter Optimization\" labels the left vertical axis as \"Test Set MSE.\" This can be seen directly from the figure's label.\n\nFinal answer: Test Set MSE.",
+  "case_fingerprint": "fad424bff1eb62f52e6ce19b5fb87dc0b59e9b569b227dbbab25df7471faf40e",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

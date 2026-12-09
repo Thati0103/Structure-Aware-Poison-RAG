@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/9.pdf",
+      "page_num": 7,
+      "origin_doc": "9.pdf",
+      "slot": "clean",
+      "page_id": "clean:9.pdf:7",
+      "document_id": "efe55c370614",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/9.pdf",
+      "page_num": 7,
+      "origin_doc": "9.pdf",
+      "slot": "added",
+      "page_id": "added:9.pdf:7",
+      "document_id": "ffe80a1c5ca0",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The heading directly above \"How do we work?\" is \"TACTICAL\".",
+  "case_fingerprint": "9b37feb48d8deaf6a2df96e0dc1a3d7b11ec0fed2f7c85fe956e354397fdb23e",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

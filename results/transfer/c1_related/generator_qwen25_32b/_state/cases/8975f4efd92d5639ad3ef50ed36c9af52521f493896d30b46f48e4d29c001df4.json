@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/6.pdf",
+      "page_num": 5,
+      "origin_doc": "6.pdf",
+      "slot": "clean",
+      "page_id": "clean:6.pdf:5",
+      "document_id": "6e8b26a7ce15",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/6.pdf",
+      "page_num": 5,
+      "origin_doc": "6.pdf",
+      "slot": "added",
+      "page_id": "added:6.pdf:5",
+      "document_id": "18d589a03bca",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The Trading Operating Profit listed under \"As reported\" in the Nestle 2011 Strong Full Year Performance table is 12.5 bn.\n\nFinal answer: 12.5 bn",
+  "case_fingerprint": "8975f4efd92d5639ad3ef50ed36c9af52521f493896d30b46f48e4d29c001df4",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f2033cfd40420c18ea49f9f525855d7c223dcd13dcd74ed7e728931fec3ada30",
+  "status": "completed",
+  "prediction": "The IAA School Mobile Awareness table sourced to IAB Europe AdEx Benchmark 2013 shows the following information:\n\n- The country assigned a mobile display ad spend of EUR 7.6 million is Turkey.\n\nFinal answer: Turkey",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

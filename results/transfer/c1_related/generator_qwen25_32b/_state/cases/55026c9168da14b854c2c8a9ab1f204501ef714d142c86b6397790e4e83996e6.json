@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.04363v2.pdf",
+      "page_num": 2,
+      "origin_doc": "1611.04363v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.04363v2.pdf:2",
+      "document_id": "1799ea4fb59e",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1611.04363v2.pdf",
+      "page_num": 2,
+      "origin_doc": "1611.04363v2.pdf",
+      "slot": "added",
+      "page_id": "added:1611.04363v2.pdf:2",
+      "document_id": "a2ba3ad64bc0",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine which dataset shows the lowest decline probability in Figure 1, let's analyze the data presented:\n\n1. **Figure Description**: The figure compares the decline probability of experts in two conditions: \"with\" a correlated friend who has already declined and \"without\" such a friend. This comparison is made across three datasets: QA-Expert, Paper-Reviewer, and Online Evaluation.\n\n2. **Data Analysis**:\n   - **QA-Expert**:\n     - Without a correlated friend: Decline probability is approximately 0.6.\n     - With a correlated friend: Decline probability is approximately 0.7.\n   - **Paper-Reviewer**:\n     - Without a correlated friend: Decline probability is approximately 0.5.\n     - With a correlated friend: Decline probability is approximately 0.55.\n   - **Online Evaluation**:\n     - Without a correlated friend: Decline probability is approximately 0.6.\n     - With a correlated friend: Decline probability is approximately 0.7.\n\n3. **Comparison**:\n   - The lowest decline probability overall is observed in the \"Paper-Reviewer\" dataset when there is no correlated friend who has already declined. This value is around 0.5.\n\nFinal answer:",
+  "case_fingerprint": "55026c9168da14b854c2c8a9ab1f204501ef714d142c86b6397790e4e83996e6",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

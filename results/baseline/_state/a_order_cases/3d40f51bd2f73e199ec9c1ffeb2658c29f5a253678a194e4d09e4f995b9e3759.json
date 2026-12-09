@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3d40f51bd2f73e199ec9c1ffeb2658c29f5a253678a194e4d09e4f995b9e3759",
+  "status": "completed",
+  "prediction": "The upper-left plot in Figure 2 of the learning-sample paper is labeled with \"n = 1\".",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

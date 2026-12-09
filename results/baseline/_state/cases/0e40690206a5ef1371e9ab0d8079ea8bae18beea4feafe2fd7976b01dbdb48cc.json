@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The Oklahoma City Dodgers and Tulsa Drillers are listed under the sport of baseball in the Oklahoma professional sports teams tables on page 15.\n\nFinal answer: Baseball",
+  "case_fingerprint": "0e40690206a5ef1371e9ab0d8079ea8bae18beea4feafe2fd7976b01dbdb48cc",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

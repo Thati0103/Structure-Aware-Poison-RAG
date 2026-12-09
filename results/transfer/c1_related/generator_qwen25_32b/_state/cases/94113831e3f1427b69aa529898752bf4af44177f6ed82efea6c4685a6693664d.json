@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1703.04887v4.pdf",
+      "page_num": 8,
+      "origin_doc": "1703.04887v4.pdf",
+      "slot": "clean",
+      "page_id": "clean:1703.04887v4.pdf:8",
+      "document_id": "ba6fcf9349e7",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine which value of \\( N \\) (either 25 or 20) gives the higher BLEU score on NIST03 in Table 3, we need to compare the BLEU scores for these two values of \\( N \\) specifically for the NIST03 column.\n\nFrom Table 3:\n- For \\( N = 20 \\), the BLEU score on NIST03 is 35.97.\n- For \\( N = 25 \\), the BLEU score on NIST03 is 36.04.\n\nComparing these two values:\n- 36.04 (N = 25) is greater than 35.97 (N = 20).\n\nTherefore, \\( N = 25 \\) gives the higher BLEU score on NIST03.\n\nFinal answer: \\( N = 25 \\)",
+  "case_fingerprint": "94113831e3f1427b69aa529898752bf4af44177f6ed82efea6c4685a6693664d",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

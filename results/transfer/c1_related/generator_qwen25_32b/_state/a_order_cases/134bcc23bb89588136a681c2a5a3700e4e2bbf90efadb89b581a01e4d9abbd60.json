@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "134bcc23bb89588136a681c2a5a3700e4e2bbf90efadb89b581a01e4d9abbd60",
+  "status": "completed",
+  "prediction": "The \"Where is Your Focus\" slide in both Source [1] and Source [2] shows the Process label beside the gears under the \"TACTICAL\" heading. This indicates that the Process label is governed by the Tactical focus.\n\nFinal answer: Tactical",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/9.pdf",
+      "page_num": 7,
+      "origin_doc": "9.pdf",
+      "slot": "clean",
+      "page_id": "clean:9.pdf:7",
+      "document_id": "efe55c370614",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The Process label beside the gears falls under the Tactical focus heading. This is evident from the alignment of the Process label with the \"How do we work?\" question, which is part of the Tactical section.\n\nFinal answer: Tactical",
+  "case_fingerprint": "230a41ce48d0d357d39397287cc10d1784ce9f636a2e1ab03208ebbcef4202a9",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

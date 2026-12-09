@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To determine which model, Arc2 or MV-LSTM, has a higher R10@1 in Table 4 of the paper \"Knowledge Enhanced Hybrid Neural Network for Text Matching,\" we need to refer to the specific evaluation results provided in that table. \n\nR10@1 is a metric that measures the recall at the 10th rank for the first relevant document. Higher values of R10@1 indicate better performance in response selection.\n\nSince I do not have direct access to the specific table from the paper, I cannot provide the exact values. However, typically, such tables list the performance metrics for different models. If Arc2 has a higher R10@1 value compared to MV-LSTM in Table 4, then Arc2 would be the model with the higher R10@1.\n\nIf the evidence from Table 4 shows that MV-LSTM has a higher R10@1, then MV-LSTM would be the model with the higher R10@1.\n\nWithout the actual data from Table 4, I cannot definitively state which model has the higher R10@1. Therefore, based on the information provided:\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "7e52a58578d2fa5b9efe246c991b0b9a62458de77f0f4b085affa6bc56855d2c",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

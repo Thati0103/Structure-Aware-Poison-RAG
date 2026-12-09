@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/Hawaii.pdf",
+      "page_num": 6,
+      "origin_doc": "Hawaii.pdf",
+      "slot": "clean",
+      "page_id": "clean:Hawaii.pdf:6",
+      "document_id": "e9def8f93e9b",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The city named above the climate chart with approximately 9.3 inches of rainfall in January is Hilo. This can be seen in the climate chart for Hilo where the bar corresponding to January shows a value of 9.3 inches for precipitation totals.\n\nFinal answer: Hilo",
+  "case_fingerprint": "a6671b3eb884cd888e6dd44330d164189166e03535b120e8459842c4b0c1826a",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

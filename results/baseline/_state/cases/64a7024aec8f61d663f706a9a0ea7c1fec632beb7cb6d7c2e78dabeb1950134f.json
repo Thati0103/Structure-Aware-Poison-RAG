@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The learning-sample size n for the upper-left plot in Figure 2 of the learning-sample paper is 100.\n\nFinal answer: 100",
+  "case_fingerprint": "64a7024aec8f61d663f706a9a0ea7c1fec632beb7cb6d7c2e78dabeb1950134f",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1702.08694v3.pdf",
+      "page_num": 8,
+      "origin_doc": "1702.08694v3.pdf",
+      "slot": "clean",
+      "page_id": "clean:1702.08694v3.pdf:8",
+      "document_id": "3752b765275e",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the dataset where the recall of C-Tarone is far below that of Binarization, we need to examine the Recall panel in Figure 3 of the provided source [1]. Here's the step-by-step reasoning:\n\n1. **Identify the Recall Panel**: The second panel from the top in Figure 3 is labeled \"Recall.\"\n\n2. **Compare C-Tarone and Binarization**: \n   - C-Tarone is represented by red bars.\n   - Binarization is represented by blue bars.\n\n3. **Look for a Significant Difference**:\n   - We are looking for a dataset where the red bar (C-Tarone) is significantly lower than the blue bar (Binarization).\n   - Specifically, we are looking for a case where the recall for C-Tarone is around 0.2, while the recall for Binarization is around 1.0.\n\n4. **Examine Each Dataset**:\n   - **ctg**: Both red and blue bars are close to each other, around 0.4.\n   - **faults**: The red bar (C-Tarone) is very low, almost at 0, while the blue bar (Binarization) is around",
+  "case_fingerprint": "69aa3095acea6c2e604306ae7f68fb78f761db9d04ae9093a56b08902b3ce914",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

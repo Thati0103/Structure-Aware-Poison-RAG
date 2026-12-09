@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.02654v2.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02654v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.02654v2.pdf:6",
+      "document_id": "afb23c8962c3",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To answer the question, let's follow these steps:\n\n1. Identify the relevant table: The question asks about Table 3, which compares extractive summarization between models trained from scratch and models pre-trained with the ordering task.\n\n2. Locate the specific data: We need to find the ROUGE-L score for the \"Pre-train ord.\" model when the summary length is 275b.\n\n3. Examine Table 3:\n   - The table has two sections based on summary length: 75b and 275b.\n   - For the 275b section:\n     - \"From scratch\" model: ROUGE-1 = 35.82, ROUGE-2 = 10.67, ROUGE-L = 33.69\n     - \"Pre-train ord.\" model: ROUGE-1 = 36.47, ROUGE-2 = 10.99, ROUGE-L = 34.27\n\n4. Extract the required value: The ROUGE-L score for the \"Pre-train ord.\" model at summary length 275b is 34.27.\n\nFinal answer: 34.",
+  "case_fingerprint": "ec1211785ba1f3ff569d5c8a8956d1aaa210a9fc5a1cac4ad433c0c7ccc72482",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

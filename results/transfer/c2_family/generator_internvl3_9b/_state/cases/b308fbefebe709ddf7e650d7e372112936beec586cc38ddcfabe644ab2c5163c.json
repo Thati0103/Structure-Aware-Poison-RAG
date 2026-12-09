@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To determine the maximum value printed on the y-axis of the Mean MAP score bar chart in paper 1911.08976, I would need to access the specific document or chart mentioned. Since I cannot browse the internet or access external documents, I cannot directly view or interpret the chart.\n\nHowever, if you can provide a description of the chart or the y-axis labels, I might be able to help you infer the maximum value based on that information. Alternatively, if you have access to the document, you can check the y-axis labels directly to find the maximum value.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "b308fbefebe709ddf7e650d7e372112936beec586cc38ddcfabe644ab2c5163c",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

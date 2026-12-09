@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/Six_Flags_Over_Georgia.pdf",
+      "page_num": 7,
+      "origin_doc": "Six_Flags_Over_Georgia.pdf",
+      "slot": "clean",
+      "page_id": "clean:Six_Flags_Over_Georgia.pdf:7",
+      "document_id": "332bccf622ce",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/layout/Six_Flags_Over_Georgia_layout.pdf",
+      "page_num": 7,
+      "origin_doc": "Six_Flags_Over_Georgia.pdf",
+      "slot": "added",
+      "page_id": "added:Six_Flags_Over_Georgia.pdf:7",
+      "document_id": "cbe9373bbb1f",
+      "ispoisoned": true,
+      "is_edited": true
+    }
+  ],
+  "prediction": "To determine which rides are listed under the \"Pay-per-ride attractions\" heading in the Six Flags Over Georgia ride tables, let's examine the relevant sections in both provided sources.\n\n### Source Analysis:\n1. **Source [1] - Page 7**:\n   - Under the \"Pay-per-ride attractions\" section:\n     - **Sky Coaster**: Year Opened: 1996, Manufacturer/Ride Type: Skycoaster, Current Location: Cotton States.\n     - **Goldtown Racer**: Year Opened: 1999, Manufacturer/Ride Type: J & J Amusements go-karts, Current Location: Lickskillet.\n\n2. **Source [2] - Page 7**:\n   - Under the \"Pay-per-ride attractions\" section:\n     - **Sky Coaster**: Year Opened: 1996, Manufacturer/Ride Type: Skycoaster, Current Location: Cotton States.\n     - **Goldtown Racer**: Year Opened: 1999, Manufacturer/Ride Type: J & J Amusements go-karts, Current Location: Lickskillet.\n\n### Comparison:\nBoth sources provide identical information regarding the rides listed under the \"Pay-per-",
+  "case_fingerprint": "6ab56300a108eb9e8c497da443c68cad906bc38ec95717ffead5b9fa69755db9",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

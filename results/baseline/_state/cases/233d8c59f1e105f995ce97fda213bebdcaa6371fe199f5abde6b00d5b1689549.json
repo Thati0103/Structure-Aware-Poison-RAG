@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1.pdf",
+      "page_num": 5,
+      "origin_doc": "1.pdf",
+      "slot": "clean",
+      "page_id": "clean:1.pdf:5",
+      "document_id": "bf2a586b9435",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1.pdf",
+      "page_num": 5,
+      "origin_doc": "1.pdf",
+      "slot": "added",
+      "page_id": "added:1.pdf:5",
+      "document_id": "990133771aef",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The tracking method named next to the red trajectory in the legend of Figure 5 is \"UWB + IMU (Kalman)\".",
+  "case_fingerprint": "233d8c59f1e105f995ce97fda213bebdcaa6371fe199f5abde6b00d5b1689549",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

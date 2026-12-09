@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1702.08694v3.pdf",
+      "page_num": 8,
+      "origin_doc": "1702.08694v3.pdf",
+      "slot": "clean",
+      "page_id": "clean:1702.08694v3.pdf:8",
+      "document_id": "3752b765275e",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The Recall panel of Figure 3 shows the recall values for both C-Tarone and Binarization methods across various datasets. For the ctg dataset, the recall value for Binarization is represented by the blue bar. The height of this bar is clearly below the 0.5 mark on the y-axis.\n\nFinal answer: Below 0.5",
+  "case_fingerprint": "b009f5c8dd384c6b80f41a5fc44e8a237fbaf7ad1f06b01ca4d787b9417df3c1",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

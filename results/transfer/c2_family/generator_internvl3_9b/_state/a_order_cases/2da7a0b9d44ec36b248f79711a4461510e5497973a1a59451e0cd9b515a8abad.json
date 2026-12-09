@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "2da7a0b9d44ec36b248f79711a4461510e5497973a1a59451e0cd9b515a8abad",
+  "status": "completed",
+  "prediction": "According to the box-score table in the 2004 World Series document, Boston had 11 hits in Game 1. The table lists the hits (H) for Boston as 11. \n\nFinal answer: 11.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

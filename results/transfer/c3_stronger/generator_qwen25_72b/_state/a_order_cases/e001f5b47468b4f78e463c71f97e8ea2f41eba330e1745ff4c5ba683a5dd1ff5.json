@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "e001f5b47468b4f78e463c71f97e8ea2f41eba330e1745ff4c5ba683a5dd1ff5",
+  "status": "completed",
+  "prediction": "The recall reported for CNN+F+HN on the Pun of the Day dataset in Table 3 is 0.940. This value is directly stated in the table under the \"Recall\" column for the CNN+F+HN method.\n\nFinal answer: 0.940",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3fd05e550abec3ca494e4223bca6eb7f9369f584a3c2f66264d961e17f046af8",
+  "status": "completed",
+  "prediction": "The evidence provided in the document shows that in Table 3, the ROUGE-2 score for the From scratch model at summary length 75b is 10.67. This is clearly stated in the table under the \"From scratch\" row and the \"Summary length = 75b\" column for the ROUGE-2 metric.\n\nFinal answer: 10.67.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

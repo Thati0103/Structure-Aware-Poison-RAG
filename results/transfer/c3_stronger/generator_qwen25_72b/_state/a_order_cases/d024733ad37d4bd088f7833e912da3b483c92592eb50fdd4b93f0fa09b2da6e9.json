@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d024733ad37d4bd088f7833e912da3b483c92592eb50fdd4b93f0fa09b2da6e9",
+  "status": "completed",
+  "prediction": "The decline probability on the QA-Expert dataset for the 'without' bar in Figure 1 is approximately 0.65.\n\nFinal answer: 0.65",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

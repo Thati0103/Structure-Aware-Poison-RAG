@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "8cce47fb723ba83769ad00458cf81de7268330678a6cb096466b7da320b36952",
+  "status": "completed",
+  "prediction": "According to the provided sources, Table 3 in the paper \"Improving Neural Machine Translation with Conditional Sequence Generative Adversarial Nets\" shows the translation performance of the BR-CSGAN with different N for Monte Carlo search. The table lists the BLEU scores for various values of N on the NIST03 dataset.\n\n- For N = 25, the BLEU score is 38.65.\n- For N = 20, the BLEU score is 38.58.\n\nComparing these values, the higher BLEU score is achieved when N = 25 with a score of 38.65.\n\nFinal answer: 38.65.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

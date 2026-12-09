@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d59113f6754a4998be6514054172df3baccdb10cad9d91652b57f82d8560416d",
+  "status": "completed",
+  "prediction": "The classifier model produced the word embeddings shown in the top t-SNE panel in Figure 3 of paper 1611.02550.\n\nFinal answer: classifier",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

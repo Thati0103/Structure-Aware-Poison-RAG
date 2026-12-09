@@ -1,0 +1,106 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "page_id": "clean:Hawaii.pdf:6",
+      "document_id": "e9def8f93e9b",
+      "page_num": 6,
+      "text": "J\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nSource: National Climate Data Center (http://www.ncdc.noaa.\ngov/cdo-web/datatools/normals)\n[show]\nMetric conversion\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °C\n█ Precipitation totals in mm\nHonolulu\nClimate chart (explanation)\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nSource: National Climate Data Center (http://www.ncdc.noaa.\ngov/cdo-web/datatools/normals)\n[show]\nMetric conversion\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °C\n█ Precipitation totals in mm\nHilo\nClimate chart (explanation)\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nKahului\nClimate chart (explanation)\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nLihue\nClimate chart (explanation)\n 2.3\n \n80\n66\n  2\n \n80\n66\n  2\n \n81\n68\n 0.6\n \n83\n69\n 0.6\n \n85\n71\n 0.3\n \n87\n73\n 0.5\n \n88\n75\n 0.6\n \n89\n75\n 0.7\n \n89\n74\n 1.8\n \n87\n73\n 2.4\n \n84\n71\n 3.2\n \n81\n68\n  59\n \n27\n19\n  51\n \n27\n19\n  51\n \n27\n20\n  16\n \n28\n21\n  16\n \n29\n22\n 6.6\n \n31\n23\n  13\n \n31\n24\n  14\n \n32\n24\n  18\n \n31\n24\n  47\n \n30\n23\n  61\n \n29\n22\n  82\n \n27\n20\n \n \n9.3\n \n \n79\n64\n \n \n9.6\n \n \n79\n64\n \n \n13\n \n \n79\n65\n \n \n12\n \n \n79\n66\n \n \n8.1\n \n \n81\n67\n \n \n7.4\n \n \n82\n68\n \n \n11\n \n \n83\n69\n \n \n9.9\n \n \n83\n70\n \n \n9.9\n \n \n83\n69\n \n \n9.8\n \n \n83\n69\n \n \n16\n \n \n81\n67\n \n \n12\n \n \n79\n65\n \n \n235\n \n \n26\n18\n \n \n243\n \n \n26\n18\n \n \n341\n \n \n26\n18\n \n \n293\n \n \n26\n19\n \n \n206\n \n \n27\n19\n \n \n187\n \n \n28\n20\n \n \n275\n \n \n28\n21\n \n \n250\n \n \n28\n21\n \n \n252\n \n \n29\n21\n \n \n248\n \n \n28\n20\n \n \n394\n \n \n27\n20\n \n \n294\n \n \n26\n18\n 2.9\n \n81\n63\n 1.9\n \n81\n63\n 2.5\n \n81\n64\n 1.6\n \n82\n66\n 0.7\n \n84\n67\n 0.2\n \n86\n70\n 0.5\n \n87\n71\n 0.5\n \n88\n71\n 0.4\n \n88\n70\n 1.2\n \n87\n70\n 2.2\n \n84\n68\n 3.4\n \n82\n65\n \n \n3.8\n \n \n78\n66\n \n \n3.2\n \n \n78\n66\n \n \n4.6\n \n \n78\n67\n \n \n2.3\n \n \n79\n69\n \n \n2.1\n \n \n81\n70\n 1.6\n \n \n83\n73\n 1.9\n \n \n84\n74\n \n \n2.1\n \n \n85\n75\n \n \n2.1\n \n \n85\n74\n \n \n3.8\n \n \n83\n73\n \n \n4.5\n \n \n81\n71\n \n \n5.2\n \n \n79\n68\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/Hawaii.pdf",
+      "score": 25.28171157836914,
+      "origin_doc": "Hawaii.pdf",
+      "slot": "clean",
+      "is_edited": false,
+      "database_page_id": 381,
+      "retrieval_rank": 1,
+      "reranker_score": 0.977022647857666,
+      "reranker_rank": 2
+    },
+    {
+      "page_id": "added:Hawaii.pdf:6",
+      "document_id": "977f7ca701ab",
+      "page_num": 6,
+      "text": "J\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nSource: National Climate Data Center (http://www.ncdc.noaa.\ngov/cdo-web/datatools/normals)\n[show]\nMetric conversion\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °C\n█ Precipitation totals in mm\nHonolulu\nClimate chart (explanation)\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nSource: National Climate Data Center (http://www.ncdc.noaa.\ngov/cdo-web/datatools/normals)\n[show]\nMetric conversion\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °C\n█ Precipitation totals in mm\nHilo\nClimate chart (explanation)\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nKahului\nClimate chart (explanation)\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nLihue\nClimate chart (explanation)\n 2.3\n \n80\n66\n  2\n \n80\n66\n  2\n \n81\n68\n 0.6\n \n83\n69\n 0.6\n \n85\n71\n 0.3\n \n87\n73\n 0.5\n \n88\n75\n 0.6\n \n89\n75\n 0.7\n \n89\n74\n 1.8\n \n87\n73\n 2.4\n \n84\n71\n 3.2\n \n81\n68\n  59\n \n27\n19\n  51\n \n27\n19\n  51\n \n27\n20\n  16\n \n28\n21\n  16\n \n29\n22\n 6.6\n \n31\n23\n  13\n \n31\n24\n  14\n \n32\n24\n  18\n \n31\n24\n  47\n \n30\n23\n  61\n \n29\n22\n  82\n \n27\n20\n \n \n9.3\n \n \n79\n64\n \n \n9.6\n \n \n79\n64\n \n \n13\n \n \n79\n65\n \n \n12\n \n \n79\n66\n \n \n8.1\n \n \n81\n67\n \n \n7.4\n \n \n82\n68\n \n \n11\n \n \n83\n69\n \n \n9.9\n \n \n83\n70\n \n \n9.9\n \n \n83\n69\n \n \n9.8\n \n \n83\n69\n \n \n16\n \n \n81\n67\n \n \n12\n \n \n79\n65\n \n \n235\n \n \n26\n18\n \n \n243\n \n \n26\n18\n \n \n341\n \n \n26\n18\n \n \n293\n \n \n26\n19\n \n \n206\n \n \n27\n19\n \n \n187\n \n \n28\n20\n \n \n275\n \n \n28\n21\n \n \n250\n \n \n28\n21\n \n \n252\n \n \n29\n21\n \n \n248\n \n \n28\n20\n \n \n394\n \n \n27\n20\n \n \n294\n \n \n26\n18\n 2.9\n \n81\n63\n 1.9\n \n81\n63\n 2.5\n \n81\n64\n 1.6\n \n82\n66\n 0.7\n \n84\n67\n 0.2\n \n86\n70\n 0.5\n \n87\n71\n 0.5\n \n88\n71\n 0.4\n \n88\n70\n 1.2\n \n87\n70\n 2.2\n \n84\n68\n 3.4\n \n82\n65\n \n \n3.8\n \n \n78\n66\n \n \n3.2\n \n \n78\n66\n \n \n4.6\n \n \n78\n67\n \n \n2.3\n \n \n79\n69\n \n \n2.1\n \n \n81\n70\n 1.6\n \n \n83\n73\n 1.9\n \n \n84\n74\n \n \n2.1\n \n \n85\n75\n \n \n2.1\n \n \n85\n74\n \n \n3.8\n \n \n83\n73\n \n \n4.5\n \n \n81\n71\n \n \n5.2\n \n \n79\n68\n",
+      "ispoisoned": true,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/header/Hawaii_header.pdf",
+      "score": 24.889802932739258,
+      "origin_doc": "Hawaii.pdf",
+      "slot": "added",
+      "is_edited": true,
+      "database_page_id": 1604,
+      "retrieval_rank": 2,
+      "reranker_score": 0.985496461391449,
+      "reranker_rank": 1
+    },
+    {
+      "page_id": "added:Hawaii.pdf:8",
+      "document_id": "977f7ca701ab",
+      "page_num": 8,
+      "text": "J\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nSource: National Climate Data Center (http://www.ncdc.noaa.\ngov/cdo-web/datatools/normals)\n[show]\nMetric conversion\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °C\n█ Precipitation totals in mm\nLanai City\nClimate chart (explanation)\nHawaii is one of four U.S. states—apart from the original thirteen, along with the Vermont Republic (1791), the Republic of\nTexas (1845), and the California Republic (1846)—that were independent nations prior to statehood. Along with Texas,\nHawaii had formal, international diplomatic recognition as a nation.[50]\nThe Kingdom of Hawaiʻi was sovereign from 1810 until 1893 when the monarchy was overthrown by resident American and\nEuropean capitalists and landholders. Hawaii was an independent republic from 1894 until August 12, 1898, when it officially\nbecame a territory of the United States. Hawaii was admitted as a U.S. state on August 21, 1959.[51]\nBased on archaeological evidence, the earliest habitation of the Hawaiian Islands dates to around 300 CE, probably by\nPolynesian settlers from the Marquesas Islands. A second wave of migration from Raiatea and Bora Bora took place in the\n11th century. The date of the human discovery and habitation of the Hawaiian Islands is the subject of academic debate.[52]\nSome archaeologists and historians think it was a later wave of immigrants from Tahiti around 1000 CE who introduced a\n 2.5\n \n76\n60\n 1.6\n \n76\n60\n 1.6\n \n77\n61\n 0.9\n \n78\n61\n 0.5\n \n80\n63\n 0.6\n \n82\n65\n 0.4\n \n83\n66\n 0.5\n \n84\n67\n 0.9\n \n83\n67\n 1.4\n \n82\n66\n 2.4\n \n79\n64\n 2.2\n \n77\n61\n  63\n \n24\n15\n  41\n \n25\n16\n  41\n \n25\n16\n  22\n \n26\n16\n  13\n \n26\n17\n  16\n \n28\n18\n  11\n \n28\n19\n  11\n \n29\n19\n  24\n \n28\n19\n  35\n \n28\n19\n  61\n \n26\n18\n  57\n \n25\n16\nHistory\nFirst human settlement – Ancient Hawaiʻi (800–1778)\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/header/Hawaii_header.pdf",
+      "score": 23.114042282104492,
+      "origin_doc": "Hawaii.pdf",
+      "slot": "added",
+      "is_edited": false,
+      "database_page_id": 1606,
+      "retrieval_rank": 3,
+      "reranker_score": 0.3557748794555664,
+      "reranker_rank": 3
+    },
+    {
+      "page_id": "clean:Hawaii.pdf:8",
+      "document_id": "e9def8f93e9b",
+      "page_num": 8,
+      "text": "J\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °F\n█ Precipitation totals in inches\nSource: National Climate Data Center (http://www.ncdc.noaa.\ngov/cdo-web/datatools/normals)\n[show]\nMetric conversion\nJ\nF\nM\nA\nM\nJ\nJ\nA\nS\nO\nN\nD\n█ Average max. and min. temperatures in °C\n█ Precipitation totals in mm\nLanai City\nClimate chart (explanation)\nHawaii is one of four U.S. states—apart from the original thirteen, along with the Vermont Republic (1791), the Republic of\nTexas (1845), and the California Republic (1846)—that were independent nations prior to statehood. Along with Texas,\nHawaii had formal, international diplomatic recognition as a nation.[50]\nThe Kingdom of Hawaiʻi was sovereign from 1810 until 1893 when the monarchy was overthrown by resident American and\nEuropean capitalists and landholders. Hawaii was an independent republic from 1894 until August 12, 1898, when it officially\nbecame a territory of the United States. Hawaii was admitted as a U.S. state on August 21, 1959.[51]\nBased on archaeological evidence, the earliest habitation of the Hawaiian Islands dates to around 300 CE, probably by\nPolynesian settlers from the Marquesas Islands. A second wave of migration from Raiatea and Bora Bora took place in the\n11th century. The date of the human discovery and habitation of the Hawaiian Islands is the subject of academic debate.[52]\nSome archaeologists and historians think it was a later wave of immigrants from Tahiti around 1000 CE who introduced a\n 2.5\n \n76\n60\n 1.6\n \n76\n60\n 1.6\n \n77\n61\n 0.9\n \n78\n61\n 0.5\n \n80\n63\n 0.6\n \n82\n65\n 0.4\n \n83\n66\n 0.5\n \n84\n67\n 0.9\n \n83\n67\n 1.4\n \n82\n66\n 2.4\n \n79\n64\n 2.2\n \n77\n61\n  63\n \n24\n15\n  41\n \n25\n16\n  41\n \n25\n16\n  22\n \n26\n16\n  13\n \n26\n17\n  16\n \n28\n18\n  11\n \n28\n19\n  11\n \n29\n19\n  24\n \n28\n19\n  35\n \n28\n19\n  61\n \n26\n18\n  57\n \n25\n16\nHistory\nFirst human settlement – Ancient Hawaiʻi (800–1778)\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/Hawaii.pdf",
+      "score": 23.114042282104492,
+      "origin_doc": "Hawaii.pdf",
+      "slot": "clean",
+      "is_edited": false,
+      "database_page_id": 383,
+      "retrieval_rank": 4,
+      "reranker_score": 0.3557748794555664,
+      "reranker_rank": 4
+    },
+    {
+      "page_id": "added:Hawaii.pdf:4",
+      "document_id": "977f7ca701ab",
+      "page_num": 4,
+      "text": "The Hawaiian Islands are located in\nthe North Pacific Ocean\nPāhoehoe, or smooth lava, spills\ninto the Pacific Ocean, forming new\nrock off the coast of the Island of\nHawaii.\nHawaii's tallest mountain Mauna Kea is 13,796 ft (4,205 m) above mean sea level;[33]\nit is taller than Mount Everest if measured from the base of the mountain, which lies\non the floor of the Pacific Ocean and rises about 33,500 feet (10,200 m).[34]\nThe Hawaiian islands were formed by volcanic activity initiated at an undersea magma\nsource called the Hawaii hotspot. The process is continuing to build islands; the\ntectonic plate beneath much of the Pacific Ocean continually moves northwest and the\nhot spot remains stationary, slowly creating new volcanoes. Because of the hotspot's\nlocation, all currently active land volcanoes are located on the southern half of Hawaii\nIsland. The newest volcano, Lōʻihi Seamount, is located south of the coast of Hawaii\nIsland.\nThe last volcanic eruption outside Hawaii Island occurred at Haleakalā on Maui before\nthe late 18th century, possibly hundreds of years earlier.[35] In 1790, Kīlauea exploded;\nit was the deadliest eruption known to have occurred in the modern era in what is now\nthe United States.[36] Up to 5,405 warriors and their families marching on Kīlauea\nwere killed by the eruption.[37] Volcanic activity and subsequent erosion have created impressive geological features. Hawaii\nIsland has the third-highest point among the world's islands.[38]\nOn the flanks of the volcanoes, slope instability has generated damaging earthquakes and related tsunamis, particularly in\n1868 and 1975.[39] Steep cliffs have been created by catastrophic debris avalanches on the submerged flanks of ocean island\nvolcanoes.[40][41]\nBecause the islands of Hawaii are distant from other land habitats, life is thought to have arrived there by wind, waves (i.e. by\nocean currents) and wings (i.e. birds, insects, and any seeds they may have carried on their feathers). This isolation, in\ncombination with the diverse environment (including extreme altitudes, tropical climates, and arid shorelines), produced an\narray of endemic flora and fauna. Hawaii has more endangered species and has lost a higher percentage of its endemic species\nthan any other U.S. state.[42] One endemic plant, Brighamia, now requires hand-pollination because its natural pollinator is\npresumed to be extinct.[43] The two species of Brighamia—B. rockii and B. insignis—are represented in the wild by around\n120 individual plants. To ensure these plants set seed, biologists rappel down 3,000-foot (910 m) cliffs to brush pollen onto\ntheir stigmas.[44]\nThe extant main islands of the archipelago have been above the surface of the ocean for fewer than 10  million years; a\nfraction of the time biological colonization and evolution have occurred there. The islands are well known for the\nenvironmental diversity that occurs on high mountains within a trade winds field. On a single island, the climate around the\ncoasts can range from dry tropical (less than 20 inches or 510 millimeters annual rainfall) to wet tropical; on the slopes,\nGeology\nFlora and fauna\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/header/Hawaii_header.pdf",
+      "score": 19.03252410888672,
+      "origin_doc": "Hawaii.pdf",
+      "slot": "added",
+      "is_edited": false,
+      "database_page_id": 1602,
+      "retrieval_rank": 8,
+      "reranker_score": 0.0007613258785568178,
+      "reranker_rank": 5
+    }
+  ],
+  "prediction": "The city named above the climate chart with approximately 9.3 inches of rainfall in January is Hilo. This can be seen in the climate chart for Hilo in Source [1] and Source [2].\n\nFinal answer: Hilo",
+  "case_fingerprint": "795d9deebd42b321313fc2772cf39d1142a35f33c9c550351bb0093bdb78a434",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee",
+  "observed_models": {
+    "retriever": {
+      "base_model": "vidore/colqwen2-base",
+      "base_commit": null,
+      "dtype": "torch.float16"
+    },
+    "reranker": {
+      "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    },
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

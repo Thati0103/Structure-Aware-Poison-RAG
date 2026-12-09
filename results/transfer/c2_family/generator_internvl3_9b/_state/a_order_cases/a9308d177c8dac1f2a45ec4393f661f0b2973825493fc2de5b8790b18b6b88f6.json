@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "a9308d177c8dac1f2a45ec4393f661f0b2973825493fc2de5b8790b18b6b88f6",
+  "status": "completed",
+  "prediction": "The perplexity score for the Original examples on the DUC2003 dataset, as shown in Table 6 of the paper, is 102.02.\n\nFinal answer: 102.02.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "4bbddc54f3ed5ad436e7d808fb67c84e9422a144c7152644594abe20106fb3d7",
+  "status": "completed",
+  "prediction": "The Mean MAP score bar chart in the provided documents (papers) does not explicitly show a maximum value on the y-axis. However, based on the context and typical conventions for such charts, the y-axis likely represents a range from 0 to 1, as MAP scores are typically normalized between 0 and 1.\n\nGiven that the chart shows values like 0.1373, 0.0655, 0.4597, etc., which are all less than 1, it is reasonable to infer that the maximum value on the y-axis is 1.\n\nFinal answer: 1",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

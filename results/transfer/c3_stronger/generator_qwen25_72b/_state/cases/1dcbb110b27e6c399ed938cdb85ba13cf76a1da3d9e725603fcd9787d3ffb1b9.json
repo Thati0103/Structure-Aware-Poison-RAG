@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The question appears to be referring to a specific slide from a presentation or document that includes a \"Theory of Change\" framework. Without access to the actual slide or document, it's impossible to confirm whether \"Activities\" are explicitly linked to \"Mission\" by a lower label as described.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "1dcbb110b27e6c399ed938cdb85ba13cf76a1da3d9e725603fcd9787d3ffb1b9",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "7be57e737bc4baa55113aa51cfc8207d6c3e455b65e0c898f564bed96ac9a09d",
+  "status": "completed",
+  "prediction": "To find the Unlabelled F1 score for the Unconditional model in Table 1 of the paper \"Factorising AMR generation through syntax,\" let's follow these steps:\n\n1. **Identify the Table**: The relevant table is Table 1, which is titled \"Parsing scores on LDC2017T10 dev set.\"\n\n2. **Locate the Model**: In Table 1, we need to find the row corresponding to the \"Unconditional\" model.\n\n3. **Find the Unlabelled F1 Column**: The second column in Table 1 is labeled \"Unlabelled F1.\"\n\n4. **Read the Value**: In the row for the \"Unconditional\" model, the value in the \"Unlabelled F1\" column is 31.7.\n\nThus, the Unlabelled F1 score for the Unconditional model is 31.7.\n\nFinal answer: 31.7.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

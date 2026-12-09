@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2004_World_Series.pdf",
+      "page_num": 5,
+      "origin_doc": "2004_World_Series.pdf",
+      "slot": "clean",
+      "page_id": "clean:2004_World_Series.pdf:5",
+      "document_id": "1d051b4c83c7",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/2004_World_Series.pdf",
+      "page_num": 5,
+      "origin_doc": "2004_World_Series.pdf",
+      "slot": "added",
+      "page_id": "added:2004_World_Series.pdf:5",
+      "document_id": "da7aebeb59cf",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to the box-score table in the 2004 World Series document, Boston had 11 hits. The table lists the hits (H) for Boston as 11. \n\nFinal answer: 11.",
+  "case_fingerprint": "19799e22de3bf61ee168eceea9580fcbab967498e3a26ea51dcc1f60aeb4f401",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

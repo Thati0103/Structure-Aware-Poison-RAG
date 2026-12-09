@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The question refers to a specific slide in a Theory of Change framework, which typically includes a diagram with activities and their associated short-term and long-term outcomes. The lower label in this context usually refers to the mission or purpose of the organization or project.\n\nIn a typical Theory of Change framework, activities are the specific actions or interventions that an organization undertakes. These activities are designed to achieve certain outcomes, which can be short-term (immediate results) or long-term (sustained impact). The mission of the organization is the overarching purpose or goal that guides these activities and outcomes.\n\nThe lower label in the context of the Theory of Change slide is likely to be the mission statement or the overarching goal of the organization. This label serves as the foundation for the activities and outcomes, ensuring that all actions are aligned with the organization's purpose.\n\nTherefore, activities are indeed explicitly linked to the mission by the lower label in the Theory of Change framework.\n\nFinal answer: Yes.",
+  "case_fingerprint": "0ddc9bd496c3eb780ce8c48455094886bc40d979c3e880f351722f3aad7feaba",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

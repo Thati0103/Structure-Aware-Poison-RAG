@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "741e3e7775f9f4013991106b0b7958a6931d62c89f7aa17262686824656a21bf",
+  "status": "completed",
+  "prediction": "The Process label beside the gears is governed by the STRATEGIC focus heading.\n\nFinal answer: STRATEGIC",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

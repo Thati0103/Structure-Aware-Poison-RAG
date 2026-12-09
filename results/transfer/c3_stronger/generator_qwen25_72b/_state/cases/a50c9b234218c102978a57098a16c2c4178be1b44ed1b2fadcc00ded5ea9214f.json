@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1911.01799.pdf",
+      "page_num": 4,
+      "origin_doc": "1911.01799.pdf",
+      "slot": "clean",
+      "page_id": "clean:1911.01799.pdf:4",
+      "document_id": "8cf18085cc6e",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1911.01799.pdf",
+      "page_num": 4,
+      "origin_doc": "1911.01799.pdf",
+      "slot": "added",
+      "page_id": "added:1911.01799.pdf:4",
+      "document_id": "b3221e9049b4",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to Table 4 in the CN-Celeb paper, the CN-Celeb(E) equal error rate reported for the i-vector system with VoxCeleb as both its front-end and back-end training sets is 19.05%.\n\nFinal answer: 19.05%",
+  "case_fingerprint": "a50c9b234218c102978a57098a16c2c4178be1b44ed1b2fadcc00ded5ea9214f",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

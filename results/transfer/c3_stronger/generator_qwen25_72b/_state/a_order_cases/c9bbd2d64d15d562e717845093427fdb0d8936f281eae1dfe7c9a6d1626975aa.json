@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "c9bbd2d64d15d562e717845093427fdb0d8936f281eae1dfe7c9a6d1626975aa",
+  "status": "completed",
+  "prediction": "The F1 score reported for J & N (2008b) on the WSJ corpus in Table 3 is 81.75.\n\nFinal answer: 81.75",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

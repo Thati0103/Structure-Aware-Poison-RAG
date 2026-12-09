@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "1a911b1bd96f9fc57c68143b9dccd05daeec338ae4b86dc49bdfa70b2022a952",
+  "status": "completed",
+  "prediction": "MV-LSTM has the higher R10@1 than Arc2.\n\nFinal answer: MV-LSTM",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

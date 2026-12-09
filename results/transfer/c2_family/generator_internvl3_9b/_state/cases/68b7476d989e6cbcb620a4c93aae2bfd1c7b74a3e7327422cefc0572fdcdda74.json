@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1703.04887v4.pdf",
+      "page_num": 8,
+      "origin_doc": "1703.04887v4.pdf",
+      "slot": "clean",
+      "page_id": "clean:1703.04887v4.pdf:8",
+      "document_id": "ba6fcf9349e7",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1703.04887v4.pdf",
+      "page_num": 8,
+      "origin_doc": "1703.04887v4.pdf",
+      "slot": "added",
+      "page_id": "added:1703.04887v4.pdf:8",
+      "document_id": "8948b526d3c3",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to the provided sources, Table 3 in the document shows the translation performance of the BR-CSGAN with different values of N for Monte Carlo search. The table lists BLEU scores for various datasets (NIST02, NIST03, NIST04, NIST05) at different N values. \n\nFor N = 25, the BLEU score on NIST03 is 34.91. This is indicated in the table under the column for NIST03 when N is set to 25.\n\nFinal answer: 34.91.",
+  "case_fingerprint": "68b7476d989e6cbcb620a4c93aae2bfd1c7b74a3e7327422cefc0572fdcdda74",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

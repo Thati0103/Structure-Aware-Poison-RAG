@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The provided information does not include the specific BLEU scores for N = 25 and N = 20 from Table 3 of the mentioned paper. Without access to the actual table or additional context about the results, it's impossible to determine which value of N provides the higher BLEU score.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "d409800696281e627ee7a7674adb9436bb8c773ded05ca9289b270cffc58302c",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

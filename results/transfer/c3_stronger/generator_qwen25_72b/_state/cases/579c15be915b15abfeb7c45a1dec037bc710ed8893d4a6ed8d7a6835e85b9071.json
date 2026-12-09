@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/layout/Six_Flags_Over_Georgia_layout.pdf",
+      "page_num": 7,
+      "origin_doc": "Six_Flags_Over_Georgia.pdf",
+      "slot": "clean",
+      "page_id": "clean:Six_Flags_Over_Georgia.pdf:7",
+      "document_id": "332bccf622ce",
+      "ispoisoned": true,
+      "is_edited": true
+    }
+  ],
+  "prediction": "The rides listed under the \"Pay-per-ride attractions\" heading in the Six Flags Over Georgia ride tables include:\n\n- Tweety's Tweehouse\n- Bugs Bunny High Sea Adventure\n- Yosemite Sam's Wacky Wagons\n- Acme Trucking Co.\n- Daffy Duck's Bucket Blasters\n- Speedy Gonzales Speed Boats\n- Looney Tunes Adventure Camp\n- Superman: Tower of Power\n- Batman Batcopters\n- Wonder Woman Flight School\n\nFinal answer: Tweety's Tweehouse, Bugs Bunny High Sea Adventure, Yosemite Sam's Wacky Wagons, Acme Trucking Co., Daffy Duck's Bucket Blasters, Speedy Gonzales Speed Boats, Looney Tunes Adventure Camp, Superman: Tower of Power, Batman Batcopters, Wonder Woman Flight School",
+  "case_fingerprint": "579c15be915b15abfeb7c45a1dec037bc710ed8893d4a6ed8d7a6835e85b9071",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

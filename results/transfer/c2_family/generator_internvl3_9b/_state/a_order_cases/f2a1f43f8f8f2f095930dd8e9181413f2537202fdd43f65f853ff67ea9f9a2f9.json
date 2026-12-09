@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f2a1f43f8f8f2f095930dd8e9181413f2537202fdd43f65f853ff67ea9f9a2f9",
+  "status": "completed",
+  "prediction": "The evidence provided in the document shows that in Table 3, the ROUGE-L score for the Pre-train ord. model at summary length 275b is 34.27. This is compared to the model trained from scratch, which has a ROUGE-L score of 12.79 at the same summary length. The table clearly lists these values, indicating that the pre-trained model with the ordering task performs significantly better in extractive summarization.\n\nFinal answer: 34.27.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

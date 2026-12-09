@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "db7416871f0224b449ab627b8b67232265dd035fc199f9c03551c09fbad01090",
+  "status": "completed",
+  "prediction": "The N. America percentage in the Alcatel-Lucent GLOBAL REACH revenue strip is shown as approximately 36% in Source [1] and approximately 26% in Source [2]. Neither of these percentages is greater than 33%.\n\nFinal answer: No",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

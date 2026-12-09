@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To determine the F1 score reported for J & N (2008b) on the Brown corpus in Table 3 of the SRL paper (1901.05280), I would need to:\n\n1. Locate the specific table in the paper.\n2. Identify the row corresponding to J & N (2008b).\n3. Find the column labeled for the Brown corpus.\n4. Extract the F1 score value.\n\nSince I cannot access external documents or databases directly, I am unable to provide the exact F1 score from the paper.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "247200ecc9341cc49d3c3b923cb3d10aad8e97009f596e3ff412d64448e03c15",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

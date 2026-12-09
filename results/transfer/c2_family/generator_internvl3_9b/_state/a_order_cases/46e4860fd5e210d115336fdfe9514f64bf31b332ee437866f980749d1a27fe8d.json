@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "46e4860fd5e210d115336fdfe9514f64bf31b332ee437866f980749d1a27fe8d",
+  "status": "completed",
+  "prediction": "According to the information provided in Source [1] (document afb23c8962c3, page 6), Table 3 shows the comparison on extractive summarization for models trained from scratch versus pre-trained with the ordering task. The ROUGE-1 score for the From scratch model at summary length 75b is 35.82.\n\nFinal answer: 35.82.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "b0f3586ac7ccd33ec662fd9a35c9423ba502feadc511ea12a8d3f7ceb48a2794",
+  "status": "completed",
+  "prediction": "The ROC Area of T-LSTM on the AA-Sentiment dataset is 0.931.\n\nFinal answer: 0.931",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

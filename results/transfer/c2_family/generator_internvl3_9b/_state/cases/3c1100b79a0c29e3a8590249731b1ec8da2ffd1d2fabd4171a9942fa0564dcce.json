@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To determine if the As reported Trading Operating Profit in Nestle's 2011 Strong Full Year Performance table is greater than CHF 15 billion, we need to refer to the specific financial data provided in that table. \n\nNestle's 2011 Annual Report indicates that the As reported Trading Operating Profit was CHF 14,566 million. \n\nSince CHF 14,566 million is less than CHF 15 billion, the answer to the question is no.\n\nFinal answer: No.",
+  "case_fingerprint": "3c1100b79a0c29e3a8590249731b1ec8da2ffd1d2fabd4171a9942fa0564dcce",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

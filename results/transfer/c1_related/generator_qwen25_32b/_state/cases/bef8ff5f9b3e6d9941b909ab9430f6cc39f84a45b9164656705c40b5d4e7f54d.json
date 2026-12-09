@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1804.07707v2.pdf",
+      "page_num": 4,
+      "origin_doc": "1804.07707v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1804.07707v2.pdf:4",
+      "document_id": "76670d78daa8",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the Labelled F1 score for the Text-to-parse model in Table 1, let's follow these steps:\n\n1. Identify the relevant table: The question asks about Table 1, which is titled \"Parsing scores on LDC2017T10 dev set.\"\n\n2. Locate the Text-to-parse model row: In Table 1, we can see a row labeled \"Text-to-parse.\"\n\n3. Find the Labelled F1 column: The second column in Table 1 is labeled \"Labelled F1.\"\n\n4. Read the value: In the row for Text-to-parse, the value in the Labelled F1 column is 85.8.\n\nFinal answer: 85.8",
+  "case_fingerprint": "bef8ff5f9b3e6d9941b909ab9430f6cc39f84a45b9164656705c40b5d4e7f54d",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

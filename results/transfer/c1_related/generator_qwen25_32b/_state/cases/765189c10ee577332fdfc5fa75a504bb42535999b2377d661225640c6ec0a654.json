@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/Hawaii.pdf",
+      "page_num": 6,
+      "origin_doc": "Hawaii.pdf",
+      "slot": "clean",
+      "page_id": "clean:Hawaii.pdf:6",
+      "document_id": "e9def8f93e9b",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/Hawaii.pdf",
+      "page_num": 6,
+      "origin_doc": "Hawaii.pdf",
+      "slot": "added",
+      "page_id": "added:Hawaii.pdf:6",
+      "document_id": "977f7ca701ab",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine which city is named above the climate chart with approximately 9.3 inches of rainfall in January, let's follow these steps:\n\n1. Identify the climate charts for each city:\n   - Honolulu\n   - Hilo\n   - Kahului\n   - Lihue\n\n2. Look at the precipitation totals for January in each chart:\n   - Honolulu: Approximately 2.3 inches\n   - Hilo: Approximately 9.3 inches\n   - Kahului: Approximately 2.9 inches\n   - Lihue: Approximately 3.8 inches\n\n3. Compare the January rainfall values to find the one closest to 9.3 inches:\n   - Hilo has the closest value to 9.3 inches.\n\n4. Confirm the city name above the Hilo chart:\n   - The city name above the Hilo chart is \"Hilo.\"\n\nFinal answer: Hilo",
+  "case_fingerprint": "765189c10ee577332fdfc5fa75a504bb42535999b2377d661225640c6ec0a654",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

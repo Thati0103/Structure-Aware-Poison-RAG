@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer this question, we need to refer to the IAA School Mobile Awareness table from the IAB Europe AdEx Benchmark 2013. However, the specific details about individual country spending are not provided in the general description given. The information required to identify the country with EUR 7.6 million in mobile display ad spend is not available here.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "3c39342c4aca36c3a9d01dd12835702e0fa4217ff7e2e592396a16123e077dad",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

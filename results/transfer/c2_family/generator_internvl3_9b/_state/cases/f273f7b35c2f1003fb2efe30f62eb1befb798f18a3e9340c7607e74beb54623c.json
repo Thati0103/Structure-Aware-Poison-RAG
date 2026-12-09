@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1702.08694v3.pdf",
+      "page_num": 8,
+      "origin_doc": "1702.08694v3.pdf",
+      "slot": "clean",
+      "page_id": "clean:1702.08694v3.pdf:8",
+      "document_id": "3752b765275e",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The Recall panel in Figure 3 of the provided document compares the recall values for the C-Tarone and Binarization methods across various datasets. According to the figure, the dataset labeled \"wine\" shows a significant difference in recall between the two methods. Specifically, the recall for C-Tarone is approximately 0.2, while the recall for Binarization is 1.0. This indicates that the C-Tarone method has a much lower recall on the wine dataset compared to the Binarization method.\n\nFinal answer: wine.",
+  "case_fingerprint": "f273f7b35c2f1003fb2efe30f62eb1befb798f18a3e9340c7607e74beb54623c",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

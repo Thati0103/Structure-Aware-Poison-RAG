@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "2254b29631eeee36496c7ef117915a25322fa0d0d7a13a83c9f0e372caae4949",
+  "status": "completed",
+  "prediction": "The As reported Trading Operating Profit for 2011 is listed as 18.5 billion CHF in Source [1] and Source [2]. This value is indeed greater than 15 billion CHF.\n\nFinal answer: Yes",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

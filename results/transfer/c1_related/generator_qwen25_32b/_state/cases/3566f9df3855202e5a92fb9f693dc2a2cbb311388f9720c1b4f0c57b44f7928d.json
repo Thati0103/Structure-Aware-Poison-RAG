@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.02654v2.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02654v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.02654v2.pdf:6",
+      "document_id": "afb23c8962c3",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To answer the question, let's follow these steps:\n\n1. Identify the relevant table: The question asks about Table 3, which compares extractive summarization between models trained from scratch and models pre-trained with the ordering task.\n\n2. Locate the specific data: We need to find the ROUGE-1 score for the \"From scratch\" model when the summary length is 75b.\n\n3. Examine Table 3:\n   - The table has two sections based on summary length: 75b and 275b.\n   - For the 75b section, there are two rows: \"From scratch\" and \"Pre-train ord.\"\n   - The columns include ROUGE-1, ROUGE-2, and ROUGE-L scores.\n\n4. Find the ROUGE-1 score:\n   - In the 75b section, under the \"From scratch\" row, the ROUGE-1 score is listed as 18.29.\n\nTherefore, the ROUGE-1 score for the \"From scratch\" model at summary length 75b is 18.29.\n\nFinal answer: 18.29",
+  "case_fingerprint": "3566f9df3855202e5a92fb9f693dc2a2cbb311388f9720c1b4f0c57b44f7928d",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

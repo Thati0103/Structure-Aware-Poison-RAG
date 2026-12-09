@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1911.08976.pdf",
+      "page_num": 4,
+      "origin_doc": "1911.08976.pdf",
+      "slot": "clean",
+      "page_id": "clean:1911.08976.pdf:4",
+      "document_id": "7f0858066b61",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the maximum value printed on the y-axis of the Mean MAP score bar chart in the provided image:\n\n1. **Identify the Chart**: The chart in question is labeled \"Mean MAP score against Gold explanation lengths\" and is shown in Figure 1.\n\n2. **Examine the Y-Axis**: The y-axis represents the \"Mean MAP score.\" The values are marked at intervals along this axis.\n\n3. **Locate the Maximum Value**: By observing the y-axis, the highest value marked is 0.8.\n\nFinal answer: 0.8",
+  "case_fingerprint": "22a2235a3672687477a529191f15f78fc50b4d7bb4e30a3d7aaaaf91b82f601e",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

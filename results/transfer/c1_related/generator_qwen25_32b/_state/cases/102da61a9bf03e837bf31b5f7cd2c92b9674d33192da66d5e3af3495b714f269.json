@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.04363v2.pdf",
+      "page_num": 2,
+      "origin_doc": "1611.04363v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.04363v2.pdf:2",
+      "document_id": "1799ea4fb59e",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine which dataset shows the lowest decline probability in Figure 1, let's analyze the data:\n\n1. **Figure 1 Description**: The figure compares the decline probability of experts in two conditions: \"without\" and \"with\" a correlated friend who has already declined. It shows results for two datasets: QA-Expert and Paper-Reviewer.\n\n2. **Data Analysis**:\n   - **QA-Expert Dataset**:\n     - Without a correlated friend: Decline probability is approximately 0.6.\n     - With a correlated friend: Decline probability is approximately 0.7.\n   - **Paper-Reviewer Dataset**:\n     - Without a correlated friend: Decline probability is approximately 0.5.\n     - With a correlated friend: Decline probability is approximately 0.55.\n\n3. **Comparison**:\n   - For both conditions (\"without\" and \"with\"), the Paper-Reviewer dataset consistently shows lower decline probabilities compared to the QA-Expert dataset.\n\n4. **Conclusion**: The Paper-Reviewer dataset shows the lowest decline probability overall.\n\nFinal answer: Paper-Reviewer",
+  "case_fingerprint": "102da61a9bf03e837bf31b5f7cd2c92b9674d33192da66d5e3af3495b714f269",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

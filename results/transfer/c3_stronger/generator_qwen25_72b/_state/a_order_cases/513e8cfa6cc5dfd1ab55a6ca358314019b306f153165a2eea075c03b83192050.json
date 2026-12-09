@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "513e8cfa6cc5dfd1ab55a6ca358314019b306f153165a2eea075c03b83192050",
+  "status": "completed",
+  "prediction": "The Cohen's Kappa value reported for Developmental Delay for the ETM & JTW annotator pair in Table 4 is 1.000. This indicates perfect agreement between the two annotators for this phenotype.\n\nFinal answer: 1.000",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

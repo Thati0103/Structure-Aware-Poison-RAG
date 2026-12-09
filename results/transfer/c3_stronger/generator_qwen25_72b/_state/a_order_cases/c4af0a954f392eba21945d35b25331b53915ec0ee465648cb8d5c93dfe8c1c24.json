@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "c4af0a954f392eba21945d35b25331b53915ec0ee465648cb8d5c93dfe8c1c24",
+  "status": "completed",
+  "prediction": "The vertical-axis title of Figure 3 in the keyword-spotting paper is \"Accuracy\". This can be directly observed from the label on the y-axis of the graph in Source [2] and Source [3]. \n\nFinal answer: Accuracy",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

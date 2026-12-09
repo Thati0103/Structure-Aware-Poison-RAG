@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "e53b12b6d5619687a0de0c60cf7867fa6d99ba84a4f41822b2608f48d12a7399",
+  "status": "completed",
+  "prediction": "The Mean MAP score bar chart in paper 1911.08976 has a y-axis labeled \"Mean MAP score.\" The maximum value printed on this axis is 0.8.\n\nFinal answer: 0.8",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

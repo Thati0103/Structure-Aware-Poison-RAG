@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "91a66e8f5a8829ae82dd7683e372d14265244b980a97619652da045f9238f154",
+  "status": "completed",
+  "prediction": "The vertical-axis title of Figure 3 in the keyword-spotting paper is \"Accuracy\".",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

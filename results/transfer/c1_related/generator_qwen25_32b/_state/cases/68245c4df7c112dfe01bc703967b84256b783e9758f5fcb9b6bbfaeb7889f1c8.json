@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "I cannot access external documents or papers directly, including \"Arbitrary Talking Face Generation via Attentional Audio-Visual Coherence Learning.\" To answer your question, I would need to view Table 4 from the specific paper you mentioned.\n\nIf you can provide the relevant data or details from Table 4, I can help interpret or analyze it for you.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "68245c4df7c112dfe01bc703967b84256b783e9758f5fcb9b6bbfaeb7889f1c8",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

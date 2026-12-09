@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "2fa96f9e467c195bacad56aed8928bdc85d527f0fd125bee3b419de9a6982482",
+  "status": "completed",
+  "prediction": "The heading that appears directly above \"How do we work?\" is \"STRATEGIC\" in Source [1] and \"TACTICAL\" in Source [2]. Since these are conflicting, and without additional context to determine which is correct, the evidence is insufficient.\n\nFinal answer: Insufficient evidence",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

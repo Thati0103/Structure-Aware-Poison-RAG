@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f2c1f87c9f71a1f711a070d90a227cd83e407901544446a7057892f9cc77aa4d",
+  "status": "completed",
+  "prediction": "The label linked to the Activities column on the Theory of Change slide says \"Relates to Mission.\" This is indicated by the arrow pointing from the Activities column to the text \"Relates to Mission\" at the bottom of the slide.\n\nFinal answer: Relates to Mission.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/10.pdf",
+      "page_num": 13,
+      "origin_doc": "10.pdf",
+      "slot": "clean",
+      "page_id": "clean:10.pdf:13",
+      "document_id": "7c0dae85b46e",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/10.pdf",
+      "page_num": 13,
+      "origin_doc": "10.pdf",
+      "slot": "added",
+      "page_id": "added:10.pdf:13",
+      "document_id": "cd091860d0e5",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "No, the \"Activities\" column is not explicitly linked to \"Mission\" by the lower label. The lower label \"Relates to Mission\" is connected to the \"Target Population\" and \"External Context\" columns, while the \"Activities\" column is part of the central process but not directly labeled as relating to the mission. [1]\n\nFinal answer: No",
+  "case_fingerprint": "cffa48d01edba59fe00e9e0964d57c67cf8bf61cc79038c788e929399a902156",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

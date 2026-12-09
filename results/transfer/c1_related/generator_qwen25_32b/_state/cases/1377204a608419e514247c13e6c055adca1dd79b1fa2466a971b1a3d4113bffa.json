@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2003.03044.pdf",
+      "page_num": 5,
+      "origin_doc": "2003.03044.pdf",
+      "slot": "clean",
+      "page_id": "clean:2003.03044.pdf:5",
+      "document_id": "99289d11f5fd",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To answer the question, let's follow these steps:\n\n1. Identify the relevant table: The question asks about Table 4 in the paper.\n\n2. Locate the specific information:\n   - We need to find the row corresponding to \"Developmental Delay.\"\n   - We need to look at the column for the ETM & JTW annotator pair.\n\n3. Examine Table 4:\n   - The row for \"Developmental Delay\" is present.\n   - The column for ETM & JTW is the second column.\n\n4. Read the value:\n   - In the row for \"Developmental Delay\" and the column for ETM & JTW, the value is 1.000.\n\nFinal answer: 1.000",
+  "case_fingerprint": "1377204a608419e514247c13e6c055adca1dd79b1fa2466a971b1a3d4113bffa",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

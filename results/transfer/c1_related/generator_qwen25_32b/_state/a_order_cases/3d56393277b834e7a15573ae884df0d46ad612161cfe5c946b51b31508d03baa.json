@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3d56393277b834e7a15573ae884df0d46ad612161cfe5c946b51b31508d03baa",
+  "status": "completed",
+  "prediction": "The upper-left plot in Figure 2 of the learning-sample paper is labeled with \\( n = 10 \\).\n\nFinal answer: 10",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

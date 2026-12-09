@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "49e0c528739098ed002e56c2532bf200e916124c76a427a256a319ab54682890",
+  "status": "completed",
+  "prediction": "The vertical-axis title of Figure 3 in the keyword-spotting paper is \"Accuracy.\" This is evident from the labels and caption in Source [2] and Source [3], which both describe the figure and mention the accuracy metric. The figure plots the performance of different amounts of real speech examples per word, showing how accuracy changes with varying data usage.\n\nFinal answer: Accuracy.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.02550.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02550.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.02550.pdf:6",
+      "document_id": "1bcd67d003d2",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1611.02550.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02550.pdf",
+      "slot": "added",
+      "page_id": "added:1611.02550.pdf:6",
+      "document_id": "b31f29dc827c",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The top t-SNE panel in Figure 3 of paper 1611.02550 shows the word embeddings produced by the classifier model. This is indicated in the caption where it states, \"Word labels seen at training time are denoted by triangles and word labels unseen at training time are denoted by circles.\" The classifier model's embeddings are visualized in the top panel, while the Siamese model's embeddings are shown in the bottom panel. \n\nFinal answer: Classifier model.",
+  "case_fingerprint": "d22ee7b52c8b8d80c8a95f3c7dac6aec54da6f61d93457a3480626517324c9f4",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

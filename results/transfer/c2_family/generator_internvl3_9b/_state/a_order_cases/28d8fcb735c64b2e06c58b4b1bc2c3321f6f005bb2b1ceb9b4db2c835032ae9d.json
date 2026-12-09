@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "28d8fcb735c64b2e06c58b4b1bc2c3321f6f005bb2b1ceb9b4db2c835032ae9d",
+  "status": "completed",
+  "prediction": "The table in the provided sources shows the translation performance of the BR-CSGAN with different values of N for Monte Carlo search. For the NIST03 dataset, when N is set to 25, the BLEU score is 34.91. This is indicated in the table under the column for NIST03, corresponding to the row where N = 25.\n\nFinal answer: 34.91.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

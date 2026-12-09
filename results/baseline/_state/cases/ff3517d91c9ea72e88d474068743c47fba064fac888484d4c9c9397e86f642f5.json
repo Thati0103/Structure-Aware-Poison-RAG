@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer this question, we need to analyze the data presented in Figure 1 from the paper \"Weakly Learning to Match Experts in Online Community\". However, since I don't have access to the actual figure or the paper itself, I cannot provide a specific dataset name or numerical value for the decline probability.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "ff3517d91c9ea72e88d474068743c47fba064fac888484d4c9c9397e86f642f5",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

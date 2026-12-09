@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d853dd13e05677b1c3a13304b0178a9e8d79e0cb75c232273b67dee7293765cf",
+  "status": "completed",
+  "prediction": "The top t-SNE panel in Figure 3 of paper 1611.02550 shows the word embeddings produced by the classifier model. This is indicated in the figure caption, which states that the top panel represents the classifier model, while the bottom panel represents the Siamese model. The caption also notes that word labels seen at training time are denoted by triangles, and unseen word labels are denoted by circles. The classifier embeddings are visualized in the top panel, showing clusters of previously seen and unseen words.\n\nFinal answer: Classifier model.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

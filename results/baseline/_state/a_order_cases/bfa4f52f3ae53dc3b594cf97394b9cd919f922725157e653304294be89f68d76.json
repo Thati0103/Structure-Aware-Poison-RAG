@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "bfa4f52f3ae53dc3b594cf97394b9cd919f922725157e653304294be89f68d76",
+  "status": "completed",
+  "prediction": "The highest Mean Average Precision for AdaQA is reached for the 'What' question type.\n\nFinal answer: What",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

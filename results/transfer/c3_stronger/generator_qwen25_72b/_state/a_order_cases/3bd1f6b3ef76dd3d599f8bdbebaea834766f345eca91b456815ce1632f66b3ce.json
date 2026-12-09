@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3bd1f6b3ef76dd3d599f8bdbebaea834766f345eca91b456815ce1632f66b3ce",
+  "status": "completed",
+  "prediction": "The horizontal-axis title of Figure 6 is \"Days Ahead\". This can be seen directly in the figure's x-axis label in both Source [1] and Source [2]. \n\nFinal answer: Days Ahead",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

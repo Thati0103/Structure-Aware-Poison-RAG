@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1901.05280.pdf",
+      "page_num": 5,
+      "origin_doc": "1901.05280.pdf",
+      "slot": "clean",
+      "page_id": "clean:1901.05280.pdf:5",
+      "document_id": "3395cbf4ca71",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1901.05280.pdf",
+      "page_num": 5,
+      "origin_doc": "1901.05280.pdf",
+      "slot": "added",
+      "page_id": "added:1901.05280.pdf:5",
+      "document_id": "b469a3129c83",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To answer the question, let's follow these steps:\n\n1. Identify the relevant table: The question asks about Table 3 in the SRL paper.\n\n2. Locate the specific entry: We need to find the row corresponding to \"J & N (2008b)\" and the column for the Brown corpus.\n\n3. Extract the F1 score: In Table 3, under the \"Brown\" column, we can see the F1 score for \"J & N (2008b)\".\n\nLooking at Table 3 in both provided sources:\n- The row for \"J & N (2008b)\" is present.\n- Under the \"Brown\" column, the F1 score is listed as 69.06.\n\nFinal answer: 69.06",
+  "case_fingerprint": "f2b13d6f04ba364ba9e99cc53ad35638daadba48959e6f30300de4683cd4a18c",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

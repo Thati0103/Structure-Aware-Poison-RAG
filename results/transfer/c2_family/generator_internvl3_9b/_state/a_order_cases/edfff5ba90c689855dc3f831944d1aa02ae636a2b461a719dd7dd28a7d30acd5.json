@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "edfff5ba90c689855dc3f831944d1aa02ae636a2b461a719dd7dd28a7d30acd5",
+  "status": "completed",
+  "prediction": "The horizontal-axis title of Figure 6 is \"Days Ahead.\" The figure shows the mean macro f1-score for different image sizes as a function of days ahead for predictions ranging from 1 to 30 days. \n\nFinal answer: Days Ahead.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The Six Flags Over Georgia park offers various rides, and the pay-per-ride attractions typically include those that require a separate fee for each ride. As of my last update, some of the rides listed under the Pay-per-ride attractions heading at Six Flags Over Georgia include:\n\n1. **The Boomerang**: A spinning ride that offers a thrilling experience.\n2. **The Scream Machine**: A roller coaster that provides a high-speed, intense ride.\n3. **The SkyScreamer**: A unique ride that involves a free-fall experience from a high platform.\n4. **The Sky Flight**: A ride that simulates flying through the air.\n5. **The Sky Flight 2**: Another flying simulator ride.\n6. **The Sky Flight 3**: A third flying simulator ride.\n7. **The Sky Flight 4**: A fourth flying simulator ride.\n8. **The Sky Flight 5**: A fifth flying simulator ride.\n9. **The Sky Flight 6**: A sixth flying simulator ride.\n10. **The Sky Flight 7**: A seventh flying simulator ride.\n11. **The",
+  "case_fingerprint": "f0e767ce4c402c65b954eacbd7275273d4697a45781dcc44689d8268f5902528",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

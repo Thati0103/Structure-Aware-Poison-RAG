@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.02550.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02550.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.02550.pdf:6",
+      "document_id": "1bcd67d003d2",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1611.02550.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02550.pdf",
+      "slot": "added",
+      "page_id": "added:1611.02550.pdf:6",
+      "document_id": "b31f29dc827c",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The top t-SNE panel in Figure 3 shows word embeddings produced by the classifier model. This is indicated by the caption under the figure which states \"t-SNE visualization of word embeddings from the dev set produced by the classifier (top) vs. Siamese (bottom) models.\"\n\nFinal answer: Classifier",
+  "case_fingerprint": "e5be3e09031a1329f2751a406de2fda844a58179b1e67134de30635513598645",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

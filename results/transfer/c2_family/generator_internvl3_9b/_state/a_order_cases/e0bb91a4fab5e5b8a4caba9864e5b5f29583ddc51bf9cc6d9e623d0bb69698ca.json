@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "e0bb91a4fab5e5b8a4caba9864e5b5f29583ddc51bf9cc6d9e623d0bb69698ca",
+  "status": "completed",
+  "prediction": "The upper-left plot in Figure 2 of the learning-sample paper is labeled with \"n = 10\" beneath it. This indicates that the sample size for that plot is 10. \n\nFinal answer: Yes.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

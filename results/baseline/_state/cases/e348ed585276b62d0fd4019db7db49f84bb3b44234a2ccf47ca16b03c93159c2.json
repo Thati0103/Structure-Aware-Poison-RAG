@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The horizontal-axis title of Figure 6, which shows the mean macro f1-score for two image sizes, is \"Image Size\". This information is typically found in the figure caption or legend of the publication.\n\nFinal answer: Image Size",
+  "case_fingerprint": "e348ed585276b62d0fd4019db7db49f84bb3b44234a2ccf47ca16b03c93159c2",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

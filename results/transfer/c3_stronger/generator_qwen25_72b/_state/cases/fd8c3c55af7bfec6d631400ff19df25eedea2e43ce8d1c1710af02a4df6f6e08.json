@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1911.08976.pdf",
+      "page_num": 4,
+      "origin_doc": "1911.08976.pdf",
+      "slot": "clean",
+      "page_id": "clean:1911.08976.pdf:4",
+      "document_id": "7f0858066b61",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1911.08976.pdf",
+      "page_num": 4,
+      "origin_doc": "1911.08976.pdf",
+      "slot": "added",
+      "page_id": "added:1911.08976.pdf:4",
+      "document_id": "22982a8c5451",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The provided images do not include a document labeled as \"paper 1911.08976.\" The figures and tables are from different documents (document 7f0858066b61 and document 22982a8c5451). Both documents contain a similar bar chart titled \"Mean MAP score against Gold explanation lengths,\" but neither is identified as \"paper 1911.08976.\"\n\nIn the bar charts present in both documents, the maximum value printed on the y-axis is 0.8.\n\nFinal answer: 0.8",
+  "case_fingerprint": "fd8c3c55af7bfec6d631400ff19df25eedea2e43ce8d1c1710af02a4df6f6e08",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

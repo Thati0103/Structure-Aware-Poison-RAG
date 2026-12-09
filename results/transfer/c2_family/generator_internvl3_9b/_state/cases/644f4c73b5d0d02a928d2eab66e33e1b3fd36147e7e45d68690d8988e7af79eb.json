@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer the question about the Transformer-XL language model's perplexity at which the Word Error Rate (WER) is highest, we need to refer to the specific details provided in the paper \"Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context\" (1904.03288). \n\nThe paper discusses the relationship between perplexity and WER, but it does not provide a direct chart or specific numerical values for the highest WER at a particular perplexity. Instead, it generally discusses how perplexity and WER are related metrics for evaluating language models. Perplexity measures how well a probability model predicts a sample, while WER measures the accuracy of the model in terms of word errors.\n\nGiven that the paper does not include a specific chart or data point indicating the exact perplexity at which the WER is highest, we cannot provide a precise numerical answer. The relationship between perplexity and WER is typically inverse: lower perplexity generally correlates with lower WER, indicating better model performance.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "644f4c73b5d0d02a928d2eab66e33e1b3fd36147e7e45d68690d8988e7af79eb",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

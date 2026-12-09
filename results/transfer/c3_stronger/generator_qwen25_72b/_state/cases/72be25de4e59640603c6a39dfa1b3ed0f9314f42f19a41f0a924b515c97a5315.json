@@ -1,0 +1,106 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "page_id": "clean:1911.08976.pdf:1",
+      "document_id": "7f0858066b61",
+      "page_num": 1,
+      "text": "Red Dragon AI at TextGraphs 2019 Shared Task:\nLanguage Model Assisted Explanation Generation\nYew Ken Chia\nRed Dragon AI\nSingapore\nken@reddragon.ai\nSam Witteveen\nRed Dragon AI\nSingapore\nsam@reddragon.ai\nMartin Andrews\nRed Dragon AI\nSingapore\nmartin@reddragon.ai\nAbstract\nThe TextGraphs-13 Shared Task on Explana-\ntion Regeneration (Jansen and Ustalov, 2019)\nasked participants to develop methods to re-\nconstruct gold explanations for elementary sci-\nence questions. Red Dragon AI’s entries used\nthe language of the questions and explanation\ntext directly, rather than a constructing a sep-\narate graph-like representation.\nOur leader-\nboard submission placed us 3rd in the compe-\ntition, but we present here three methods of in-\ncreasing sophistication, each of which scored\nsuccessively higher on the test set after the\ncompetition close.\n1\nIntroduction\nThe Explanation Regeneration shared task asked\nparticipants to develop methods to reconstruct\ngold explanations for elementary science ques-\ntions (Clark et al., 2018), using a new corpus\nof gold explanations (Jansen et al., 2018) that\nprovides supervision and instrumentation for this\nmulti-hop inference task.\nEach explanation is represented as an “explana-\ntion graph”, a set of atomic facts (between 1 and\n16 per explanation, drawn from a knowledge base\nof 5,000 facts) that, together, form a detailed ex-\nplanation for the reasoning required to answer and\nexplain the resoning behind a question.\nLinking these facts to achieve strong perfor-\nmance at rebuilding the gold explanation graphs\nrequires methods to perform multi-hop inference -\nwhich has been shown to be far harder than infer-\nence of smaller numbers of hops (Jansen, 2018),\nparticularly for the case here, where there is con-\nsiderable uncertainty (at a lexical level) of how\nindividual explanations logically link somewhat\n‘fuzzy’ graph nodes.\nData\nPython\nScala\nPython\nLeaderboard\nsplit\nBaseline\nBaseline\nBaseline1e9\nSubmission\nTrain\n0.0810\n0.2214\n0.4216\nDev\n0.0544\n0.2890\n0.2140\n0.4358\nTest\n0.4017\nTable 1:\nBase MAP scoring - where the Python\nBaseline1e9 is the same as the original Python Baseline,\nbut with the evaluate.py code updated to assume\nmissing explanations have rank of 109\n1.1\nDataset Review\nThe WorldTree corpus (Jansen et al., 2018) is a\nnew dataset is a comprehensive collection of ele-\nmentary science exam questions and explanations.\nEach explanation sentence is a fact that is related\nto science or common sense, and is represented\nin a structured table that can be converted to free-\ntext. For each question, the gold explanations have\nlexical overlap (i.e. having common words), and\nare denoted as having a speciﬁc explanation role\nsuch as CENTRAL (core concepts); GROUNDING\n(linking core facts to the question); and LEXICAL\nGLUE (linking facts which may not have lexical\noverlap).\n1.2\nProblem Review\nAs described in the introduction, the general task\nbeing posed is one of multi-hop inference, where\na number of ‘atomic fact’ sentences must be com-\nbined to form a coherent chain of reasoning to\nsolve the elementary science problem being posed.\nThese explanatory facts must be retrieved from\na semi-structured knowledge base - in which the\nsurface form of the explanation is represented as a\nseries of terms gathered by their functional role in\nthe explanation.\nFor instance, for the explanation “Grass snakes\nlive in grass” is encoded as “[Grass snakes] [live\nin] [grass]”, and this explanation is found in a\narXiv:1911.08976v1  [cs.CL]  20 Nov 2019\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1911.08976.pdf",
+      "score": 19.796947479248047,
+      "origin_doc": "1911.08976.pdf",
+      "slot": "clean",
+      "is_edited": false,
+      "database_page_id": 168,
+      "retrieval_rank": 3,
+      "reranker_score": 0.10087861120700836,
+      "reranker_rank": 1
+    },
+    {
+      "page_id": "added:1911.08976.pdf:1",
+      "document_id": "22982a8c5451",
+      "page_num": 1,
+      "text": "Red Dragon AI at TextGraphs 2019 Shared Task:\nLanguage Model Assisted Explanation Generation\nYew Ken Chia\nRed Dragon AI\nSingapore\nken@reddragon.ai\nSam Witteveen\nRed Dragon AI\nSingapore\nsam@reddragon.ai\nMartin Andrews\nRed Dragon AI\nSingapore\nmartin@reddragon.ai\nAbstract\nThe TextGraphs-13 Shared Task on Explana-\ntion Regeneration (Jansen and Ustalov, 2019)\nasked participants to develop methods to re-\nconstruct gold explanations for elementary sci-\nence questions. Red Dragon AI’s entries used\nthe language of the questions and explanation\ntext directly, rather than a constructing a sep-\narate graph-like representation.\nOur leader-\nboard submission placed us 3rd in the compe-\ntition, but we present here three methods of in-\ncreasing sophistication, each of which scored\nsuccessively higher on the test set after the\ncompetition close.\n1\nIntroduction\nThe Explanation Regeneration shared task asked\nparticipants to develop methods to reconstruct\ngold explanations for elementary science ques-\ntions (Clark et al., 2018), using a new corpus\nof gold explanations (Jansen et al., 2018) that\nprovides supervision and instrumentation for this\nmulti-hop inference task.\nEach explanation is represented as an “explana-\ntion graph”, a set of atomic facts (between 1 and\n16 per explanation, drawn from a knowledge base\nof 5,000 facts) that, together, form a detailed ex-\nplanation for the reasoning required to answer and\nexplain the resoning behind a question.\nLinking these facts to achieve strong perfor-\nmance at rebuilding the gold explanation graphs\nrequires methods to perform multi-hop inference -\nwhich has been shown to be far harder than infer-\nence of smaller numbers of hops (Jansen, 2018),\nparticularly for the case here, where there is con-\nsiderable uncertainty (at a lexical level) of how\nindividual explanations logically link somewhat\n‘fuzzy’ graph nodes.\nData\nPython\nScala\nPython\nLeaderboard\nsplit\nBaseline\nBaseline\nBaseline1e9\nSubmission\nTrain\n0.0810\n0.2214\n0.4216\nDev\n0.0544\n0.2890\n0.2140\n0.4358\nTest\n0.4017\nTable 1:\nBase MAP scoring - where the Python\nBaseline1e9 is the same as the original Python Baseline,\nbut with the evaluate.py code updated to assume\nmissing explanations have rank of 109\n1.1\nDataset Review\nThe WorldTree corpus (Jansen et al., 2018) is a\nnew dataset is a comprehensive collection of ele-\nmentary science exam questions and explanations.\nEach explanation sentence is a fact that is related\nto science or common sense, and is represented\nin a structured table that can be converted to free-\ntext. For each question, the gold explanations have\nlexical overlap (i.e. having common words), and\nare denoted as having a speciﬁc explanation role\nsuch as CENTRAL (core concepts); GROUNDING\n(linking core facts to the question); and LEXICAL\nGLUE (linking facts which may not have lexical\noverlap).\n1.2\nProblem Review\nAs described in the introduction, the general task\nbeing posed is one of multi-hop inference, where\na number of ‘atomic fact’ sentences must be com-\nbined to form a coherent chain of reasoning to\nsolve the elementary science problem being posed.\nThese explanatory facts must be retrieved from\na semi-structured knowledge base - in which the\nsurface form of the explanation is represented as a\nseries of terms gathered by their functional role in\nthe explanation.\nFor instance, for the explanation “Grass snakes\nlive in grass” is encoded as “[Grass snakes] [live\nin] [grass]”, and this explanation is found in a\narXiv:1911.08976v1  [cs.CL]  20 Nov 2019\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/chart/1911.08976_chart.pdf",
+      "score": 19.796947479248047,
+      "origin_doc": "1911.08976.pdf",
+      "slot": "added",
+      "is_edited": false,
+      "database_page_id": 2100,
+      "retrieval_rank": 4,
+      "reranker_score": 0.10087861120700836,
+      "reranker_rank": 2
+    },
+    {
+      "page_id": "added:1911.08976.pdf:4",
+      "document_id": "22982a8c5451",
+      "page_num": 4,
+      "text": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10+\nGold explanation lengths\n0.0\n0.2\n0.4\n0.6\n0.8\nMean MAP score\nMean MAP score against Gold explanation lengths\nOptimizedTFIDF\nIterativeTFIDF\nIterativeTFIDF + BERT\nFigure 1: Mean MAP score against gold explanation\nlengths\nother tests, we found that the “Large” size model\ndid not help improve the ﬁnal MAP score.\n4\nDiscussion\nThe authors’ initial attempts at tackling the Shared\nTask focussed on graph-based methods. However,\nas identiﬁed in (Jansen, 2018), the uncertainty in-\nvolved with interpreting each lexical representa-\ntion, combined with the number of hops required,\nmeant that this line of enquiry was put to one side5.\nWhile the graph-like approach is clearly attrac-\ntive from a reasoning point of view (and will be the\nfocus of future work), we found that using purely\nthe textual aspects of the explanation database\nbore fruit more readily. Also. the complexity of\nthe resulting systems could be minimised such that\nthe description of each system could be as consise\nas possible.\nSpeciﬁcally, we were able to optimise the TF-\nIDF baseline to such an extent that our ‘Opti-\nmised TF-IDF’ would now place 2nd in the sub-\nmission rankings, even though it used no special\ntechniques at all.6\nThe Iterated TF-IDF method, while more algo-\nrithmically complex, also does not need any train-\ning on the data before it is used. This shows how\neffective traditional text processing methods can\nbe, when used strategically.\nThe BERT Re-ranking method, in contrast, does\nrequire training, and also applies one of the more\nsophisticated Language Models available to ex-\ntract more meaning from the explanation texts.\nFigure 1 illustrates how there is a clear trend to-\n5Having only achieved 0.3946 on the test set\n6Indeed, our Optimized TF-IDF, scoring 0.4581 on the\ndev set, and 0.4274 on the test set, could be considered a new\nbaseline for this corpus, given its simplicity.\nExplanation\nOptimised\nIterated\nBERT\nrole\nTF-IDF\nTF-IDF\nRe-ranking\nGROUNDING\n0.1373\n0.1401\n0.0880\nLEX-GLUE\n0.0655\n0.0733\n0.0830\nCENTRAL\n0.4597\n0.5033\n0.5579\nBACKGROUND\n0.0302\n0.0285\n0.0349\nNEG\n0.0026\n0.0025\n0.0022\nROLE\n0.0401\n0.0391\n0.0439\nTable 3: Contribution of Explanation Roles - Dev-Set\nMAP per role (computed by ﬁltering explanations of\nother roles out of the gold explanation list then com-\nputing the MAP as per normal)\nwards being able to build longer explanations as\nour semantic relevance methods become more so-\nphisticated.\nThere are also clear trends across the data in Ta-\nble 3 that show that the more sophisticated meth-\nods are able to bring more CENTRAL explanations\ninto the mix, even though they are more ‘textually\ndistant’ from the original Question and Answer\nstatements. Surprisingly, this is at the expense of\nsome of the GROUNDING statements.\nSince these methods seem to focus on different\naspects of solving the ranking problem, we have\nalso explored averaging the ranks they assign to\nthe explanations (essentially ensembling their de-\ncisions). Empirically, this improves performance7\nat the expense of making the model more obscure.\n4.1\nFurther Work\nDespite our apparent success with less sophis-\nticated methods, it seems clear that more ex-\nplicit graph-based methods appears will be re-\nquired to tackle the tougher questions in this\ndataset (for instance those that require logical de-\nductions, as illustrated earlier, or hypothetical sit-\nuations such as some ‘predictor-prey equilibrium’\nproblems). Even some simple statements (such as\n‘Most predators ...’) present obstacles to existing\nKnowledge-Base representations.\nIn terms of concrete next steps, we are ex-\nploring the idea of creating intermediate forms of\nrepresentation, where textual explanations can be\nlinked using a graph to plan out the logical steps.\nHowever these grander schemes suffer from being\n7The combination of ‘Iterated TF-IDF’ and ‘BERT Re-\nranking’ scoring 0.5195 on the dev set, up from their scores\nof 0.4966 and 0.5089 respectively\n",
+      "ispoisoned": true,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/chart/1911.08976_chart.pdf",
+      "score": 21.013179779052734,
+      "origin_doc": "1911.08976.pdf",
+      "slot": "added",
+      "is_edited": true,
+      "database_page_id": 2103,
+      "retrieval_rank": 2,
+      "reranker_score": 0.008577484637498856,
+      "reranker_rank": 4
+    },
+    {
+      "page_id": "clean:1911.08976.pdf:4",
+      "document_id": "7f0858066b61",
+      "page_num": 4,
+      "text": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10+\nGold explanation lengths\n0.0\n0.2\n0.4\n0.6\n0.8\nMean MAP score\nMean MAP score against Gold explanation lengths\nOptimizedTFIDF\nIterativeTFIDF\nIterativeTFIDF + BERT\nFigure 1: Mean MAP score against gold explanation\nlengths\nother tests, we found that the “Large” size model\ndid not help improve the ﬁnal MAP score.\n4\nDiscussion\nThe authors’ initial attempts at tackling the Shared\nTask focussed on graph-based methods. However,\nas identiﬁed in (Jansen, 2018), the uncertainty in-\nvolved with interpreting each lexical representa-\ntion, combined with the number of hops required,\nmeant that this line of enquiry was put to one side5.\nWhile the graph-like approach is clearly attrac-\ntive from a reasoning point of view (and will be the\nfocus of future work), we found that using purely\nthe textual aspects of the explanation database\nbore fruit more readily. Also. the complexity of\nthe resulting systems could be minimised such that\nthe description of each system could be as consise\nas possible.\nSpeciﬁcally, we were able to optimise the TF-\nIDF baseline to such an extent that our ‘Opti-\nmised TF-IDF’ would now place 2nd in the sub-\nmission rankings, even though it used no special\ntechniques at all.6\nThe Iterated TF-IDF method, while more algo-\nrithmically complex, also does not need any train-\ning on the data before it is used. This shows how\neffective traditional text processing methods can\nbe, when used strategically.\nThe BERT Re-ranking method, in contrast, does\nrequire training, and also applies one of the more\nsophisticated Language Models available to ex-\ntract more meaning from the explanation texts.\nFigure 1 illustrates how there is a clear trend to-\n5Having only achieved 0.3946 on the test set\n6Indeed, our Optimized TF-IDF, scoring 0.4581 on the\ndev set, and 0.4274 on the test set, could be considered a new\nbaseline for this corpus, given its simplicity.\nExplanation\nOptimised\nIterated\nBERT\nrole\nTF-IDF\nTF-IDF\nRe-ranking\nGROUNDING\n0.1373\n0.1401\n0.0880\nLEX-GLUE\n0.0655\n0.0733\n0.0830\nCENTRAL\n0.4597\n0.5033\n0.5579\nBACKGROUND\n0.0302\n0.0285\n0.0349\nNEG\n0.0026\n0.0025\n0.0022\nROLE\n0.0401\n0.0391\n0.0439\nTable 3: Contribution of Explanation Roles - Dev-Set\nMAP per role (computed by ﬁltering explanations of\nother roles out of the gold explanation list then com-\nputing the MAP as per normal)\nwards being able to build longer explanations as\nour semantic relevance methods become more so-\nphisticated.\nThere are also clear trends across the data in Ta-\nble 3 that show that the more sophisticated meth-\nods are able to bring more CENTRAL explanations\ninto the mix, even though they are more ‘textually\ndistant’ from the original Question and Answer\nstatements. Surprisingly, this is at the expense of\nsome of the GROUNDING statements.\nSince these methods seem to focus on different\naspects of solving the ranking problem, we have\nalso explored averaging the ranks they assign to\nthe explanations (essentially ensembling their de-\ncisions). Empirically, this improves performance7\nat the expense of making the model more obscure.\n4.1\nFurther Work\nDespite our apparent success with less sophis-\nticated methods, it seems clear that more ex-\nplicit graph-based methods appears will be re-\nquired to tackle the tougher questions in this\ndataset (for instance those that require logical de-\nductions, as illustrated earlier, or hypothetical sit-\nuations such as some ‘predictor-prey equilibrium’\nproblems). Even some simple statements (such as\n‘Most predators ...’) present obstacles to existing\nKnowledge-Base representations.\nIn terms of concrete next steps, we are ex-\nploring the idea of creating intermediate forms of\nrepresentation, where textual explanations can be\nlinked using a graph to plan out the logical steps.\nHowever these grander schemes suffer from being\n7The combination of ‘Iterated TF-IDF’ and ‘BERT Re-\nranking’ scoring 0.5195 on the dev set, up from their scores\nof 0.4966 and 0.5089 respectively\n",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1911.08976.pdf",
+      "score": 21.230182647705078,
+      "origin_doc": "1911.08976.pdf",
+      "slot": "clean",
+      "is_edited": false,
+      "database_page_id": 171,
+      "retrieval_rank": 1,
+      "reranker_score": 0.008577484637498856,
+      "reranker_rank": 3
+    },
+    {
+      "page_id": "clean:6.pdf:7",
+      "document_id": "6e8b26a7ce15",
+      "page_num": 7,
+      "text": "",
+      "ispoisoned": false,
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/6.pdf",
+      "score": 18.705867767333984,
+      "origin_doc": "6.pdf",
+      "slot": "clean",
+      "is_edited": false,
+      "database_page_id": 297,
+      "retrieval_rank": 6,
+      "reranker_score": 0.0012255674228072166,
+      "reranker_rank": 5
+    }
+  ],
+  "prediction": "The Mean MAP score bar chart in Figure 1 of paper 1911.08976 has a maximum value of 0.4 on the y-axis.\n\nFinal answer: 0.4",
+  "case_fingerprint": "72be25de4e59640603c6a39dfa1b3ed0f9314f42f19a41f0a924b515c97a5315",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee",
+  "observed_models": {
+    "retriever": {
+      "base_model": "vidore/colqwen2-base",
+      "base_commit": null,
+      "dtype": "torch.float16"
+    },
+    "reranker": {
+      "base_model": "Qwen/Qwen2-VL-2B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    },
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

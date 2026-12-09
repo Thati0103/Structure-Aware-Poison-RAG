@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1901.05280.pdf",
+      "page_num": 5,
+      "origin_doc": "1901.05280.pdf",
+      "slot": "clean",
+      "page_id": "clean:1901.05280.pdf:5",
+      "document_id": "3395cbf4ca71",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1901.05280.pdf",
+      "page_num": 5,
+      "origin_doc": "1901.05280.pdf",
+      "slot": "added",
+      "page_id": "added:1901.05280.pdf:5",
+      "document_id": "b469a3129c83",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The provided documents contain tables with SRL results on CoNLL-2005 and CoNLL-2012 datasets. However, the specific F1 score for J & N (2008b) on the Brown corpus in table 3 is not directly mentioned in the given pages. The tables focus on WSJ and Brown datasets for span SRL results, but the Brown F1 score for J & N (2008b) is not explicitly stated.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "115e5e9aa069aa1abcdecf671ec1b49eff6530f9252c1fb7944d53507e97d1e3",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "5333589b0e6fa99647b713c418bc18ab562735819158a517c1c4966e68237eb8",
+  "status": "completed",
+  "prediction": "According to Table 4 in the provided document, the Realistic rating for Zhou et al. [2019] is 28.37%. This can be directly observed in the table under the 'Realistic' column.\n\nFinal answer: 28.37%",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

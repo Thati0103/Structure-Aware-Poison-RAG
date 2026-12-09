@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "5474b7b6f0c21b4272e43f01b30262345b1fd52271c050355d558cd0e02bdad1",
+  "status": "completed",
+  "prediction": "The R10@1 metric for the Arc2 model in Table 4 of the paper \"Knowledge Enhanced Hybrid Neural Network for Text Matching\" is 0.687. This value is listed under the Arc2 column in the row labeled R10@1.\n\nFinal answer: 0.687.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

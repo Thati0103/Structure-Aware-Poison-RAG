@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "ff8c1a5600641a979a685bc1cc7f6a633a05fee8b547e6410fd9fd171326edd5",
+  "status": "completed",
+  "prediction": "The Labelled F1 of the Text-to-parse model is 85.8.\n\nFinal answer: 85.8",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

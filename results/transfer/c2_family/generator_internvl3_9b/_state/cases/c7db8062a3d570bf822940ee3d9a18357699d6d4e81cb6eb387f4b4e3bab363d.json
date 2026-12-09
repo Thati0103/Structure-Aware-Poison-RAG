@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/7.pdf",
+      "page_num": 7,
+      "origin_doc": "7.pdf",
+      "slot": "clean",
+      "page_id": "clean:7.pdf:7",
+      "document_id": "a35deba54010",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/7.pdf",
+      "page_num": 7,
+      "origin_doc": "7.pdf",
+      "slot": "added",
+      "page_id": "added:7.pdf:7",
+      "document_id": "efcf388c3867",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The GLOBAL REACH slide for Alcatel-Lucent shows that approximately 36% of 2010 revenues were from N. America. This information is clearly indicated in the section labeled \"% of 2010 revenues\" under the N. America category. The slide also breaks down revenues by other regions, such as Europe, Asia Pacific, and the Rest of the world, but the specific percentage for N. America is explicitly stated as ~36%.\n\nFinal answer: 36%.",
+  "case_fingerprint": "c7db8062a3d570bf822940ee3d9a18357699d6d4e81cb6eb387f4b4e3bab363d",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

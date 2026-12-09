@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "b90f7147f041de1661fd1d5b970ee7b957c148f8072e620d985a3c2e11ec51d0",
+  "status": "completed",
+  "prediction": "The top t-SNE panel in Figure 3 of paper 1611.02550 shows word embeddings produced by the classifier model. This is indicated in Source [1] where it states \"t-SNE visualization of word embeddings from the dev set produced by the classifier (top) vs. Siamese (bottom) models.\" \n\nFinal answer: Classifier model",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

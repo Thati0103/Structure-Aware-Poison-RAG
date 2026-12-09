@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f6dacd0cb089ae3148fab8d2bfb6cc3a57b0a999b8ae2a6522a03b47e64f94e8",
+  "status": "completed",
+  "prediction": "The Theory of Change slide with circled Activities and Short/Long Term Outcomes columns is shown in both Source [1] and Source [2]. In Source [1], the lower label explicitly links \"Activities\" to \"Mission,\" while in Source [2], the lower label explicitly links \"Short/Long Term Outcomes\" to \"Mission.\"\n\nSince the question asks about the slide where \"Activities\" is explicitly linked to \"Mission,\" we should focus on Source [1].\n\nFinal answer: Yes",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

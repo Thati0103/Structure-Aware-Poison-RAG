@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "df06058b777825ead8030b953027b32e0a4c1fffc036bb41da168685a67b6106",
+  "status": "completed",
+  "prediction": "The perplexity of the 2-keyword adversarial examples on DUC2003 is 352.12.\n\nFinal answer: 352.12",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

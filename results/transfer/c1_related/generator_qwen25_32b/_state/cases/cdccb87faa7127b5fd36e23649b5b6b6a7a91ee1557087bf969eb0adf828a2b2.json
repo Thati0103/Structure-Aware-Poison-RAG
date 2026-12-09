@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "I don't have access to external databases or specific tables like the \"IAA School Mobile Awareness table\" sourced from IAB Europe AdEx Benchmark 2013. Therefore, I cannot provide the exact answer to which country had the largest mobile display ad spend based on that specific data.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "cdccb87faa7127b5fd36e23649b5b6b6a7a91ee1557087bf969eb0adf828a2b2",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

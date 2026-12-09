@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "27d075df447afcab570f7464fc8944eb3453e9fd652d31fa85bb2faf847efac3",
+  "status": "completed",
+  "prediction": "The perplexity of the Original examples on DUC2003, as shown in Table 6, is 102.02.\n\nFinal answer: 102.02",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

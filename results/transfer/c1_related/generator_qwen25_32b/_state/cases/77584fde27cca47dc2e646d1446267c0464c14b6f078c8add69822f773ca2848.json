@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/Coins_of_the_United_States_dollar.pdf",
+      "page_num": 2,
+      "origin_doc": "Coins_of_the_United_States_dollar.pdf",
+      "slot": "clean",
+      "page_id": "clean:Coins_of_the_United_States_dollar.pdf:2",
+      "document_id": "99f6f5fdfdbd",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/Coins_of_the_United_States_dollar.pdf",
+      "page_num": 2,
+      "origin_doc": "Coins_of_the_United_States_dollar.pdf",
+      "slot": "added",
+      "page_id": "added:Coins_of_the_United_States_dollar.pdf:2",
+      "document_id": "8cbe6a0943cc",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The diameter of the 1 cent coin, as shown in the \"Coins in circulation\" table, is 0.75 inches (19.05 mm).\n\nFinal answer: 0.75 inches (19.05 mm)",
+  "case_fingerprint": "77584fde27cca47dc2e646d1446267c0464c14b6f078c8add69822f773ca2848",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "ea5b483a54bb2c1ad8f98681d387a2ccd9a3d69d200366f8706ecd7676f0ad26",
+  "status": "completed",
+  "prediction": "The Oklahoma City Dodgers and Tulsa Drillers are listed under the \"Baseball\" section in the professional sports teams tables on page 15.\n\nFinal answer: Baseball",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

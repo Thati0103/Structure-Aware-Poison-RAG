@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f0b56f5f7d5c9b45110f345896ae461952cf9ea4eaa0959a1080e58e4a8707f0",
+  "status": "completed",
+  "prediction": "The red-trajectory legend in Figure 5 of the indoor-localization paper names two sensor modalities: UWB and IMU (Kalman).",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer this question accurately, I would need access to the specific Alcatel-Lucent GLOBAL REACH revenue strip document or data set where the North America (N. America) percentage is reported. Without this information, it's impossible to determine if the percentage exceeds 33%.\n\nFinal answer: Insufficient evidence",
+  "case_fingerprint": "c23a569d633206980ea1099f53458eadb54ab66be08560e2d7532b9cb6b4e736",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

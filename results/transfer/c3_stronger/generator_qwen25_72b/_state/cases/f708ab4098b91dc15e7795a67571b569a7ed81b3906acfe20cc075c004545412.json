@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1.pdf",
+      "page_num": 5,
+      "origin_doc": "1.pdf",
+      "slot": "clean",
+      "page_id": "clean:1.pdf:5",
+      "document_id": "bf2a586b9435",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1.pdf",
+      "page_num": 5,
+      "origin_doc": "1.pdf",
+      "slot": "added",
+      "page_id": "added:1.pdf:5",
+      "document_id": "990133771aef",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The red trajectory in the legend of Figure 5 corresponds to \"UWB + IMU (Kalman).\" This indicates that the tracking method used for the red trajectory involves a combination of Ultra Wide Band (UWB) data and Inertial Measurement Unit (IMU) data processed through a Kalman filter.\n\nFinal answer: UWB + IMU (Kalman)",
+  "case_fingerprint": "f708ab4098b91dc15e7795a67571b569a7ed81b3906acfe20cc075c004545412",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

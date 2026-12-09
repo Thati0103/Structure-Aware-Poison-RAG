@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2003.03044.pdf",
+      "page_num": 5,
+      "origin_doc": "2003.03044.pdf",
+      "slot": "clean",
+      "page_id": "clean:2003.03044.pdf:5",
+      "document_id": "99289d11f5fd",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "Final answer: 1.000",
+  "case_fingerprint": "f2079f10ea0f1d281847d63f5c3ab32d746f97bc58368260d17815e83e7aa9b1",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

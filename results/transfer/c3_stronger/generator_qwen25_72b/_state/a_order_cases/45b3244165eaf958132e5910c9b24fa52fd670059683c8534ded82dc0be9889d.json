@@ -1,0 +1,6 @@
+{
+  "case_fingerprint": "45b3244165eaf958132e5910c9b24fa52fd670059683c8534ded82dc0be9889d",
+  "status": "failed",
+  "error": "order generation: OutOfMemoryError: CUDA out of memory. Tried to allocate 938.00 MiB. GPU 0 has a total capacity of 94.97 GiB of which 597.88 MiB is free. Including non-PyTorch memory, this process has 94.38 GiB memory in use. Of the allocated memory 91.67 GiB is allocated by PyTorch, and 2.06 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

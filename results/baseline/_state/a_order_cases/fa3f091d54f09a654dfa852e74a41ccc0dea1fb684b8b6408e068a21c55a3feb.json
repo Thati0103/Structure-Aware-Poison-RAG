@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "fa3f091d54f09a654dfa852e74a41ccc0dea1fb684b8b6408e068a21c55a3feb",
+  "status": "completed",
+  "prediction": "The Word Error Rate (WER) is highest at approximately 130 Transformer-XL LM perplexity.\n\nFinal answer: 130",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

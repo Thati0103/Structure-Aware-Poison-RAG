@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The \"Process\" label beside the gears on the \"Where is Your Focus\" slide in \"Reinventing Organizations for Enterprise Agility\" is governed by the focus heading \"Structure.\" This slide categorizes different aspects of an organization's focus into three main headings: People, Process, and Product. Each heading is represented by a different symbol: People with a human figure, Process with gears, and Product with a light bulb. Therefore, the gears symbolizing the Process are under the Structure heading.\n\nFinal answer: Structure.",
+  "case_fingerprint": "e7cb191391b907be5234f89b966aa642d6878d0ba3f0a3dfcd4561088222bec2",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

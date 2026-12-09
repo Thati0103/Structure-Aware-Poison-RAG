@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "118fc30e0b47b7520e5f90a7b401006cbc05cce271d79bf03191ebc1bd147ba0",
+  "status": "completed",
+  "prediction": "The Unlabelled F1 of the Unconditional model is 38.5.\n\nFinal answer: 38.5",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

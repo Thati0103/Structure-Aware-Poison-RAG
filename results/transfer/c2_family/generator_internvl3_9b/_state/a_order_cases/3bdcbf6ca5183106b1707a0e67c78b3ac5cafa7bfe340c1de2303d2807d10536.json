@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3bdcbf6ca5183106b1707a0e67c78b3ac5cafa7bfe340c1de2303d2807d10536",
+  "status": "completed",
+  "prediction": "The Oklahoma City Dodgers and Tulsa Drillers are listed under the sport of baseball in the professional sports teams tables on page 15. The Oklahoma City Dodgers are part of the PCL (AAA) league and play at the Chickasaw Bricktown Ballpark in Oklahoma City, while the Tulsa Drillers are part of the Texas League (AA) and play at ONEOK Field in Tulsa. \n\nFinal answer: Baseball.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

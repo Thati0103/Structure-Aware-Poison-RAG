@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "9da6657224e5bed9c9a8d6f1f44008885fa79618d8ca8ee3999be8e81d5b56ae",
+  "status": "completed",
+  "prediction": "The perplexity of the 1-keyword adversarial examples on DUC2004 is 159.54 as shown in Table 6.\n\nFinal answer: 159.54",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

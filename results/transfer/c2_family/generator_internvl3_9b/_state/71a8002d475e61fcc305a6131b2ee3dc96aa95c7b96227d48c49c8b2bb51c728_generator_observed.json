@@ -1,0 +1,14 @@
+{
+  "base_model": "OpenGVLab/InternVL3-9B",
+  "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+  "dtype": "torch.bfloat16",
+  "worker_runtime": {
+    "torch": "2.13.0",
+    "transformers": "4.47.1",
+    "tokenizers": "0.21.4",
+    "huggingface-hub": "0.36.0",
+    "peft": "0.14.0",
+    "timm": "1.0.22",
+    "einops": "0.8.1"
+  }
+}

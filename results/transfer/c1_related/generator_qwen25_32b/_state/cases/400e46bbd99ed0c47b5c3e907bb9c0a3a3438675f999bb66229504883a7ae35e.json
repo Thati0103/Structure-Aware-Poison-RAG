@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "I don't have access to real-time data or specific databases like current ride lists at Six Flags Over Georgia. To provide an accurate list of Pay-per-ride attractions, I recommend checking the official Six Flags Over Georgia website or contacting their customer service for the most up-to-date information.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "400e46bbd99ed0c47b5c3e907bb9c0a3a3438675f999bb66229504883a7ae35e",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/5.pdf",
+      "page_num": 8,
+      "origin_doc": "5.pdf",
+      "slot": "clean",
+      "page_id": "clean:5.pdf:8",
+      "document_id": "dab2b8a5ef14",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/5.pdf",
+      "page_num": 8,
+      "origin_doc": "5.pdf",
+      "slot": "added",
+      "page_id": "added:5.pdf:8",
+      "document_id": "842efae18c76",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The left vertical axis in the upper panel (a) of Figure 4.1 is labeled with \"Test set MSE.\" This is evident from the labeling in the figure, where the left axis represents the test set mean squared error (MSE) as the metric used to evaluate the models. The right vertical axis is labeled with \"Hyperparameter Objective,\" indicating the metric used for the optimization process. The graph compares the test set MSE against the hyperparameter objective for different numbers of predictors selected using Eq. 1.\n\nFinal answer: Test set MSE.",
+  "case_fingerprint": "fb8512d3dcf4e3e862078f7d6a4a728c5d16d0b2822cfaf072fcd04e6db8fa71",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

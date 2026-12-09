@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "c5139fd896a8151c4c360de436bafc555c6a46416a8bf0a79c304e10167ab668",
+  "status": "completed",
+  "prediction": "The evidence provided in the sources indicates that Table 6 in the paper \"Seq2Sick: Evaluating the Robustness of Sequence-to-Sequence Models with Adversarial Examples\" shows the perplexity scores for different adversarial example methods. According to the table, the perplexity score for the 2-keyword adversarial examples on the DUC2003 dataset is 352.12.\n\nFinal answer: 352.12.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

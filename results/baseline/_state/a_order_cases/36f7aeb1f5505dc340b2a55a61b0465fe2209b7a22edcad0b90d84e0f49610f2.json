@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "36f7aeb1f5505dc340b2a55a61b0465fe2209b7a22edcad0b90d84e0f49610f2",
+  "status": "completed",
+  "prediction": "The label linked to the Activities column says \"Relates to Mission.\"",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

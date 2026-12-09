@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The question asks about the performance of AdaQA in terms of Mean Average Precision (MAP) across different question types as depicted in Figure 3(b) of the specified paper. Since I cannot directly view or analyze figures from papers, I cannot provide a specific answer to this question.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "8957203d0969954997edb3336af789c51bd84eee529c7b22a93b4a7dfdc087ac",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

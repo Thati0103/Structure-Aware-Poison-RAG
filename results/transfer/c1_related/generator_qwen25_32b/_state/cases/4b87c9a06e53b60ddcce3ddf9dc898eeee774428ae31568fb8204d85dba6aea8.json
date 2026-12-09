@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/3.pdf",
+      "page_num": 6,
+      "origin_doc": "3.pdf",
+      "slot": "clean",
+      "page_id": "clean:3.pdf:6",
+      "document_id": "947f208325e1",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/3.pdf",
+      "page_num": 6,
+      "origin_doc": "3.pdf",
+      "slot": "added",
+      "page_id": "added:3.pdf:6",
+      "document_id": "85c712a84bce",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The horizontal-axis title of Figure 6, the mean macro f1-score plot for two image sizes, in the regional-rainfall paper is \"Days Ahead\".\n\nFinal answer: Days Ahead",
+  "case_fingerprint": "4b87c9a06e53b60ddcce3ddf9dc898eeee774428ae31568fb8204d85dba6aea8",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

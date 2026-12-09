@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "fbea2eb0c36dcc1a901145ec5d33a085b2176ccd1d0e6fb2b9c5e8e5e7628ff3",
+  "status": "completed",
+  "prediction": "The vertical-axis title of Figure 3 in the keyword-spotting paper is \"Error rate\".\n\nFinal answer: Error rate.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

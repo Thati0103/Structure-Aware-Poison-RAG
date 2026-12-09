@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f4bb0c551cf6db470657124fed3de6ba233ccc39b5cc2f7c66a6842adac04739",
+  "status": "completed",
+  "prediction": "To determine the Cohen's Kappa value for \"Developmental Delay\" for the ETM & JTW annotator pair, we need to look at Table 4 in the provided documents.\n\n1. **Identify the relevant table**: Table 4 is titled \"Tabulated Cohen’s Kappa values for each on the two annotator pairs: the first pair is ETM & JTW, and the second pair is JF & JW.\"\n\n2. **Locate the row for \"Developmental Delay\"**:\n   - In Table 4, the row for \"Developmental Delay\" is present.\n\n3. **Find the column for ETM & JTW**:\n   - The column for ETM & JTW is the second column in Table 4.\n\n4. **Read the value at the intersection of \"Developmental Delay\" and ETM & JTW**:\n   - The value at this intersection is 1.000.\n\nFinal answer: 1.000.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

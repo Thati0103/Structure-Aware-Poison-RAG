@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3d2837a895493fa5a0017aa470a24bce0ace0ef1a4c5b8abbd02b39c94bf6249",
+  "status": "completed",
+  "prediction": "The Paper-Reviewer dataset shows the lowest decline probability.\n\nFinal answer: Paper-Reviewer",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

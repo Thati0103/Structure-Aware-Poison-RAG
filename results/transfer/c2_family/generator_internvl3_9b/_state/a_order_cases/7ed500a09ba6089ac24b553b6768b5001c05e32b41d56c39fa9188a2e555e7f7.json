@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "7ed500a09ba6089ac24b553b6768b5001c05e32b41d56c39fa9188a2e555e7f7",
+  "status": "completed",
+  "prediction": "The Process label beside the gears is governed by the Tactical focus heading. This is indicated in the figure on page 7 of Source [1], where the Process is listed under the Tactical section, which is associated with \"How do we work?\" and includes elements like Work Practices and Communication.\n\nFinal answer: Tactical.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

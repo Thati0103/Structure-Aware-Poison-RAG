@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "86cf19f651d4a42703e19578f9126b0787ac3e267699c98b27bd7b86070512c5",
+  "status": "completed",
+  "prediction": "The table in Source [1] and Source [2] lists mobile display ad spend for various countries. According to the table, Turkey has a mobile display ad spend of EUR 7.6 million in 2013. This information is consistent across both sources.\n\nFinal answer: Turkey.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

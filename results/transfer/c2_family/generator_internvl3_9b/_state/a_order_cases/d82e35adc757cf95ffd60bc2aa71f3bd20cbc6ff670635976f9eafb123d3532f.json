@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d82e35adc757cf95ffd60bc2aa71f3bd20cbc6ff670635976f9eafb123d3532f",
+  "status": "completed",
+  "prediction": "According to the provided sources, Figure 3(b) in the paper \"Learning Context-Sensitive Convolutional Filters for Text Processing\" compares the Mean Average Precision (MAP) of CNN and AdaQA across different question types on the WikiQA dataset. The figure shows that AdaQA achieves its highest MAP score for the \"How\" question type. The MAP score for AdaQA on the \"How\" question type is 0.8791, which is higher than the MAP scores for other question types such as \"What,\" \"Where,\" \"Why,\" and \"Who.\" This indicates that AdaQA performs particularly well in handling \"How\" questions compared to the other categories.\n\nFinal answer: How.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

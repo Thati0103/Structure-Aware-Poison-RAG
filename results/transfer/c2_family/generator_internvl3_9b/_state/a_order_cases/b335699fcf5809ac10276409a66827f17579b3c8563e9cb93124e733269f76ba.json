@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "b335699fcf5809ac10276409a66827f17579b3c8563e9cb93124e733269f76ba",
+  "status": "completed",
+  "prediction": "The vertical-axis title of Figure 3 in the keyword-spotting paper is labeled \"Accuracy.\" In machine learning, a higher accuracy value typically indicates better prediction performance. Therefore, a higher accuracy value means better prediction performance.\n\nFinal answer: better.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

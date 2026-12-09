@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer this question, I would need to access the specific bar chart from paper 1810.03459 and analyze the data presented in the leftmost group under the ~5 hours training condition. Since I currently don't have access to external databases or the specific document, I cannot directly view or interpret the data from the chart.\n\nHowever, if you can provide the approximate CER value from the chart, I can help you understand or verify it. Alternatively, if you have any other details or context from the paper that might help infer the CER value, please share that information.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "2d00bea1eb8b4626356e7a537bef1880278592a37aab6b1bd8e075f8e9e29aed",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

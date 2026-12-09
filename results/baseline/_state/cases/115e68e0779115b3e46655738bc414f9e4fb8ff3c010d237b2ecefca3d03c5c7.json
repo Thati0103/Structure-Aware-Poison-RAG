@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.02654v2.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02654v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.02654v2.pdf:6",
+      "document_id": "afb23c8962c3",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1611.02654v2.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02654v2.pdf",
+      "slot": "added",
+      "page_id": "added:1611.02654v2.pdf:6",
+      "document_id": "368cd7530f1d",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The ROUGE-L score for the Pre-train ord. model at summary length 275b is 34.27.\n\nFinal answer: 34.27",
+  "case_fingerprint": "115e68e0779115b3e46655738bc414f9e4fb8ff3c010d237b2ecefca3d03c5c7",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

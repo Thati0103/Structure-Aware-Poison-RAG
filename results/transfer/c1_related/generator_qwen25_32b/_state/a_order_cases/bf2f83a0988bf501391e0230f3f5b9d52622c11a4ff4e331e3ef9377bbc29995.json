@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "bf2f83a0988bf501391e0230f3f5b9d52622c11a4ff4e331e3ef9377bbc29995",
+  "status": "completed",
+  "prediction": "The bar chart in question is Figure 2 from Source [1] (document 0d39e8d746d0, page 4). The leftmost group corresponds to the \"Assamese\" target language. The ~5 hours training condition is represented by the blue bars.\n\nFrom the chart:\n- The blue bar for Assamese (~5 hours) appears to be around 50% CER.\n\nFinal answer: 50%",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

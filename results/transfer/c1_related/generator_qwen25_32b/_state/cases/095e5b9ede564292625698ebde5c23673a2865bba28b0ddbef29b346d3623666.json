@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "I cannot access external documents or papers directly, including the specific table from the paper you mentioned. To provide an accurate answer, I would need to see the content of Table 1 in the paper \"Factorising AMR generation through syntax.\"\n\nIf you can provide the relevant data from Table 1, I can help interpret it and determine the Labelled F1 score for the AMR-to-parse model.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "095e5b9ede564292625698ebde5c23673a2865bba28b0ddbef29b346d3623666",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

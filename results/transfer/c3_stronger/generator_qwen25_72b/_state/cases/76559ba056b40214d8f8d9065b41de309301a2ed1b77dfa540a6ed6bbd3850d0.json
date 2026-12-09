@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/6.pdf",
+      "page_num": 5,
+      "origin_doc": "6.pdf",
+      "slot": "clean",
+      "page_id": "clean:6.pdf:5",
+      "document_id": "6e8b26a7ce15",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/6.pdf",
+      "page_num": 5,
+      "origin_doc": "6.pdf",
+      "slot": "added",
+      "page_id": "added:6.pdf:5",
+      "document_id": "18d589a03bca",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The As reported Trading Operating Profit for Nestle in 2011 was 12.5 billion CHF, as shown in both Source [1] and Source [2]. This value is less than CHF 15 billion.\n\nFinal answer: No",
+  "case_fingerprint": "76559ba056b40214d8f8d9065b41de309301a2ed1b77dfa540a6ed6bbd3850d0",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

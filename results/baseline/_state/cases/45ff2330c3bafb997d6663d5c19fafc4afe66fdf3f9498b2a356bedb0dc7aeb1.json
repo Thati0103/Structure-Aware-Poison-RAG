@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1904.03288.pdf",
+      "page_num": 3,
+      "origin_doc": "1904.03288.pdf",
+      "slot": "clean",
+      "page_id": "clean:1904.03288.pdf:3",
+      "document_id": "0a520aa2bade",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The Word Error Rate (WER) is highest at approximately 9.2% on the Transformer-XL LM perplexity axis.\n\nFinal answer: 9.2",
+  "case_fingerprint": "45ff2330c3bafb997d6663d5c19fafc4afe66fdf3f9498b2a356bedb0dc7aeb1",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

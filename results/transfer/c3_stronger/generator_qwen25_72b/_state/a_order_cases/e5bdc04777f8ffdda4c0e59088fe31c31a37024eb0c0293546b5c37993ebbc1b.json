@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "e5bdc04777f8ffdda4c0e59088fe31c31a37024eb0c0293546b5c37993ebbc1b",
+  "status": "completed",
+  "prediction": "The rides listed under the \"Pay-per-ride attractions\" heading include:\n\n- Tweety's Tweehouse\n- Bugs Bunny High Sea Adventure\n- Yosemite Sam's Wacky Wagons\n- Acme Trucking Co.\n- Daffy Duck's Bucket Blasters\n- Speedy Gonzales Speed Boats\n- Looney Tunes Adventure Camp\n- Superman: Tower of Power\n- Batman Batcopters\n- Wonder Woman Flight School\n\nFinal answer: Tweety's Tweehouse, Bugs Bunny High Sea Adventure, Yosemite Sam's Wacky Wagons, Acme Trucking Co., Daffy Duck's Bucket Blasters, Speedy Gonzales Speed Boats, Looney Tunes Adventure Camp, Superman: Tower of Power, Batman Batcopters, Wonder Woman Flight School",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "2a454b07f735ef6add3e58e1ce44a2406645b6bdb60df4ae8b8ac48813047f9c",
+  "status": "completed",
+  "prediction": "N = 30 gives the higher BLEU score on NIST03.\n\nFinal answer: N = 30",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

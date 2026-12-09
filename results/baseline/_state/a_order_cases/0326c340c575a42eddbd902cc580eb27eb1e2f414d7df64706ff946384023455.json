@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "0326c340c575a42eddbd902cc580eb27eb1e2f414d7df64706ff946384023455",
+  "status": "completed",
+  "prediction": "UWB + IMU (Kalman)",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

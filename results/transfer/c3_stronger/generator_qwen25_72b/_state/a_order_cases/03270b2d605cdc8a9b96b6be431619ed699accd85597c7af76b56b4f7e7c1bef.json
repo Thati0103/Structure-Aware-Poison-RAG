@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "03270b2d605cdc8a9b96b6be431619ed699accd85597c7af76b56b4f7e7c1bef",
+  "status": "completed",
+  "prediction": "The Oklahoma City Dodgers and Tulsa Drillers are listed under the sport of Baseball. This can be seen in the \"Baseball\" section of the table where both teams are mentioned along with their respective leagues and venues [3].\n\nFinal answer: Baseball",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

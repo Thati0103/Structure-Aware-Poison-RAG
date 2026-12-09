@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1804.07707v2.pdf",
+      "page_num": 4,
+      "origin_doc": "1804.07707v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1804.07707v2.pdf:4",
+      "document_id": "76670d78daa8",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to the information provided in the source [1], Table 1 lists the parsing scores for different models on the LDC2017T10 dev set. The Unlabelled F1 score for the Unconditional model is 38.5. \n\nFinal answer: 38.5.",
+  "case_fingerprint": "1d531e4f3481725dacbd4282373b8c776bdb0d8130e0c21d4424249794f8136f",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

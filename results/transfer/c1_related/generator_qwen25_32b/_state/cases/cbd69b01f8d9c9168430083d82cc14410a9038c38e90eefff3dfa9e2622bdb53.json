@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/7.pdf",
+      "page_num": 7,
+      "origin_doc": "7.pdf",
+      "slot": "clean",
+      "page_id": "clean:7.pdf:7",
+      "document_id": "a35deba54010",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The GLOBAL REACH slide in the Alcatel-Lucent overview shows that approximately 36% of 2010 revenues is attributed to North America.\n\nFinal answer: 36%",
+  "case_fingerprint": "cbd69b01f8d9c9168430083d82cc14410a9038c38e90eefff3dfa9e2622bdb53",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer the question about the horizontal-axis title of Figure 6 in the regional-rainfall paper, I would need to refer to the specific document or source material that contains the figure. Since I don't have access to external documents or databases, I cannot directly retrieve the information from the regional-rainfall paper.\n\nHowever, if you can provide the title of the paper or any additional context, I might be able to help you find the information through other means. Alternatively, if you have access to the paper, you can check the figure directly for the horizontal-axis title.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "2d40cf062e576c357f62c2356ccdcf718ac91e1aa51f744ba7222d2813627f19",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

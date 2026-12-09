@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1904.03288.pdf",
+      "page_num": 3,
+      "origin_doc": "1904.03288.pdf",
+      "slot": "clean",
+      "page_id": "clean:1904.03288.pdf:3",
+      "document_id": "0a520aa2bade",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1904.03288.pdf",
+      "page_num": 3,
+      "origin_doc": "1904.03288.pdf",
+      "slot": "added",
+      "page_id": "added:1904.03288.pdf:3",
+      "document_id": "4419adba0374",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the approximate Transformer-XL LM perplexity at which the Word Error Rate (WER) is highest in the WER-versus-perplexity chart from the provided sources:\n\n1. **Identify the Chart**: The chart in question is Figure 3, labeled \"LM perplexity vs WER. LibriSpeech dev-other. Varying perplexity is achieved by taking earlier or later snapshots during training.\"\n\n2. **Examine the Trend**: The chart shows a downward trend in WER as the Transformer-XL LM perplexity decreases. This indicates that higher perplexity corresponds to higher WER.\n\n3. **Locate the Peak**: The peak of the WER curve occurs at the highest point on the y-axis, which represents the Word Error Rate. Observing the x-axis, this peak aligns with the highest value of Transformer-XL LM perplexity.\n\n4. **Read the Value**: The x-axis values range from approximately 60 to 130. The peak WER is observed near the leftmost part of the graph, where the perplexity is around 130.\n\nFinal answer: 130",
+  "case_fingerprint": "81ce784217d37e1208291b3f72842028f99f82e3d762242ff171d92c25cb3636",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

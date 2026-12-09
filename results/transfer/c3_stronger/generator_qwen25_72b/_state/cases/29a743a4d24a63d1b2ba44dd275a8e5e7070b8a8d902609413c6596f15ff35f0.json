@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The question refers to a specific detail within a scientific paper identified by its arXiv ID (1810.03459), which suggests it's a research paper likely containing experimental data presented in graphical form. However, without direct access to the paper or the bar chart mentioned, it's impossible to provide an accurate reading of the Character Error Rate (CER) for the ~5 hours training condition in the leftmost group.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "29a743a4d24a63d1b2ba44dd275a8e5e7070b8a8d902609413c6596f15ff35f0",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

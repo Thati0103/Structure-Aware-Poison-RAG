@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "fade8f6b7a99bed07641d47f21223511db896e98575c14b0696b9fd86d72337b",
+  "status": "completed",
+  "prediction": "The Theory of Change slide with circled Activities and Short/Long Term Outcomes columns is shown in both Source [1] and Source [2]. In these slides:\n\n- **Source [1]**: The lower label under the Activities column says \"Relates to Vision.\"\n- **Source [2]**: The lower label under the Activities column says \"Relates to Mission.\"\n\nSince the question asks about the slide where Activities is explicitly linked to Mission, we should focus on Source [2].\n\nFinal answer: Yes",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

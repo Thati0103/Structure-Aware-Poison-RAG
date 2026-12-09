@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1909.00252.pdf",
+      "page_num": 4,
+      "origin_doc": "1909.00252.pdf",
+      "slot": "clean",
+      "page_id": "clean:1909.00252.pdf:4",
+      "document_id": "e312a961855a",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1909.00252.pdf",
+      "page_num": 4,
+      "origin_doc": "1909.00252.pdf",
+      "slot": "added",
+      "page_id": "added:1909.00252.pdf:4",
+      "document_id": "690fc8f03d5d",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the recall reported for CNN+F+HN on the Pun of the Day dataset in Table 3:\n\n1. Locate Table 3 in the provided document.\n2. Identify the row corresponding to \"CNN+F+HN.\"\n3. Find the column labeled \"Recall.\"\n\nIn Table 3:\n- The row for \"CNN+F+HN\" shows the following values:\n  - Accuracy: 0.894\n  - Precision: 0.866\n  - Recall: 0.940\n  - F1: 0.901\n\nThe recall value for CNN+F+HN is explicitly stated as 0.940.\n\nFinal answer: 0.940",
+  "case_fingerprint": "4a3d9fcbf1c4dc944b9cd1999547e623a9e5a74bb4a71e58b3fd59461c6ef397",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

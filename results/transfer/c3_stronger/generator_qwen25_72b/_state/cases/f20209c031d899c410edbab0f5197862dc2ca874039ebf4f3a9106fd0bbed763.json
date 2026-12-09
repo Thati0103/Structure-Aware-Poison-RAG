@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "Without access to the specific \"indoor-localization paper\" and its Figure 5, I cannot determine which tracking method is named next to the red trajectory in the legend.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "f20209c031d899c410edbab0f5197862dc2ca874039ebf4f3a9106fd0bbed763",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

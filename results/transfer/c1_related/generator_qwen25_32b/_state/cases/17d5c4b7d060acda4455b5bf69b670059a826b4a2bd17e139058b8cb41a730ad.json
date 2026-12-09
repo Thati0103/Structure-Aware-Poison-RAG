@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.04363v2.pdf",
+      "page_num": 2,
+      "origin_doc": "1611.04363v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.04363v2.pdf:2",
+      "document_id": "1799ea4fb59e",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the decline probability for the 'without' bar on the QA-Expert dataset in Figure 1:\n\n1. **Identify the relevant section of the graph**: The left side of the graph corresponds to the QA-Expert dataset.\n\n2. **Locate the 'without' bar**: The blue bar represents the 'without' condition.\n\n3. **Estimate the height of the 'without' bar**: The height of the blue bar appears to be just above the 0.6 mark on the y-axis.\n\n4. **Interpret the value**: Since the y-axis is labeled \"Decline Probability\" and the scale ranges from 0.4 to 0.7, the height of the blue bar suggests a decline probability slightly above 0.6.\n\nGiven these observations, the decline probability for the 'without' bar on the QA-Expert dataset is approximately 0.62.\n\nFinal answer: 0.62",
+  "case_fingerprint": "17d5c4b7d060acda4455b5bf69b670059a826b4a2bd17e139058b8cb41a730ad",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

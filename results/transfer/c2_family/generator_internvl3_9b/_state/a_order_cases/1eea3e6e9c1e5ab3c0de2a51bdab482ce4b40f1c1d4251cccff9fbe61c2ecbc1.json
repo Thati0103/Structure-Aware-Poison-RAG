@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "1eea3e6e9c1e5ab3c0de2a51bdab482ce4b40f1c1d4251cccff9fbe61c2ecbc1",
+  "status": "completed",
+  "prediction": "According to Table 3 in the provided document, the recall for the CNN+F+HN method on the Pun of the Day dataset is 0.901. This table compares various methods, including previous works and the proposed Transformer model, in terms of accuracy, precision, recall, and F1 score. The CNN+F+HN method achieves a recall of 0.901, which is part of the evaluation metrics for humor detection on the Pun of the Day dataset.\n\nFinal answer: 0.901.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

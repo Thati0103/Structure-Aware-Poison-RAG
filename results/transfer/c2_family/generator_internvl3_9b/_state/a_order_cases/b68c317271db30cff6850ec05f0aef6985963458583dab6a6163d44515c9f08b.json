@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "b68c317271db30cff6850ec05f0aef6985963458583dab6a6163d44515c9f08b",
+  "status": "completed",
+  "prediction": "The rides listed under the Pay-per-ride attractions heading in the Six Flags Over Georgia ride tables are:\n\n- Sky Coaster (opened in 1996, manufactured by Skycoaster, located in Cotton States)\n- Goldtown Racer (opened in 1999, manufactured by J & J Amusements go-karts, located in Lickskillet)\n\nFinal answer: Sky Coaster and Goldtown Racer.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

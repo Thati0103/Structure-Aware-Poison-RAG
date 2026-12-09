@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "0f543113cb2ab53766fa3a830ad3b299bcd0314f595a7e33a1bfa8da3d664fd9",
+  "status": "completed",
+  "prediction": "The horizontal-axis title of Figure 6 is \"Days Ahead\".",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

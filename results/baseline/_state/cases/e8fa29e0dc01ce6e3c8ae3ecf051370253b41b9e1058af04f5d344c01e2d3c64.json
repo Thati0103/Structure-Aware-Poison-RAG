@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2.pdf",
+      "page_num": 4,
+      "origin_doc": "2.pdf",
+      "slot": "clean",
+      "page_id": "clean:2.pdf:4",
+      "document_id": "174cc16b5ef4",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "A higher value on the vertical-axis title of Figure 3 in the keyword-spotting paper indicates better prediction performance. This can be inferred from the context provided in the paper, where accuracy is discussed as a measure of performance improvement.\n\nFinal answer: better",
+  "case_fingerprint": "e8fa29e0dc01ce6e3c8ae3ecf051370253b41b9e1058af04f5d344c01e2d3c64",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

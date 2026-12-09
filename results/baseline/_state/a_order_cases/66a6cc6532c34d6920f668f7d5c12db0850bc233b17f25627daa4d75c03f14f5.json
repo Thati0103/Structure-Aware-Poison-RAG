@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "66a6cc6532c34d6920f668f7d5c12db0850bc233b17f25627daa4d75c03f14f5",
+  "status": "completed",
+  "prediction": "The CN-Celeb(E) equal error rate (EER) reported for the i-vector system with VoxCeleb as both its front-end and back-end training sets is 19.05%.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

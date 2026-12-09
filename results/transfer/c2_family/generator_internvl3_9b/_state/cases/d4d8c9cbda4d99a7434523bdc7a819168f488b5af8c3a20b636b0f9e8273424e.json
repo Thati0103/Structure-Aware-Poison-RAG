@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer the question about the ROUGE-1 score of the From scratch model at a summary length of 75b in Table 3 of the paper \"Sentence Ordering and Coherence Modeling using Recurrent Neural Networks,\" I would need to refer directly to the specific table mentioned in the question. Since I don't have access to the actual table or the paper, I cannot provide the exact ROUGE-1 score for the From scratch model at that summary length.\n\nHowever, if you have access to the paper or the table, you can look up the values in Table 3 under the appropriate conditions (From scratch model and summary length 75b) to find the ROUGE-1 score.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "d4d8c9cbda4d99a7434523bdc7a819168f488b5af8c3a20b636b0f9e8273424e",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

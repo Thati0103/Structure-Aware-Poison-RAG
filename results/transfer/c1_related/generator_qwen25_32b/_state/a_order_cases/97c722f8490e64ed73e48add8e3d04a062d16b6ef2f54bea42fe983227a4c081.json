@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "97c722f8490e64ed73e48add8e3d04a062d16b6ef2f54bea42fe983227a4c081",
+  "status": "completed",
+  "prediction": "To find the Labelled F1 score for the AMR-to-parse model in Table 1 of the paper \"Factorising AMR generation through syntax,\" let's follow these steps:\n\n1. **Locate Table 1**: Table 1 is titled \"Parsing scores on LDC2017T10 dev set.\"\n\n2. **Identify the Models**: The table lists three models:\n   - Text-to-parse\n   - AMR-to-parse\n   - Unconditional\n\n3. **Find the AMR-to-parse Row**: Look for the row corresponding to the AMR-to-parse model.\n\n4. **Locate the Labelled F1 Column**: The second column in the table is labeled \"Labelled F1.\"\n\n5. **Read the Value**: In the row for AMR-to-parse, the value in the \"Labelled F1\" column is 60.4.\n\nFinal answer: 60.4",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "53fbf4fe4f4798160b8eb5cf9dbfb92eeb93d43c645e5f2b5ba7e404ef715ef5",
+  "status": "completed",
+  "prediction": "No, the As reported Trading Operating Profit is 18.5 bn, which is less than CHF 15 billion.\n\nFinal answer: No",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

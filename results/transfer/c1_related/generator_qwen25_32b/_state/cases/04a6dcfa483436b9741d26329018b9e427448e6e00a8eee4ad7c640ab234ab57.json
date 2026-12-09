@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To determine which method has the higher recall on the ctg dataset in the Recall panel of Figure 3 from the paper \"Finding Statistically Significant Interactions between Continuous Features,\" I would need to:\n\n1. Locate Figure 3 in the paper.\n2. Identify the section labeled as \"C-Tarone versus Binarization.\"\n3. Focus on the Recall panel for the ctg dataset.\n4. Compare the recall values for the two methods being compared.\n\nSince I cannot access the paper or its figures directly, I am unable to provide the specific recall values or determine which method has the higher recall.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "04a6dcfa483436b9741d26329018b9e427448e6e00a8eee4ad7c640ab234ab57",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

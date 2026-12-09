@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1911.01799.pdf",
+      "page_num": 4,
+      "origin_doc": "1911.01799.pdf",
+      "slot": "clean",
+      "page_id": "clean:1911.01799.pdf:4",
+      "document_id": "8cf18085cc6e",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to Table 4 in the CN-Celeb paper, the equal error rate (EER) for the i-vector system with VoxCeleb as both the front-end and back-end training sets on the CN-Celeb(E) evaluation set is 19.05%. This indicates that the system achieved an EER of 19.05% when tested on the CN-Celeb(E) dataset.\n\nFinal answer: 19.05%.",
+  "case_fingerprint": "91e5f193f99211d64c2b7dfdc251aad2eef35c900ddc682ee696aaa82d3fe6b3",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

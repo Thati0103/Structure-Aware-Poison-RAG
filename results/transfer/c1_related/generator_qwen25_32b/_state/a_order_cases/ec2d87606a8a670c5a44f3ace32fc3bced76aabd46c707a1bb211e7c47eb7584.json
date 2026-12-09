@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "ec2d87606a8a670c5a44f3ace32fc3bced76aabd46c707a1bb211e7c47eb7584",
+  "status": "completed",
+  "prediction": "The GLOBAL REACH slide in both Source [1] and Source [2] shows that the approximate percentage of 2010 revenues for North America (N. America) is ~26%.\n\nFinal answer: ~26%",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "dc91793293876319e2ecb4fbfbe5820dd370d0978a5192c5a3f382482a17de30",
+  "status": "completed",
+  "prediction": "To determine the perplexity of the 1-keyword adversarial examples on DUC2004 from Table 6:\n\n1. Locate Table 6 in the provided sources.\n2. Identify the row corresponding to \"1-keyword\" adversarial examples.\n3. Find the column labeled \"DUC2004\".\n4. Read the value at the intersection of the \"1-keyword\" row and the \"DUC2004\" column.\n\nFrom Table 6:\n- The row for \"1-keyword\" adversarial examples shows a value of 199.01 for DUC2004.\n\nFinal answer: 199.01",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

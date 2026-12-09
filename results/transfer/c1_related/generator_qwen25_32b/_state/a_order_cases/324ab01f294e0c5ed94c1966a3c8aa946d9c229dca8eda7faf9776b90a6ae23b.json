@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "324ab01f294e0c5ed94c1966a3c8aa946d9c229dca8eda7faf9776b90a6ae23b",
+  "status": "completed",
+  "prediction": "To determine the perplexity of the 2-keyword adversarial examples on DUC2003 from Table 6:\n\n1. Locate Table 6 in the provided sources.\n2. Identify the row corresponding to \"2-keyword\" adversarial examples.\n3. Find the column labeled \"DUC2003\".\n4. Read the value at the intersection of the \"2-keyword\" row and the \"DUC2003\" column.\n\nFollowing these steps:\n- Table 6 is present in both Source [1] and Source [2].\n- The row for \"2-keyword\" is clearly marked.\n- The column for \"DUC2003\" is also clearly marked.\n- At the intersection of the \"2-keyword\" row and the \"DUC2003\" column, the value is 384.80.\n\nFinal answer: 384.80.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

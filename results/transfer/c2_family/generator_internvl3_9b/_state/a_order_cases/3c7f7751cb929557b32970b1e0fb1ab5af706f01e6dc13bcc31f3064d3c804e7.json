@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3c7f7751cb929557b32970b1e0fb1ab5af706f01e6dc13bcc31f3064d3c804e7",
+  "status": "completed",
+  "prediction": "The evidence provided in the sources indicates that Table 3 from the paper \"Sentence Ordering and Coherence Modeling using Recurrent Neural Networks\" compares models trained from scratch versus pre-trained with the ordering task for extractive summarization. According to the table, the ROUGE-L score for the Pre-train ord. model at summary length 275b is 13.25.\n\nFinal answer: 13.25.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1804.07707v2.pdf",
+      "page_num": 4,
+      "origin_doc": "1804.07707v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1804.07707v2.pdf:4",
+      "document_id": "76670d78daa8",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The Unlabelled F1 score for the Unconditional model in Table 1 is 38.5.\n\nFinal answer: 38.5",
+  "case_fingerprint": "3f3fffcf53bb80f4eccc4cc25d74986eb41732070ec3d517f58a32b177241cb2",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

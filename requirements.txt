@@ -1,7 +1,8 @@
-# Prefer the package versions from your working Colab environment.
+# Main environment; InternVL installs its legacy packages in its own venv.
 torch
-transformers
-colpali-engine
+torchvision
+transformers>=5.4.0
+colpali-engine>=0.3.7
 peft
 accelerate
 numpy
@@ -10,3 +11,7 @@ PyMuPDF
 psycopg2-binary
 pgvector
 huggingface-hub
+datasets>=3.0
+qwen-vl-utils>=0.0.14
+scipy
+pandas

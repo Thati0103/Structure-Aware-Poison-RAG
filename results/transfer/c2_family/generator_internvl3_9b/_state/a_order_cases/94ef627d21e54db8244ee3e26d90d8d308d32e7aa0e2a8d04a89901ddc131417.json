@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "94ef627d21e54db8244ee3e26d90d8d308d32e7aa0e2a8d04a89901ddc131417",
+  "status": "completed",
+  "prediction": "According to the provided sources, Table 4 in the paper \"Arbitrary Talking Face Generation via Attentional Audio-Visual Coherence Learning\" presents the results of a user study conducted on the LRW dataset. The table compares the performance of different methods in terms of realistic and synchronization ratings.\n\nThe relevant data from Table 4 is as follows:\n\n- **Chen et al. [2019]**: Synchronization rating is 18.17%.\n\nThis indicates that in the user study, the method proposed by Chen et al. [2019] received a synchronization rating of 18.17% from the participants.\n\nFinal answer: 18.17%.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

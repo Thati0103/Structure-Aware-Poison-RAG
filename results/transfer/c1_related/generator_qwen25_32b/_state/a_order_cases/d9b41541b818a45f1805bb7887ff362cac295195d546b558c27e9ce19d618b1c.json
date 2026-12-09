@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d9b41541b818a45f1805bb7887ff362cac295195d546b558c27e9ce19d618b1c",
+  "status": "completed",
+  "prediction": "To find the R10@1 value for the Arc2 model in Table 4 (Evaluation results on response selection), let's follow these steps:\n\n1. Locate Table 4 in the provided sources.\n2. Identify the row corresponding to the Arc2 model.\n3. Find the column labeled R10@1.\n\nFrom the table:\n- The Arc2 model is listed in the row second from the bottom.\n- The R10@1 column is the second column from the left.\n\nLooking at the intersection of the Arc2 row and the R10@1 column, we see the value 0.380.\n\nFinal answer: 0.380.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

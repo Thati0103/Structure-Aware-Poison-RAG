@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "72e9301d40d4bea370f93ac0932ff11632c688775e4d192209e90548e9527df1",
+  "status": "completed",
+  "prediction": "The Czech Republic has the largest mobile display ad spend according to the IAB Europe AdEx Benchmark 2013 data presented in the IAA School Mobile Awareness session. This can be seen in Source [2] where the Czech Republic is listed at the top of the table with a mobile display ad spend of 7.6 million euros.\n\nFinal answer: Czech Republic",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

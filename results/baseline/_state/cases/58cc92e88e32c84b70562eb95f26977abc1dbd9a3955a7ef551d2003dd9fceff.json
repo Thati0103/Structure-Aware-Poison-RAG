@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer this question, we need to refer to the specific bar chart associated with paper 1810.03459. However, as I don't have direct access to the paper or the chart, I cannot provide an accurate value for the CER (likely referring to a performance metric) of the ~5 hours training condition in the leftmost group.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "58cc92e88e32c84b70562eb95f26977abc1dbd9a3955a7ef551d2003dd9fceff",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3b36fb21e7a55da0fcbd546c162c747f9fdf3b7b80aae692605cb91ba555ed63",
+  "status": "completed",
+  "prediction": "The red-trajectory legend in Figure 5 of the indoor-localization paper refers to the proposed data fusion algorithm that combines UWB and IMU (inertial measurement unit) data. Therefore, there are two sensor modalities named: UWB and IMU.\n\nFinal answer: two.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

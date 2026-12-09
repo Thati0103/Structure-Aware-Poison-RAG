@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/7.pdf",
+      "page_num": 7,
+      "origin_doc": "7.pdf",
+      "slot": "clean",
+      "page_id": "clean:7.pdf:7",
+      "document_id": "a35deba54010",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/7.pdf",
+      "page_num": 7,
+      "origin_doc": "7.pdf",
+      "slot": "added",
+      "page_id": "added:7.pdf:7",
+      "document_id": "efcf388c3867",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The image shows a bar labeled \"N. America\" with a percentage value of approximately 36%. This value is clearly greater than 33%.\n\nFinal answer: Yes",
+  "case_fingerprint": "43aaed7780fd62dbc58642e5bc2abcb0ba9d1e4d2c3cd42ba766ff2849582f05",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

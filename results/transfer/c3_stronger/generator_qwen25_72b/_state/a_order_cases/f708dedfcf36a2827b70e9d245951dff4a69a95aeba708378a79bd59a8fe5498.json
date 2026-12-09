@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f708dedfcf36a2827b70e9d245951dff4a69a95aeba708378a79bd59a8fe5498",
+  "status": "completed",
+  "prediction": "The upper-left plot in Figure 2 of the learning-sample paper is labeled with \\( n = 10 \\). This can be seen directly from the label under the plot in both Source [1] and Source [2].\n\nFinal answer: 10",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

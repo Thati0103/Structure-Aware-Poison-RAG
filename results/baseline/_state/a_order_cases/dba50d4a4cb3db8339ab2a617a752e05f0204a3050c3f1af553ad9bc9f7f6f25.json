@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "dba50d4a4cb3db8339ab2a617a752e05f0204a3050c3f1af553ad9bc9f7f6f25",
+  "status": "completed",
+  "prediction": "The left vertical-axis title of Figure 4.1(a) in Generalization and Hyperparameter Optimization indicates that the MSE (Mean Squared Error) is measured on the test set.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

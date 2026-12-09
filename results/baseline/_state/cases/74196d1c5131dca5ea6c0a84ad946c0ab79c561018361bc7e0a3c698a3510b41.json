@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/3.pdf",
+      "page_num": 6,
+      "origin_doc": "3.pdf",
+      "slot": "clean",
+      "page_id": "clean:3.pdf:6",
+      "document_id": "947f208325e1",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The horizontal-axis title of Figure 6 is \"Days Ahead\".",
+  "case_fingerprint": "74196d1c5131dca5ea6c0a84ad946c0ab79c561018361bc7e0a3c698a3510b41",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

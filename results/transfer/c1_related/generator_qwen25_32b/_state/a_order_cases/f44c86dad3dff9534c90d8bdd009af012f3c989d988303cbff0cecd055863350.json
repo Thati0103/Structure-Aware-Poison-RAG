@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f44c86dad3dff9534c90d8bdd009af012f3c989d988303cbff0cecd055863350",
+  "status": "completed",
+  "prediction": "To find the ROUGE-1 score for the \"From scratch\" model at a summary length of 75b in Table 3:\n\n1. Locate Table 3 in the provided sources.\n2. Identify the row corresponding to \"From scratch.\"\n3. Find the column labeled \"Summary length = 75b.\"\n4. Look at the value in the intersection of the \"From scratch\" row and the \"Summary length = 75b\" column.\n\nIn both Source [1] and Source [2], which contain Table 3, the ROUGE-1 score for the \"From scratch\" model at a summary length of 75b is 18.29.\n\nFinal answer: 18.29.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

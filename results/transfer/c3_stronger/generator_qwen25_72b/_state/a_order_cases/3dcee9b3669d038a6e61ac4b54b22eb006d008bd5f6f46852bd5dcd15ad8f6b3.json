@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "3dcee9b3669d038a6e61ac4b54b22eb006d008bd5f6f46852bd5dcd15ad8f6b3",
+  "status": "completed",
+  "prediction": "The Labelled F1 score for the Text-to-parse model in Table 1 is 85.8.\n\nFinal answer: 85.8",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

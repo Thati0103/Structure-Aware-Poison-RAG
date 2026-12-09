@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/8.pdf",
+      "page_num": 6,
+      "origin_doc": "8.pdf",
+      "slot": "clean",
+      "page_id": "clean:8.pdf:6",
+      "document_id": "ce83789cf3df",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/8.pdf",
+      "page_num": 6,
+      "origin_doc": "8.pdf",
+      "slot": "added",
+      "page_id": "added:8.pdf:6",
+      "document_id": "be769d29da44",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The country with the largest mobile display ad spend in the IAA School Mobile Awareness table sourced to IAB Europe AdEx Benchmark 2013 is Turkey, with a spend of €7.6 million.\n\nFinal answer: Turkey",
+  "case_fingerprint": "9dacb96f79e4478069ddf9198204586d7ccc375ebfa5f989a51c6485d5e7bcd5",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

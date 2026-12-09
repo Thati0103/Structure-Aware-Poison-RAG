@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "0129df60a9743c256a7a74e2e4165d70075edd70f171b83eedc8f9e2d74441bc",
+  "status": "completed",
+  "prediction": "According to Table 4 in the provided sources, the evaluation results on response selection show the following R10@1 scores:\n\n- Arc2: 0.736\n- MV-LSTM: 0.767\n\nMV-LSTM has a higher R10@1 score of 0.767 compared to Arc2's score of 0.736.\n\nFinal answer: MV-LSTM.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

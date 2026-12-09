@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "fc8fd88f8520f80f410b2ad6eb99a3dd7bafd786e4eb85ccb538ad1130b3bf6e",
+  "status": "completed",
+  "prediction": "The Theory of Change slide with circled Activities and Short/Long Term Outcomes columns shows labels at the bottom of the circles. The Activities circle is labeled \"Relates to Mission,\" while the Short/Long Term Outcomes circle is labeled \"Relates to Vision.\" Therefore, the Activities column is explicitly linked to the Mission by the lower label.\n\nFinal answer: Yes.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To answer your question accurately, I would need to see Figure 5 from the indoor-localization paper you're referring to. Since I don't have access to external content, including specific figures from papers, I can't directly identify the tracking method named next to the red trajectory in the legend.\n\nIf you can provide the title of the paper or a description of Figure 5, I might be able to help further. Alternatively, if you have access to the paper, you can check the legend in Figure 5 yourself to find the name of the tracking method associated with the red trajectory.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "9fad7c559ceb19187b2bc3bd043208702c964dc7e6791372eba76e5866d47365",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

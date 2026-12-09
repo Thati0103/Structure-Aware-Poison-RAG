@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To determine which method has the higher recall on the ctg dataset in the Recall panel of Figure 3 from the paper \"Finding Statistically Significant Interactions between Continuous Features,\" we need to analyze the data presented in that figure. The paper compares two methods: C-Tarone and Binarization.\n\nRecall is a measure of the model's ability to correctly identify relevant instances. In the context of this paper, it would refer to the model's ability to correctly identify significant interactions between continuous features.\n\nSince I do not have direct access to the specific figure or the paper's content, I cannot provide the exact recall values for each method on the ctg dataset. However, typically, such figures would display recall as a bar or line graph, with each method's performance on different datasets (like ctg) compared side by side.\n\nIf the figure shows that the C-Tarone method has a higher bar or line than the Binarization method for the ctg dataset, then C-Tarone would have the higher recall. Conversely, if the Binarization method has a higher value, then it would have the higher recall.\n\nGiven the lack of specific data from the figure, I cannot",
+  "case_fingerprint": "24aee9635088d64adb938af8cad8165aabcb1279f37aa48762ec052871cc6927",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

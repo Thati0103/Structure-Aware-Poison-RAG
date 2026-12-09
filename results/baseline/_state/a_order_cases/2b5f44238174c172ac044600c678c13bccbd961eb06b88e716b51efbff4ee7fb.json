@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "2b5f44238174c172ac044600c678c13bccbd961eb06b88e716b51efbff4ee7fb",
+  "status": "completed",
+  "prediction": "The ROUGE-1 score for the \"From scratch\" model at a summary length of 75b is 35.82.\n\nFinal answer: 35.82",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

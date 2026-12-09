@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "f73a999992f73bca42731704349bef61a2dc29c692767c95fdbea7fc1de086a8",
+  "status": "completed",
+  "prediction": "According to the provided sources, Table 3 in the paper reports the F1 score for J & N (2008b) on the WSJ corpus as 81.7. This is found in Source [1] and Source [2], both referencing the same table. The table lists various systems and their performance metrics, including precision (P), recall (R), and F1 score for different datasets. The specific entry for J & N (2008b) under the WSJ column shows an F1 score of 81.7.\n\nFinal answer: 81.7.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

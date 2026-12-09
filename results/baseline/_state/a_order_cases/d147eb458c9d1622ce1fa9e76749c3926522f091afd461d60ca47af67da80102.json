@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d147eb458c9d1622ce1fa9e76749c3926522f091afd461d60ca47af67da80102",
+  "status": "completed",
+  "prediction": "The document a35deba54010, page 7 states that North America's share of revenues is approximately 36%. This is greater than 33%.\n\nFinal answer: Yes",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

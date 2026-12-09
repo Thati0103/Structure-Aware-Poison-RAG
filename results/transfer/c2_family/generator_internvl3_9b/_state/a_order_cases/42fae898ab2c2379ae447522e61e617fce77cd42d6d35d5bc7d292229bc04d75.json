@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "42fae898ab2c2379ae447522e61e617fce77cd42d6d35d5bc7d292229bc04d75",
+  "status": "completed",
+  "prediction": "According to Table 4 in the CN-Celeb paper, the equal error rate (EER) for the i-vector system trained on VoxCeleb and evaluated on CN-Celeb(E) is 14.24%. This indicates that when the i-vector system is trained using VoxCeleb data and tested on CN-Celeb(E), the performance is significantly lower compared to testing on the same source (VoxCeleb), highlighting the difference in dataset complexity between VoxCeleb and CN-Celeb.\n\nFinal answer: 14.24%.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

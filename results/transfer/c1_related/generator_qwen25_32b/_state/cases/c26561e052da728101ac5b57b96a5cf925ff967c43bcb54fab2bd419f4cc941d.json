@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2.pdf",
+      "page_num": 4,
+      "origin_doc": "2.pdf",
+      "slot": "clean",
+      "page_id": "clean:2.pdf:4",
+      "document_id": "174cc16b5ef4",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/2.pdf",
+      "page_num": 4,
+      "origin_doc": "2.pdf",
+      "slot": "added",
+      "page_id": "added:2.pdf:4",
+      "document_id": "8b137228fece",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The vertical-axis title of Figure 3 in the keyword-spotting paper is \"Accuracy.\"\n\nFinal answer: Accuracy.",
+  "case_fingerprint": "c26561e052da728101ac5b57b96a5cf925ff967c43bcb54fab2bd419f4cc941d",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "ed4b9c1d6ab493375b8d5518bf59f8e2eda393da510c7e82be392fab3e5b5537",
+  "status": "completed",
+  "prediction": "According to Table 4 in the provided document:\n\n- Arc2 has an R10@1 value of 0.380.\n- MV-LSTM has an R10@1 value of 0.410.\n\nMV-LSTM has a higher R10@1 value than Arc2.\n\nFinal answer: MV-LSTM",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

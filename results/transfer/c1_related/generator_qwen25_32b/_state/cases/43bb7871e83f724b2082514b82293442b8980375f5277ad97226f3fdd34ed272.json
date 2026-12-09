@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/4.pdf",
+      "page_num": 3,
+      "origin_doc": "4.pdf",
+      "slot": "clean",
+      "page_id": "clean:4.pdf:3",
+      "document_id": "8b0b40df8fe0",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the learning-sample size \\( n \\) labeled in the upper-left plot of Figure 2, let's follow these steps:\n\n1. **Identify the Plot**: The upper-left plot is the first subplot in the grid of four plots shown in Figure 2.\n\n2. **Examine the Label**: Each subplot in Figure 2 has a label at the bottom indicating the value of \\( n \\).\n\n3. **Read the Label**: The label directly below the upper-left plot states \\( n = 1 \\).\n\nThus, the learning-sample size \\( n \\) for the upper-left plot is explicitly labeled as \\( n = 1 \\).\n\nFinal answer: \\( n = 1 \\).",
+  "case_fingerprint": "43bb7871e83f724b2082514b82293442b8980375f5277ad97226f3fdd34ed272",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

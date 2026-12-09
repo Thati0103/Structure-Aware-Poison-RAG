@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "fdf0a8250405698a7d20ed5f6f86d6d990b81606e990f87659ac5bed92e05602",
+  "status": "completed",
+  "prediction": "The table in Source [1] and Source [2] lists the mobile display ad spend for various countries. According to the table, the Czech Republic has a mobile display ad spend of EUR 7.6 million in 2013. This information is consistent across both sources.\n\nFinal answer: Czech Republic.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

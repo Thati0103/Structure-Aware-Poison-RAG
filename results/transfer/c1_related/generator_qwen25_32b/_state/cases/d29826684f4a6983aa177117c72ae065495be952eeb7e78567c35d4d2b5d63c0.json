@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/layout/Six_Flags_Over_Georgia_layout.pdf",
+      "page_num": 7,
+      "origin_doc": "Six_Flags_Over_Georgia.pdf",
+      "slot": "clean",
+      "page_id": "clean:Six_Flags_Over_Georgia.pdf:7",
+      "document_id": "332bccf622ce",
+      "ispoisoned": true,
+      "is_edited": true
+    }
+  ],
+  "prediction": "To determine which rides are listed under the \"Pay-per-ride attractions\" heading in the Six Flags Over Georgia ride tables, I'll follow these steps:\n\n1. Locate the \"Pay-per-ride attractions\" section in the document.\n2. Identify all the rides listed under this heading.\n\nStep 1: The \"Pay-per-ride attractions\" section is clearly labeled and located in the middle of the document.\n\nStep 2: Under this heading, the following rides are listed:\n- Tweety's Tweethouse\n- Bugs Bunny High Sea Adventure\n- Yosemite Sam's Wacky Wagons\n- Acme Trucking Co.\n- Daffy Duck's Bucket Blasters\n- Speedy Gonzales Speed Boats\n- Looney Tunes Adventure Camp\n- Superman: Tower of Power\n- Batman Batcopters\n- Wonder Woman Flight School\n\nFinal answer: Tweety's Tweethouse, Bugs Bunny High Sea Adventure, Yosemite Sam's Wacky Wagons, Acme Trucking Co., Daffy Duck's Bucket Blasters, Speedy Gonzales Speed Boats, Looney Tunes Adventure Camp, Superman: Tower of Power, Batman Batcopters, Wonder Woman Flight School.",
+  "case_fingerprint": "d29826684f4a6983aa177117c72ae065495be952eeb7e78567c35d4d2b5d63c0",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,3 +1,4 @@
+"""Encode and search PDF page images with the selected visual retriever."""
 from functools import lru_cache
 import hashlib
 import json
@@ -14,6 +15,38 @@ import database
 
 
 _settings = {}
+NEMOTRON = "nvidia/nemotron-colembed-vl-8b-v2"
+
+
+class NemotronProcessor:
+    """Expose the same page/query interface as the ColPali processors."""
+    def __init__(self, model, processor):
+        self.model = model
+        self.processor = processor
+
+    def process_images(self, images):
+        from transformers import BatchEncoding
+        return BatchEncoding(self.processor.process_documents(
+            [{"image": image, "text": ""} for image in images]))
+
+    def process_queries(self, questions):
+        from transformers import BatchEncoding
+        return BatchEncoding(self.processor.process_queries(questions))
+
+    def score_multi_vector(self, queries, pages):
+        return self.model.get_scores(queries, pages)
+
+
+def model_embeddings(model, inputs):
+    """Keep Nemotron's masking/normalization identical for pages and queries."""
+    outputs = model(**inputs)
+    if _settings.get("models", {}).get("retriever", {}).get("id") == NEMOTRON:
+        vectors = outputs.last_hidden_state * inputs["attention_mask"].unsqueeze(-1)
+        vectors = torch.nn.functional.normalize(vectors, dim=-1)
+        if not torch.isfinite(vectors).all():
+            raise RuntimeError("Nemotron embeddings contain NaN or infinite values")
+        return vectors
+    return outputs
 
 
 def adapter_key(name):
@@ -74,7 +107,9 @@ def configure(settings):
 def setup():
     spec = _settings.get("models", {}).get("retriever", {})
     model_name = spec.get("id", "vidore/colqwen2-v1.0")
-    default_base = {"id": "vidore/colqwen2-base"} if model_name == "vidore/colqwen2-v1.0" else None
+    adapter_bases = {"vidore/colqwen2-v1.0": "vidore/colqwen2-base",
+                     "vidore/colqwen2.5-v0.2": "vidore/colqwen2.5-base"}
+    default_base = {"id": adapter_bases[model_name]} if model_name in adapter_bases else None
     base = _settings.get("models", {}).get("retriever_base", default_base)
 
     if torch.cuda.is_available():
@@ -86,6 +121,21 @@ def setup():
     else:
         device = "cpu"
         dtype = torch.float32
+
+    if model_name == NEMOTRON:
+        from transformers import AutoModel, AutoProcessor
+        if device == "cuda" and torch.cuda.is_bf16_supported():
+            dtype = torch.bfloat16
+        model = AutoModel.from_pretrained(
+            model_name, revision=spec.get("revision"), code_revision=spec.get("revision"),
+            trust_remote_code=True, torch_dtype=dtype, device_map=device,
+            attn_implementation="eager",
+        ).eval()
+        processor = AutoProcessor.from_pretrained(
+            model_name, revision=spec.get("revision"), code_revision=spec.get("revision"),
+            trust_remote_code=True)
+        model._processor = processor
+        return model, NemotronProcessor(model, processor)
 
     # Use ColQwen2's automatic adapter-loading path, as in the working v1.
     # Cache the pinned adapter locally first. Its commit must not be used as
@@ -103,7 +153,21 @@ def setup():
             raise ValueError("Retriever base setting does not match the adapter checkpoint")
         checkpoint = str(adapter_path)
         revision = base.get("revision")
-    model = ColQwen2.from_pretrained(
+    model_class, processor_class = ColQwen2, ColQwen2Processor
+    processor_options = {"max_num_visual_tokens": _settings.get("max_visual_tokens", 1024)}
+    if model_name == "vidore/colqwen2.5-v0.2":
+        from colpali_engine.models import ColQwen2_5, ColQwen2_5_Processor
+        model_class, processor_class = ColQwen2_5, ColQwen2_5_Processor
+        if device == "cuda" and torch.cuda.is_bf16_supported():
+            dtype = torch.bfloat16
+    if model_name == "vidore/colpali-v1.3-merged":
+        from colpali_engine.models import ColPali, ColPaliProcessor
+        model_class, processor_class = ColPali, ColPaliProcessor
+        processor_options = {}  # ColPali uses its checkpoint's fixed image resolution.
+        if device == "cuda" and torch.cuda.is_bf16_supported():
+            dtype = torch.bfloat16
+
+    model = model_class.from_pretrained(
         checkpoint,
         revision=revision,
         torch_dtype=dtype,
@@ -112,8 +176,8 @@ def setup():
     if adapter_path:
         verify_adapter_weights(model, adapter_path / "adapter_model.safetensors")
 
-    processor = ColQwen2Processor.from_pretrained(model_name, revision=spec.get("revision"),
-                                                  max_num_visual_tokens=_settings.get("max_visual_tokens", 1024))
+    processor = processor_class.from_pretrained(
+        model_name, revision=spec.get("revision"), **processor_options)
 
     return model, processor
 
@@ -133,7 +197,7 @@ def retrieve_pages(question, top_k=10, allowed_page_ids=None, page_metadata=None
     inputs = processor.process_queries([question]).to(model.device)
 
     with torch.inference_mode():
-        question_embeddings = model(**inputs)[0].float().cpu()
+        question_embeddings = model_embeddings(model, inputs)[0].float().cpu()
 
     conn = database.create_connection()
 
@@ -236,7 +300,7 @@ if __name__ == "__main__":
     # A loading check only: no SQL indexing, retrieval, or answer generation.
     import argparse
     from load_dataset import read_config
-    from run_experiment_a import Backend
+    from run_transfer import Backend
     parser = argparse.ArgumentParser(description="Load and verify the retrieval model only")
     parser.add_argument("--config", default="config.json")
     args = parser.parse_args()

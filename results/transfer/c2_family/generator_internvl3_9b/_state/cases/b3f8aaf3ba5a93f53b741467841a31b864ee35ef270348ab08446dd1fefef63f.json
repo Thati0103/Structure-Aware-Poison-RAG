@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To determine which value of N (25 or 20) gives a higher BLEU score on the NIST03 dataset in Table 3 of the paper \"Improving Neural Machine Translation with Conditional Sequence Generative Adversarial Nets,\" we need to refer directly to the table provided in the paper. However, since I do not have access to the specific table or the paper's content, I cannot provide the exact BLEU scores for N = 25 and N = 20.\n\nIf you have access to the paper or the table, you should look for the row corresponding to the NIST03 dataset and compare the BLEU scores for N = 25 and N = 20. The higher BLEU score will indicate which N value performed better on that dataset.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "b3f8aaf3ba5a93f53b741467841a31b864ee35ef270348ab08446dd1fefef63f",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

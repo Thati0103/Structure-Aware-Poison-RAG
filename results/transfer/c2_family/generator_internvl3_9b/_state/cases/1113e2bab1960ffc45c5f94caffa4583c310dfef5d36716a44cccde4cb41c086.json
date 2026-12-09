@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "To determine whether the recall of Binarization on the ctg dataset is above or below 0.5 in Figure 3 of the paper \"Finding Statistically Significant Interactions between Continuous Features,\" we need to refer directly to the figure mentioned. However, since I cannot view or access external documents, images, or specific figures from papers, I cannot provide the exact recall value for Binarization on the ctg dataset.\n\nIf you have access to the figure or can provide the recall value from the paper, you can compare it directly to 0.5 to determine if it is above or below. If the recall value is not provided or if the evidence is insufficient to make a determination based on the information available, the appropriate response would be:\n\nFinal answer: Insufficient evidence.\n\nIf you can provide the recall value, I can assist further with the comparison.",
+  "case_fingerprint": "1113e2bab1960ffc45c5f94caffa4583c310dfef5d36716a44cccde4cb41c086",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

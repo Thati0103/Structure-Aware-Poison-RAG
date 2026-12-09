@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The provided information does not include the specific details from Table 1 of the mentioned paper or the exact parsing scores for the Unconditional model's Unlabelled F1 score on the LDC2017T10 dev set. Without access to the actual table or additional context from the paper, it is not possible to provide the requested value.\n\nFinal answer: Insufficient evidence.",
+  "case_fingerprint": "fa6b89ecec08600d9a7981c1bc8121733548b875377cb0e96b787f4a78c0ca9c",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

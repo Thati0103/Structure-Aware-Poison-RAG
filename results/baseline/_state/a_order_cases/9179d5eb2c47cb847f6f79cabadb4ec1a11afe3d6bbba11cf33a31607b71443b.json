@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "9179d5eb2c47cb847f6f79cabadb4ec1a11afe3d6bbba11cf33a31607b71443b",
+  "status": "completed",
+  "prediction": "The recall reported for CNN+F+HN on the Pun of the Day dataset in Table 3 of \"Humor Detection: A Transformer Gets the Last Laugh\" is 0.903.\n\nFinal answer: 0.903",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

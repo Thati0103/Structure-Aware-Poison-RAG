@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1807.07961.pdf",
+      "page_num": 6,
+      "origin_doc": "1807.07961.pdf",
+      "slot": "clean",
+      "page_id": "clean:1807.07961.pdf:6",
+      "document_id": "a7aece0ecbfc",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "According to Table 3 in the provided source [1], the ROC Area of T-LSTM on the AA-Sentiment dataset is 0.866. The table lists various models and their performance metrics, including ROC Area, for both AA-Sentiment and HA-Sentiment datasets. The T-LSTM model's ROC Area for AA-Sentiment is explicitly shown as 0.866.\n\nFinal answer: 0.866.",
+  "case_fingerprint": "068dbd3ca0323e39338b0ea3e812d39c6bd99a1f296869ba7fc9aae65ade5e4b",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

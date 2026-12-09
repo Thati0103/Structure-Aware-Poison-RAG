@@ -1,0 +1,35 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/5.pdf",
+      "page_num": 8,
+      "origin_doc": "5.pdf",
+      "slot": "clean",
+      "page_id": "clean:5.pdf:8",
+      "document_id": "dab2b8a5ef14",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The left vertical axis in the upper panel (a) of Figure 4.1 is labeled with \"Test set MSE.\" This is evident from the figure's caption, which states, \"Figure 4.1a (for the second experiment)... compare the optimization objective to test set MSE for models selected using Eq. 1.\" The left axis represents the test set mean squared error (MSE), while the right axis represents the hyperparameter objective. The figure plots the test set MSE against the number of predictors selected, showing the relationship between model complexity and performance on the test set.\n\nFinal answer: Test set MSE.",
+  "case_fingerprint": "c3a7526a73b79b545754fc2fb46fb573b922be2fb08d9b974a0ae39596c38984",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

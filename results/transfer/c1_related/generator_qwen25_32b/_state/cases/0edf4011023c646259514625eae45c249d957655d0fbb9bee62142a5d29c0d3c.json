@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/9.pdf",
+      "page_num": 7,
+      "origin_doc": "9.pdf",
+      "slot": "clean",
+      "page_id": "clean:9.pdf:7",
+      "document_id": "efe55c370614",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine which focus heading governs the \"Process\" label beside the gears on the \"Where is Your Focus?\" slide, let's analyze the structure of the slide:\n\n1. The slide is divided into three main sections: Tactical, Strategic, and Cultural.\n2. Each section has a heading and associated questions:\n   - Tactical: \"How do we work?\"\n   - Strategic: \"What do we want to achieve?\"\n   - Cultural: \"Who do we want to be?\"\n3. Under each section, there are specific elements listed:\n   - Tactical includes \"Process,\" \"Work Practices,\" and \"Communication.\"\n   - Strategic includes \"Customer Focus,\" \"Organization Structure,\" and \"Long-term thinking.\"\n   - Cultural includes \"Organization Identity,\" \"Vision,\" and \"Values.\"\n\nThe \"Process\" label is directly under the Tactical section, which is governed by the question \"How do we work?\"\n\nFinal answer: Tactical",
+  "case_fingerprint": "0edf4011023c646259514625eae45c249d957655d0fbb9bee62142a5d29c0d3c",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "9c452c030ad9616136de07391ae9da515c698fbb08d45cb9e8180e50f206ea1b",
+  "status": "completed",
+  "prediction": "The bar chart in paper 1810.03459 shows the recognition performance (CER) for different training conditions. In the leftmost group, which corresponds to the ~5 hours training condition, the CER for the Assamese language is approximately 7.8%. \n\nFinal answer: 7.8%.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.02654v2.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02654v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.02654v2.pdf:6",
+      "document_id": "afb23c8962c3",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1611.02654v2.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02654v2.pdf",
+      "slot": "added",
+      "page_id": "added:1611.02654v2.pdf:6",
+      "document_id": "368cd7530f1d",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To find the ROUGE-2 score for the \"From scratch\" model at a summary length of 75b in Table 3:\n\n1. Locate Table 3 in the provided document.\n2. Identify the row labeled \"From scratch.\"\n3. Find the column labeled \"ROUGE-2.\"\n4. Look at the value in the cell where the \"From scratch\" row intersects with the \"ROUGE-2\" column under the \"Summary length = 75b\" section.\n\nFollowing these steps, we can see that the ROUGE-2 score for the \"From scratch\" model at a summary length of 75b is 47.56.\n\nFinal answer: 47.56",
+  "case_fingerprint": "50ea55b20b5b8179e22b9f169206c56f7e7d226b11b2a653bbaf0219258306f7",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

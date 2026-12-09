@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "efd30e48a030735100f942be8d76924abdcd0c43c4a075882aaea913b23d80e5",
+  "status": "completed",
+  "prediction": "The GLOBAL REACH slide in Source [1] shows that North America (N. America) accounted for approximately 26% of 2010 revenues. The same slide in Source [2] indicates that North America accounted for approximately 36% of 2010 revenues. Since both sources provide different percentages, there is conflicting information.\n\nFinal answer: Insufficient evidence.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_c98162597cee"
+}

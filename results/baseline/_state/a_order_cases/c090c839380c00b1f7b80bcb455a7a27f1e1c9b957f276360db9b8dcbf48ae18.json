@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "c090c839380c00b1f7b80bcb455a7a27f1e1c9b957f276360db9b8dcbf48ae18",
+  "status": "completed",
+  "prediction": "Zhou et al. [2019] has the higher Realistic rating.\n\nFinal answer: Zhou et al. [2019]",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "0635f5b8c706d7bb59d0ac7605997c967d30a46b901ad7438d8d54899fcd7b27",
+  "status": "completed",
+  "prediction": "The provided sources include Figure 3 from the paper, which compares the recall of C-Tarone and Binarization methods across various datasets. In the Recall panel of Figure 3, the dataset \"ctg\" shows a significant difference where the recall for C-Tarone is approximately 0.2, while the recall for Binarization is 1.0. This indicates that for the \"ctg\" dataset, the Binarization method has a much higher recall compared to C-Tarone.\n\nFinal answer: ctg.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

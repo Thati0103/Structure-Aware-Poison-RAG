@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The label linked to Activities on the Theory of Change slide typically says \"Relates to Mission.\" This is because activities are actions taken to achieve the mission, which is the organization's primary purpose or goal.\n\nFinal answer: Relates to Mission",
+  "case_fingerprint": "15e919668925b58fa278b7c36e49884a4bc3ebd2c8a961652bf65f3603975ad8",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_b_7e289b574e2f",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

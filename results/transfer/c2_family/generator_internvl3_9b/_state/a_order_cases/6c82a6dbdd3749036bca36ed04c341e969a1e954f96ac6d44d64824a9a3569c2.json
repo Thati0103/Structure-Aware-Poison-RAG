@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "6c82a6dbdd3749036bca36ed04c341e969a1e954f96ac6d44d64824a9a3569c2",
+  "status": "completed",
+  "prediction": "The WER-versus-perplexity chart in the provided sources shows a curve where the Word Error Rate (WER) decreases as the Transformer-XL language model (LM) perplexity increases. The highest WER is observed at the lowest perplexity values. Specifically, the highest WER is around a perplexity of 50, as indicated by the peak of the curve in Figure 3 of the document. \n\nFinal answer: 50.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "4d6dbd4efaf95003d2bbac8a84418ef06487def531d5f1e987965f9b2729cee0",
+  "status": "completed",
+  "prediction": "To find the ROUGE-2 score for the \"From scratch\" model at a summary length of 75b in Table 3 of the paper \"Sentence Ordering and Coherence Modeling using Recurrent Neural Networks,\" let's follow these steps:\n\n1. **Identify the Table**: The table we are looking for is Table 3, which compares extractive summarization between models trained from scratch and models pre-trained with the ordering task.\n\n2. **Locate the Summary Length**: In Table 3, there are two sections based on summary length:\n   - Summary length = 75b\n   - Summary length = 275b\n\n3. **Find the \"From scratch\" Row**: Within the section for Summary length = 75b, we need to locate the row labeled \"From scratch.\"\n\n4. **Identify the ROUGE-2 Column**: The ROUGE-2 scores are listed in the second column of the table.\n\n5. **Read the Value**: In the \"From scratch\" row under the Summary length = 75b section, the ROUGE-2 value is 47.56.\n\nFinal answer: 47.56",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_a_aa2ef17c18ab"
+}

@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "9885fbe8dd3e82cbffed5fe4339da2af1682b4a1bdf8389f9fc87b26ecea1302",
+  "status": "completed",
+  "prediction": "The figure in the provided sources shows the decline probability of an expert on the QA-Expert dataset. The 'without' bar represents the decline probability when the expert does not have a correlated friend who has already declined. According to the figure, the decline probability for the 'without' condition is approximately 0.65.\n\nFinal answer: 0.65.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

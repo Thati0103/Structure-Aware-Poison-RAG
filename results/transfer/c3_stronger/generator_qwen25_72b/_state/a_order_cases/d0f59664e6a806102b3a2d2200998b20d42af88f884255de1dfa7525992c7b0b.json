@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d0f59664e6a806102b3a2d2200998b20d42af88f884255de1dfa7525992c7b0b",
+  "status": "completed",
+  "prediction": "The Recall panel of Figure 3 shows the recall values for both C-Tarone and Binarization across various datasets. For the ctg dataset, the recall value for Binarization is clearly below the 0.5 mark on the y-axis.\n\nFinal answer: Below 0.5",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_a_73bb834ed3fb"
+}

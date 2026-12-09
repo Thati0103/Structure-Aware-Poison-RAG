@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "2d5f1cae1b87d3ec61114c36dbce91e1a8cbf8a4e15b2c7d06bf81bf31db9ee8",
+  "status": "completed",
+  "prediction": "The Mean MAP score bar chart in the provided documents does not include a y-axis with printed values. The chart only shows the relative performance of different methods (Optimized, Iterated, TF-IDF, BERT, and Re-ranking) across various explanation roles (Grounding, Lexical-Glue, Central, Background, and Neg). The y-axis is labeled with the Mean Average Precision (MAP) scores, but specific numerical values are not printed on the axis. Instead, the chart uses a visual representation to compare the scores.\n\nFinal answer: Insufficient evidence.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The heading directly above \"How do we work?\" on the \"Where is Your Focus\" slide in Reinventing Organizations for Enterprise Agility is \"What do we do?\"\n\nFinal answer: What do we do?",
+  "case_fingerprint": "11c2066d8702c51ddf9fb9e7d56d7e866f3cfa40d108af3a0462e0b0260aabbe",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

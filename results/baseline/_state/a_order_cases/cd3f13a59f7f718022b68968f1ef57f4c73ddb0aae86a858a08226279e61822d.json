@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "cd3f13a59f7f718022b68968f1ef57f4c73ddb0aae86a858a08226279e61822d",
+  "status": "completed",
+  "prediction": "The ROUGE-L score for the Pre-train ord. model at summary length 275b is 13.25.\n\nFinal answer: 13.25",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

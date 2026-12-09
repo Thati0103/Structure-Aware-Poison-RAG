@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "71768388d4a1f47c8a648312c8061940a57695141c7f40bb02a7c50aeb4621c7",
+  "status": "completed",
+  "prediction": "The GLOBAL REACH slide for Alcatel-Lucent shows that approximately 26% of 2010 revenues came from N. America. This information is consistent across both Source [1] and Source [2], which both indicate the percentage for N. America as ~26%. The other regions are also listed with similar percentages, such as Europe at ~32%, Asia Pacific at ~18%, and the Rest of the world at ~14%.\n\nFinal answer: 26%.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

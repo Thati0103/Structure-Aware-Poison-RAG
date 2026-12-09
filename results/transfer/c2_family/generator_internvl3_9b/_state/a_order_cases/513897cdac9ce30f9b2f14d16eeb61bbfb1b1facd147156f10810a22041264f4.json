@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "513897cdac9ce30f9b2f14d16eeb61bbfb1b1facd147156f10810a22041264f4",
+  "status": "completed",
+  "prediction": "The upper-left plot in Figure 2 of the learning-sample paper is labeled with \\( n = 1 \\). This is indicated in the caption of Figure 2, which specifies the learning-sample sizes \\( n \\) for each plot. The upper-left plot corresponds to \\( n = 1 \\), the upper-middle plot to \\( n = 3 \\), and the upper-right plot to \\( n = 10 \\).\n\nFinal answer: 1.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

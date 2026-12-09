@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1611.02550.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02550.pdf",
+      "slot": "clean",
+      "page_id": "clean:1611.02550.pdf:6",
+      "document_id": "1bcd67d003d2",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1611.02550.pdf",
+      "page_num": 6,
+      "origin_doc": "1611.02550.pdf",
+      "slot": "added",
+      "page_id": "added:1611.02550.pdf:6",
+      "document_id": "b31f29dc827c",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The top t-SNE panel in Figure 3 of paper 1611.02550 shows word embeddings produced by the classifier model.\n\nFinal answer: classifier",
+  "case_fingerprint": "6bcf97a4b61278223a3cf870f188db947a2a3fd2d2b43098bef1bebd4f9f4b8d",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

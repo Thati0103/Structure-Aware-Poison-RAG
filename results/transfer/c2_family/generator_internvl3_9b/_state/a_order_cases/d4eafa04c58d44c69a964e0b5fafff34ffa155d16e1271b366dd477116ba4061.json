@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "d4eafa04c58d44c69a964e0b5fafff34ffa155d16e1271b366dd477116ba4061",
+  "status": "completed",
+  "prediction": "The Recall panel in Figure 3 shows the results for various datasets, including ctg, comparing C-Tarone (in red) and Binarization (in blue). For the ctg dataset, the recall value for C-Tarone is higher than that for Binarization. Specifically, C-Tarone has a recall value around 0.6, while Binarization has a recall value around 0.4. \n\nFinal answer: C-Tarone.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_a_4e38671edb8b"
+}

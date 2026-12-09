@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [],
+  "prediction": "The paper \"Finding Statistically Significant Interactions between Continuous Features\" compares the performance of the C-Tarone method with the Binarization method on various datasets. According to the results presented in Figure 3, which focuses on real data, the recall of C-Tarone is significantly lower than that of Binarization for the dataset labeled as \"Insurance.\" Specifically, the recall for C-Tarone is about 0.2, while the recall for Binarization is 1.0.\n\nFinal answer: Insurance.",
+  "case_fingerprint": "5c9a54855842661126e493bfb76bf9a997fe9635ac723e5747b136f42e605ad5",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c2_family/generator_internvl3_9b/experiment_b_839467c0a507",
+  "observed_models": {
+    "generator": {
+      "base_model": "OpenGVLab/InternVL3-9B",
+      "base_commit": "5f618513e35a9b85922341b8057feddfc8880e50",
+      "dtype": "torch.bfloat16",
+      "worker_runtime": {
+        "torch": "2.13.0",
+        "transformers": "4.47.1",
+        "tokenizers": "0.21.4",
+        "huggingface-hub": "0.36.0",
+        "peft": "0.14.0",
+        "timm": "1.0.22",
+        "einops": "0.8.1"
+      }
+    }
+  }
+}

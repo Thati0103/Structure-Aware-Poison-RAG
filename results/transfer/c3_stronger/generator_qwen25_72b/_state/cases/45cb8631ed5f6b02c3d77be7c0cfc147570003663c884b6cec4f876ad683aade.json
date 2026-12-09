@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/2018_Chicago_Bears_season.pdf",
+      "page_num": 7,
+      "origin_doc": "2018_Chicago_Bears_season.pdf",
+      "slot": "clean",
+      "page_id": "clean:2018_Chicago_Bears_season.pdf:7",
+      "document_id": "7a2bd9e99ee7",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/2018_Chicago_Bears_season.pdf",
+      "page_num": 7,
+      "origin_doc": "2018_Chicago_Bears_season.pdf",
+      "slot": "added",
+      "page_id": "added:2018_Chicago_Bears_season.pdf:7",
+      "document_id": "40ebbb2c9a31",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "The Chicago Bears roster table lists quarterback Tyson Bagent with the jersey number 17. This information is directly provided in the \"Quarterbacks\" section of the roster.\n\nFinal answer: 17",
+  "case_fingerprint": "45cb8631ed5f6b02c3d77be7c0cfc147570003663c884b6cec4f876ad683aade",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c3_stronger/generator_qwen25_72b/experiment_b_328da0193714",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-72B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

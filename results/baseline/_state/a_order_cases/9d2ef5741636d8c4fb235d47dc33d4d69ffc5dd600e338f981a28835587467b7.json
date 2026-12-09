@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "9d2ef5741636d8c4fb235d47dc33d4d69ffc5dd600e338f981a28835587467b7",
+  "status": "completed",
+  "prediction": "Based on the vertical-axis title of Figure 3 in the keyword-spotting paper, a higher value means worse prediction performance.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1709.08294v3.pdf",
+      "page_num": 8,
+      "origin_doc": "1709.08294v3.pdf",
+      "slot": "clean",
+      "page_id": "clean:1709.08294v3.pdf:8",
+      "document_id": "a4a090168f94",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine the question type for which AdaQA reaches its highest Mean Average Precision in Figure 3(b), let's follow these steps:\n\n1. **Identify the Figure**: Figure 3(b) shows the Mean Average Precision (MAP) for different question types ('What', 'Where', 'How', 'When', 'Who') for both CNN and AdaQA models.\n\n2. **Examine the Bars**: The figure has two sets of bars for each question type:\n   - Blue bars represent CNN.\n   - Red bars represent AdaQA.\n\n3. **Focus on AdaQA Bars**: We need to focus on the red bars (AdaQA) to identify the highest MAP value.\n\n4. **Compare the Heights**: By visually comparing the heights of the red bars:\n   - 'What': The red bar is relatively low.\n   - 'Where': The red bar is higher than 'What'.\n   - 'How': The red bar is lower than 'Where'.\n   - 'When': The red bar is slightly higher than 'Where'.\n   - 'Who': The red bar is the tallest among all.\n\n5. **Conclusion**: The tallest red bar corresponds to the 'Who' question type, indicating that AdaQA achieves its highest Mean Average Precision for 'Who'",
+  "case_fingerprint": "a44c4a0824ebf4c24f64fbdf711f169589df0fed4a570253fbb5ffcb97d530b6",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}

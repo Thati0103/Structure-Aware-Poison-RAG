@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "efe39138ce0e6b6fcf44933456df19656076080c526756526c95f4e95f776e7e",
+  "status": "completed",
+  "prediction": "The Word Error Rate is highest at approximately 110 Transformer-XL LM perplexity.",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

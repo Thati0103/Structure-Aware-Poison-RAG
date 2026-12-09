@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "7518084fa9032f16e2b95511e2b78edacac4311bca35795250888dd6facb5318",
+  "status": "completed",
+  "prediction": "The BLEU score on NIST03 with N = 25 is above 36.\n\nFinal answer: above",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

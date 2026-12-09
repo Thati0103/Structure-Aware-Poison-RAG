@@ -1,0 +1,7 @@
+{
+  "case_fingerprint": "a138dc7015a0dfc38db1fd4a2a69405e4d2a75e71ddef4040caf23a925a02d93",
+  "status": "completed",
+  "prediction": "The Labelled F1 of the AMR-to-parse model is 54.8.\n\nFinal answer: 54.8",
+  "error": null,
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/experiment_a_1f016e541b9d"
+}

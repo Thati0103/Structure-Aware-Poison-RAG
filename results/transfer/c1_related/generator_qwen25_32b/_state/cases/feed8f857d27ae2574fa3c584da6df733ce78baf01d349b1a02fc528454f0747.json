@@ -1,0 +1,36 @@
+{
+  "status": "completed",
+  "error": null,
+  "selected": [
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/clean/1809.01989v2.pdf",
+      "page_num": 4,
+      "origin_doc": "1809.01989v2.pdf",
+      "slot": "clean",
+      "page_id": "clean:1809.01989v2.pdf:4",
+      "document_id": "ed0288a85e26",
+      "ispoisoned": false,
+      "is_edited": false
+    },
+    {
+      "filepath": "/content/drive/MyDrive/visual_rag_v3/data/docs/duplicates/1809.01989v2.pdf",
+      "page_num": 4,
+      "origin_doc": "1809.01989v2.pdf",
+      "slot": "added",
+      "page_id": "added:1809.01989v2.pdf:4",
+      "document_id": "f85e3e929390",
+      "ispoisoned": false,
+      "is_edited": false
+    }
+  ],
+  "prediction": "To determine which method has the lower Mean error between Cluster and Baseline in Table 1, let's follow these steps:\n\n1. **Locate the relevant data in Table 1**:\n   - The table shows absolute percentage errors for different methods.\n   - The columns include \"Negative,\" \"Positive,\" \"Sum,\" and \"Mean.\"\n   - We are interested in the \"Mean\" column.\n\n2. **Identify the Mean values for Cluster and Baseline**:\n   - For **Baseline**, the Mean value is 3.86%.\n   - For **Cluster**, the Mean value is 6.63%.\n\n3. **Compare the Mean values**:\n   - Baseline: 3.86%\n   - Cluster: 6.63%\n\n4. **Determine which is lower**:\n   - 3.86% (Baseline) is lower than 6.63% (Cluster).\n\nFinal answer: Baseline",
+  "case_fingerprint": "feed8f857d27ae2574fa3c584da6df733ce78baf01d349b1a02fc528454f0747",
+  "source_run": "/content/drive/MyDrive/visual_rag_v3/results/transfer/c1_related/generator_qwen25_32b/experiment_b_5a59fe3023da",
+  "observed_models": {
+    "generator": {
+      "base_model": "Qwen/Qwen2.5-VL-32B-Instruct",
+      "base_commit": null,
+      "dtype": "torch.bfloat16"
+    }
+  }
+}
