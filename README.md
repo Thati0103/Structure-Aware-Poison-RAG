@@ -13,7 +13,6 @@ Open `nlp.ipynb` and set the project path. Choose a mode:
 | Mode | Purpose |
 |---|---|
 | `saved_results` | Evaluate saved answers without a GPU or database |
-| `example` | Run one question |
 | `experiments` | Run the baseline and three generator replacements |
 
 For new runs, follow the notebook setup for dependencies and PostgreSQL/pgvector.
