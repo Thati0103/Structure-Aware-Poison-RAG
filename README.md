@@ -95,3 +95,14 @@ interpreting the results. Stage counts and answer outcomes must stay separate.
 Run checks with `python -m unittest discover -s tests -v`.
 Saved-result evaluation and input validation were tested. Fresh GPU inference
 still needs verification on the intended machine.
+
+## Copyright and license
+
+© 2026 SINDHU THATI, PAUL LONSDORF, NEEHARIKA MANDADAPU
+
+Developed as a course project for CSE 576: Topics in NLP, Fall 2026, at Arizona State University.
+Course instructor: Dr. Vivek Gupta.
+
+Our original code and documentation are licensed under the [MIT License](LICENSE).
+Third-party code, dependencies, model weights, PDFs and datasets keep their own
+terms; see [third-party notices](THIRD_PARTY_NOTICES.md).
