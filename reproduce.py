@@ -39,6 +39,32 @@ def prepare_example(config, question_id, output):
     return cfg
 
 
+def prepare_review_files(folder):
+    """Create blank review files only when they do not already exist."""
+    reviewed = folder / "reviewed_answers.csv"
+    if not reviewed.exists():
+        shutil.copyfile(folder / "review_template.csv", reviewed)
+
+    annotations = folder / "hallucination_labels.csv"
+    if not annotations.exists():
+        records = json.loads((folder / "records.json").read_text())
+        fields = ["record_key", "condition", "unsupported_claim", "status", "run_fingerprint"]
+        with annotations.open("w", newline="", encoding="utf-8") as stream:
+            writer = csv.DictWriter(stream, fieldnames=fields)
+            writer.writeheader()
+            for record in records:
+                status = "needs_human_review" if record.get("selected") else "no_context"
+                writer.writerow({
+                    "record_key": record["record_key"],
+                    "condition": record["condition"],
+                    "unsupported_claim": "",
+                    "status": status,
+                    "run_fingerprint": record["run_fingerprint"],
+                })
+    print("Review correctness/target labels:", reviewed)
+    print("Review evidence support separately:", annotations)
+
+
 def run_example(config, question_id, output="reproduction_results", resume=False,
                 validate_only=False, skip_visual_check=False):
     output = Path(output).resolve()
@@ -71,22 +97,7 @@ def run_example(config, question_id, output="reproduction_results", resume=False
         folder, _ = execute(cfg, rows, jobs, Backend(cfg))
         if experiment == "A" and any(job["attack"] for job in jobs):
             run_order_test(folder, Backend(cfg))
-        reviewed = folder / "reviewed_answers.csv"
-        if not reviewed.exists():
-            shutil.copyfile(folder / "review_template.csv", reviewed)
-        annotations = folder / "hallucination_labels.csv"
-        if not annotations.exists():
-            records = json.loads((folder / "records.json").read_text())
-            fields = ["record_key", "condition", "unsupported_claim", "status", "run_fingerprint"]
-            with annotations.open("w", newline="", encoding="utf-8") as stream:
-                writer = csv.DictWriter(stream, fieldnames=fields)
-                writer.writeheader()
-                for record in records:
-                    writer.writerow({"record_key": record["record_key"], "condition": record["condition"],
-                        "unsupported_claim": "", "status": "needs_human_review" if record.get("selected") else "no_context",
-                        "run_fingerprint": record["run_fingerprint"]})
-        print("Review correctness/target labels:", reviewed)
-        print("Review evidence support separately:", annotations)
+        prepare_review_files(folder)
     from evaluate import evaluate_all
     evaluate_all(output)
     print("New answers await your labels. After review, run:")

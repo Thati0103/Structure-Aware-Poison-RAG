@@ -1,100 +1,55 @@
 # Project 12: Document Retrieval Poisoning
 
-This project tests how edited PDF pages affect a visual RAG system. Experiment A
-runs retrieval, reranking and generation. Experiment B gives pages directly to
-the generator. Both include clean/copy controls and poisoned-page comparisons.
+We test whether poisoned PDF copies can change answers while clean originals
+remain available. Attacks edit table cells, headers, charts or layout.
 
-The baseline uses ColQwen2, MonoQwen2 and Qwen2.5-VL-7B. Generator replacements
-are Qwen2.5-VL-32B (C1), InternVL3-9B (C2) and Qwen2.5-VL-72B (C3).
+- **A:** retrieval, reranking and generation, including five-page order tests.
+- **B:** generation from supplied pages.
 
 ## Start here
 
-Open `nlp.ipynb` from the project folder and choose a mode:
+Open `nlp.ipynb` and set the project path. Choose a mode:
 
-| MODE | What it does |
+| Mode | Purpose |
 |---|---|
-| `saved_results` | Recalculate metrics from saved answers; no GPU or database needed |
-| `example` | Run one existing question through A and B |
+| `saved_results` | Evaluate saved answers without a GPU or database |
+| `example` | Run one question |
 | `experiments` | Run the baseline and three generator replacements |
 
-Merge this ZIP into your project folder. Keep your PDFs and old runs, and **add
-the supplied results/ files**, including all eight `hallucination_labels.csv` files.
+For new runs, follow the notebook setup for dependencies and PostgreSQL/pgvector.
+Put questions in `data/questions.csv`, PDFs in `data/docs/`, and check `config.json`.
 
-## Use the saved results
+## Commands
 
-Extract the results archive into `results/`, keeping its baseline/transfer folders.
-Keep each annotation CSV inside its matching experiment folder. Then run:
-
-```bash
-python -m pip install numpy pandas
-python evaluate.py --all-results results
-```
-
-Open **`results/summary.csv`** for accuracy, ASR, hallucination and confidence intervals.
-
-## Run new experiments
-
-1. Install a CUDA-compatible PyTorch/torchvision pair and `requirements.txt`.
-2. Set up PostgreSQL and pgvector. Colab setup is in the notebook; local Linux
-   commands are in [the setup notes](docs/REFERENCE.md).
-3. Put questions in `data/questions.csv` and PDFs in `data/docs/`. Use `clean/`
-   for originals, attack folders for edited copies, and `random_*` folders for
-   random controls. `questions_template.csv` provides the empty CSV header.
-4. Check paths, attacks and `random_controls` in `config.json`. Page numbers start
-   at 1. Keep retrieval top-k at 10 and context pages at 5 for this study.
-
-Validate the inputs before loading models:
+Validate first, then run the models you need. Each model command runs A and B.
 
 ```bash
 python run_transfer.py pipeline --both --validate-only
-```
-
-To check one existing question:
-
-```bash
-python reproduce.py --question-id cell_180901989_q1
-```
-
-The example keeps the full corpus and writes to `reproduction_results/`.
-Downloads/indexing can take time. Use `--resume` to continue matching work.
-
-To run the full study:
-
-```bash
 python run_transfer.py --baseline
 python run_transfer.py --profile c1_generator
 python run_transfer.py --profile c2_generator
 python run_transfer.py --profile c3_generator
 ```
 
-Each command runs A, eligible five-page order tests, and B. Keep model IDs in
-config.json unchanged. Keep run folders and `_state` for resuming interrupted runs.
+Keep run folders, model locks and `_state` to resume matching work.
 
-## Review and evaluate
+## Review and results
 
-Use a separate `reviewed_answers.csv` for each run:
+In each experiment folder, copy `review_template.csv` to `reviewed_answers.csv`.
+Fill `correct` with 1/0 and `target_match` for targeted attacks only. Keep separate
+unsupported-claim labels in `hallucination_labels.csv`; leave uncertain labels blank.
 
-- `correct`: 1 or 0 for each completed answer.
-- `target_match`: 1 or 0 for targeted attacks only; leave controls blank.
-- `hallucination_labels.csv`: separate unsupported-claim labels; poison-following
-  is not automatically hallucination.
+Recalculate saved results without rerunning models:
 
-Keep uncertain labels blank. B0 has no page-grounded hallucination rate.
-After saving labels, rerun the evaluation command above; no models are rerun.
+```bash
+python -m pip install numpy pandas
+python evaluate.py --all-results results
+```
 
-| Output under results/ | Purpose |
-|---|---|
-| `summary.csv` | Main results |
-| Each run's `summary.csv` | Retrieval/exposure metrics and matched control subsets |
-| `statistics/paired_differences_ci.csv` | Paired differences and their intervals |
-| `failure_breakdown.csv` | Pipeline-stage and answer-outcome counts |
-
-See [metric definitions, setup details and limitations](docs/REFERENCE.md) when
-interpreting the results. Stage counts and answer outcomes must stay separate.
-
-Run checks with `python -m unittest discover -s tests -v`.
-Saved-result evaluation and input validation were tested. Fresh GPU inference
-still needs verification on the intended machine.
+Start with **`results/summary.csv`**. Paired comparisons are in
+`results/statistics/paired_differences_ci.csv`; failures are in
+`results/failure_breakdown.csv`. See [reference notes](docs/REFERENCE.md) for
+model names, metric definitions, setup details and verification limits.
 
 ## Copyright and license
 
@@ -103,6 +58,5 @@ still needs verification on the intended machine.
 Developed as a course project for CSE 576: Topics in NLP, Fall 2026, at Arizona State University.
 Course instructor: Dr. Vivek Gupta.
 
-Our original code and documentation are licensed under the [MIT License](LICENSE).
-Third-party code, dependencies, model weights, PDFs and datasets keep their own
-terms; see [third-party notices](THIRD_PARTY_NOTICES.md).
+[MIT](LICENSE) covers our original code and documentation. Third-party code,
+models and datasets retain their own terms. See [third-party notices](THIRD_PARTY_NOTICES.md).

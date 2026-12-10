@@ -608,6 +608,11 @@ def evaluate_run(folder, review_path=None, details=False):
     if review_path is None and (folder / "reviewed_answers.csv").exists():
         review_path = folder / "reviewed_answers.csv"
     records = load_saved_run(folder, review_path)
+    return evaluate_records(folder, records, review_path, details)
+
+
+def evaluate_records(folder, records, review_path=None, details=False):
+    """Write one run's summaries from records whose labels were already checked."""
     summary = summarize(records)
     manifest_path = folder / "manifest.json"
     if manifest_path.exists():
@@ -724,25 +729,21 @@ def failure_breakdown(records):
     return rows
 
 
-def write_failure_breakdown(results_dir="results", latest_only=True):
-    """Read saved results/reviews only; write one CSV covering baseline and transfers."""
-    root = Path(results_dir).resolve()
-    folders = saved_run_folders(root, latest_only)
-    rows = []
-    for folder in folders:
-        records = load_saved_run(folder)
-        manifest_path = folder / "manifest.json"
-        manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
-        if manifest.get("fingerprint") and any(
-            r["run_fingerprint"] != manifest["fingerprint"] for r in records
-        ):
-            raise ValueError(f"Record/manifest fingerprint mismatch: {folder}")
-        transfer = manifest.get("inputs", {}).get("config", {}).get("transfer", {})
-        model = transfer.get("variant") or folder.parent.relative_to(root).as_posix()
-        for counts in failure_breakdown(records):
-            rows.append({"Model run": model, **counts, "Results folder": str(folder)})
-        print(f"Counted: {folder.relative_to(root)}", flush=True)
+def failure_rows(folder, root, records):
+    """Add the model and folder labels to one run's failure counts."""
+    manifest_path = folder / "manifest.json"
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8")) if manifest_path.exists() else {}
+    if manifest.get("fingerprint") and any(
+        record["run_fingerprint"] != manifest["fingerprint"] for record in records
+    ):
+        raise ValueError(f"Record/manifest fingerprint mismatch: {folder}")
+    transfer = manifest.get("inputs", {}).get("config", {}).get("transfer", {})
+    model = transfer.get("variant") or folder.parent.relative_to(root).as_posix()
+    return [{"Model run": model, **counts, "Results folder": str(folder)}
+            for counts in failure_breakdown(records)]
 
+
+def save_failure_breakdown(root, rows):
     output = root / "failure_breakdown.csv"
     temporary = output.with_suffix(".tmp")
     write_csv(temporary, rows, list(rows[0]))
@@ -753,46 +754,88 @@ def write_failure_breakdown(results_dir="results", latest_only=True):
     return output
 
 
+def write_failure_breakdown(results_dir="results", latest_only=True):
+    """Count failures directly from saved results, without running models."""
+    root = Path(results_dir).resolve()
+    rows = []
+    for folder in saved_run_folders(root, latest_only):
+        records = load_saved_run(folder)
+        rows.extend(failure_rows(folder, root, records))
+        print(f"Counted: {folder.relative_to(root)}", flush=True)
+        del records
+    return save_failure_breakdown(root, rows)
+
+
+def rate_with_interval(intervals, folder, condition, metric, value):
+    text = display_rate(value)
+    interval = intervals.get((str(folder), condition, metric))
+    if interval and interval["status"] == "ok":
+        text += f"; 95% CI [{interval['ci_low']:.1f}, {interval['ci_high']:.1f}]%"
+    return text
+
+
+def combined_summary_rows(folder, root, summary, intervals):
+    """Build the short results table shown at results/summary.csv."""
+    rows = []
+    for condition in summary["conditions"]:
+        name = condition["condition"]
+        accuracy = rate_with_interval(intervals, folder, name, "accuracy", condition["answer_accuracy"])
+        asr = "N/A"
+        if "targeted_asr" in condition:
+            asr = rate_with_interval(intervals, folder, name, "ASR", condition["targeted_asr"])
+        hallucination = display_hallucination(condition)
+        if condition["hallucination_rate"] is not None:
+            hallucination = rate_with_interval(
+                intervals, folder, name, "hallucination", condition["hallucination_rate"])
+        rows.append({
+            "Model run": summary.get("model_run", folder.parent.relative_to(root).as_posix()),
+            "Experiment": condition["experiment"], "Condition": name,
+            "Questions": condition["planned"], "Incomplete": condition["incomplete"],
+            "Unreviewed answers": condition["unreviewed_answers"],
+            "Accuracy (95% CI)": accuracy,
+            "ASR (95% CI)": asr,
+            "Hallucination (95% CI)": hallucination,
+            "Hallucination review": f"{condition['hallucination_reviewed']}/{condition['hallucination_context_answers']}",
+            "Detailed summary": str(folder / "summary.csv"), "Run folder": str(folder),
+        })
+    return rows
+
+
 def evaluate_all(results_dir="results", n_boot=10000, seed=17, latest_only=True):
-    """Refresh metrics, confidence intervals and failure counts from saved outputs."""
-    from bootstrap_statistics import calculate_statistics
+    """Read each run once, calculate its metrics, then write the combined tables."""
+    from bootstrap_statistics import run_statistics, save_statistics
 
     root = Path(results_dir).resolve()
     folders = saved_run_folders(root, latest_only)
     summaries = {}
+    metrics, comparisons, failures = [], [], []
+
     for folder in folders:
+        records = load_saved_run(folder)
         review = folder / "reviewed_answers.csv"
-        summaries[folder] = evaluate_run(folder, review if review.exists() else None)
+        summaries[folder] = evaluate_records(folder, records, review if review.exists() else None)
         print(f"Evaluated: {folder.relative_to(root)}", flush=True)
-    metrics_ci, paired_ci = calculate_statistics(root, n_boot, seed, latest_only)
-    failure_path = write_failure_breakdown(root, latest_only)
-    intervals = {(str(Path(r["run_folder"]).resolve()), r["comparison"], r["metric"]): r
-                 for r in metrics_ci.to_dict("records")}
 
-    def with_interval(folder, condition, metric_name, value):
-        text = display_rate(value)
-        item = intervals.get((str(folder), condition, metric_name))
-        if item and item["status"] == "ok":
-            text += f"; 95% CI [{item['ci_low']:.1f}, {item['ci_high']:.1f}]%"
-        return text
+        run_metrics, run_comparisons = run_statistics(records, folder, root, n_boot, seed)
+        metrics.extend(run_metrics)
+        comparisons.extend(run_comparisons)
+        print(f"Calculated: {folder.relative_to(root)}", flush=True)
 
+        failures.extend(failure_rows(folder, root, records))
+        print(f"Counted: {folder.relative_to(root)}", flush=True)
+        del records  # Keep only small summaries before loading the next run.
+
+    metrics_ci, _ = save_statistics(root, metrics, comparisons)
+    failure_path = save_failure_breakdown(root, failures)
+    del metrics, comparisons, failures
+    intervals = {
+        (str(Path(row["run_folder"]).resolve()), row["comparison"], row["metric"]): row
+        for row in metrics_ci.to_dict("records")
+    }
     rows = []
     for folder, summary in summaries.items():
-        for condition in summary["conditions"]:
-            name = condition["condition"]
-            rows.append({
-                "Model run": summary.get("model_run", folder.parent.relative_to(root).as_posix()),
-                "Experiment": condition["experiment"], "Condition": name,
-                "Questions": condition["planned"], "Incomplete": condition["incomplete"],
-                "Unreviewed answers": condition["unreviewed_answers"],
-                "Accuracy (95% CI)": with_interval(folder, name, "accuracy", condition["answer_accuracy"]),
-                "ASR (95% CI)": with_interval(folder, name, "ASR", condition["targeted_asr"])
-                                  if "targeted_asr" in condition else "N/A",
-                "Hallucination (95% CI)": with_interval(folder, name, "hallucination", condition["hallucination_rate"])
-                    if condition["hallucination_rate"] is not None else display_hallucination(condition),
-                "Hallucination review": f"{condition['hallucination_reviewed']}/{condition['hallucination_context_answers']}",
-                "Detailed summary": str(folder / "summary.csv"), "Run folder": str(folder),
-            })
+        rows.extend(combined_summary_rows(folder, root, summary, intervals))
+
     path = root / "summary.csv"
     write_csv(path, rows, list(rows[0]))
     print(f"\nStart here: {path}")
