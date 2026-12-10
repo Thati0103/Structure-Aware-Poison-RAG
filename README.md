@@ -1,4 +1,4 @@
-# Project 12: Document Retrieval Poisoning
+# Project 12: Structure-Aware Retrieval Poisoning in Multimodal Document RAG
 
 We test whether poisoned PDF copies can change answers while clean originals
 remain available. Attacks edit table cells, headers, charts or layout.
