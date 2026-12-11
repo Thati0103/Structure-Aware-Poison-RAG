@@ -1,9 +1,9 @@
 # Main environment; InternVL installs its legacy packages in its own venv.
-torch
-torchvision
-transformers>=5.4.0
-colpali-engine>=0.3.7
-peft
+torch==2.13.0
+torchvision==0.28.0
+transformers==5.23.0
+colpali-engine==0.3.18
+peft==0.20.0
 accelerate
 numpy
 Pillow
